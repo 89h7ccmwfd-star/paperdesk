@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-11-30T10:21:02-05:00",
+ "updatedAt": "2026-11-30T10:26:02-05:00",
  "status": "Markt offen. In Play heute: SNOW, DIS, PANW, MU, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5380.33,
-   "equity": 10119.37,
+   "equity": 10127.05,
    "realizedPnl": 71.89,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-30T09:46:02-05:00",
      "source": "Yahoo 5m",
-     "last": 394.92,
+     "last": 395.56,
      "strategy": "inplay-1"
     }
    ],
@@ -251,7 +251,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9949.05,
+   "equity": 9945.09,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -264,7 +264,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 355.82
+     "last": 355.59
     },
     {
      "symbol": "TMO",
@@ -276,7 +276,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 691.8,
+     "last": 691.3,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -685,6 +685,12 @@
    "symbol": "PANW",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.16x, Gap 6.4%, Ausbruch ueber 390.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 57%, Schnitt 0.189R, Seed 19. News: 1 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-11-30T10:26:01-05:00",
+   "symbol": "SNOW",
+   "outcome": "aussortiert",
+   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
   }
  ],
  "inPlay": {
@@ -698,11 +704,11 @@
     "gap": 0.0522,
     "atr": 16.4806,
     "high": 286.6700134277344,
-    "done": false,
-    "last": 286.14,
-    "distPct": -0.19,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 287.12,
+    "distPct": 0.16,
+    "status": "aussortiert",
+    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    },
    {
     "symbol": "DIS",
@@ -711,8 +717,8 @@
     "atr": 3.4369,
     "high": 128.02499389648438,
     "done": false,
-    "last": 126.6,
-    "distPct": -1.11,
+    "last": 126.75,
+    "distPct": -1.0,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -747,16 +753,16 @@
     "atr": 9.1451,
     "high": 174.1699981689453,
     "done": false,
-    "last": 172.33,
-    "distPct": -1.06,
+    "last": 172.38,
+    "distPct": -1.03,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.11,
+  "spyChangePct": -0.15,
   "windowEnd": "2026-11-30T10:35:00-05:00"
  },
- "publishedAt": 1796052062.7595727,
+ "publishedAt": 1796052362.3873763,
  "bars": {
   "2026-11-04:V": [
    [
@@ -4800,12 +4806,16 @@
    [
     1796051700,
     394.92
+   ],
+   [
+    1796052000,
+    395.56
    ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet SNOW, DIS, PLTR. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet DIS, PLTR. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-11-30T10:35:00-05:00",
   "windowEnd": "2026-11-30T10:35:00-05:00",
   "dayBuys": 1,
@@ -4923,7 +4933,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-11-30T10:21:02-05:00",
+  "at": "2026-11-30T10:26:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
