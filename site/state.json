@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-11-30T11:56:02-05:00",
+ "updatedAt": "2026-11-30T12:01:02-05:00",
  "status": "Markt offen. In Play heute: SNOW, DIS, PANW, MU, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5380.33,
-   "equity": 10264.21,
+   "equity": 10265.41,
    "realizedPnl": 71.89,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-30T09:46:02-05:00",
      "source": "Yahoo 5m",
-     "last": 406.99,
+     "last": 407.09,
      "strategy": "inplay-1"
     }
    ],
@@ -251,7 +251,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9897.24,
+   "equity": 9894.24,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -264,7 +264,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 352.63
+     "last": 352.53
     },
     {
      "symbol": "TMO",
@@ -276,7 +276,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 685.31,
+     "last": 684.91,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -765,7 +765,7 @@
     "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.04,
+  "spyChangePct": 0.01,
   "windowEnd": "2026-11-30T10:35:00-05:00"
  },
  "publishedAt": 1796056862.2720642,
@@ -4888,6 +4888,10 @@
    [
     1796057400,
     406.99
+   ],
+   [
+    1796057700,
+    407.09
    ]
   ]
  },
@@ -5011,7 +5015,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-11-30T11:56:02-05:00",
+  "at": "2026-11-30T12:01:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
