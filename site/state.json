@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-11-30T10:26:02-05:00",
+ "updatedAt": "2026-11-30T10:31:02-05:00",
  "status": "Markt offen. In Play heute: SNOW, DIS, PANW, MU, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5380.33,
-   "equity": 10127.05,
+   "equity": 10147.09,
    "realizedPnl": 71.89,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-30T09:46:02-05:00",
      "source": "Yahoo 5m",
-     "last": 395.56,
+     "last": 397.23,
      "strategy": "inplay-1"
     }
    ],
@@ -251,7 +251,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9945.09,
+   "equity": 9933.38,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -264,7 +264,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 355.59
+     "last": 356.14
     },
     {
      "symbol": "TMO",
@@ -276,7 +276,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 691.3,
+     "last": 689.47,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -717,8 +717,8 @@
     "atr": 3.4369,
     "high": 128.02499389648438,
     "done": false,
-    "last": 126.75,
-    "distPct": -1.0,
+    "last": 126.79,
+    "distPct": -0.97,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -753,16 +753,16 @@
     "atr": 9.1451,
     "high": 174.1699981689453,
     "done": false,
-    "last": 172.38,
-    "distPct": -1.03,
+    "last": 172.28,
+    "distPct": -1.09,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.15,
+  "spyChangePct": -0.18,
   "windowEnd": "2026-11-30T10:35:00-05:00"
  },
- "publishedAt": 1796052362.3873763,
+ "publishedAt": 1796052662.9513206,
  "bars": {
   "2026-11-04:V": [
    [
@@ -4810,6 +4810,10 @@
    [
     1796052000,
     395.56
+   ],
+   [
+    1796052300,
+    397.23
    ]
   ]
  },
@@ -4933,9 +4937,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-11-30T10:26:02-05:00",
+  "at": "2026-11-30T10:31:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
