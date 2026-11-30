@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-11-30T09:30:16-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-11-30T09:37:02-05:00",
+ "status": "Markt offen. In Play heute: SNOW, DIS, PANW, MU, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -222,7 +222,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9894.05,
+   "equity": 9923.62,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -235,7 +235,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 358.98
+     "last": 358.19
     },
     {
      "symbol": "TMO",
@@ -247,7 +247,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 683.04,
+     "last": 687.49,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -647,75 +647,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "scanned": 98,
-  "matches": 5,
+  "matches": 6,
   "symbols": [
    {
-    "symbol": "C",
-    "rv": 1.61,
-    "gap": 0.018,
-    "atr": 3.4225,
-    "high": 116.1500015258789,
-    "done": true,
-    "last": 115.0,
-    "distPct": -0.99,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "SNOW",
+    "rv": 1.65,
+    "gap": 0.0522,
+    "atr": 16.4806,
+    "high": 286.6700134277344,
+    "done": false,
+    "last": 282.79,
+    "distPct": -1.36,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "NOW",
-    "rv": 1.39,
-    "gap": 0.0118,
-    "atr": 4.5782,
-    "high": 94.56999969482422,
-    "done": true,
-    "last": 92.6,
-    "distPct": -2.08,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "DIS",
+    "rv": 1.18,
+    "gap": 0.0135,
+    "atr": 3.4369,
+    "high": 128.02499389648438,
+    "done": false,
+    "last": 127.59,
+    "distPct": -0.34,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "SHOP",
-    "rv": 1.37,
-    "gap": 0.043,
-    "atr": 8.1439,
-    "high": 142.16000366210938,
-    "done": true,
-    "last": 141.47,
-    "distPct": -0.48,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "PANW",
+    "rv": 1.16,
+    "gap": 0.0641,
+    "atr": 19.6095,
+    "high": 390.0,
+    "done": false,
+    "last": 387.01,
+    "distPct": -0.77,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "NFLX",
-    "rv": 1.06,
-    "gap": 0.0104,
-    "atr": 1.94,
-    "high": 60.93000030517578,
-    "done": true,
-    "last": 60.7,
-    "distPct": -0.38,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "MU",
+    "rv": 1.1,
+    "gap": 0.1181,
+    "atr": 70.9115,
+    "high": 688.2999877929688,
+    "done": false,
+    "last": 686.23,
+    "distPct": -0.3,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "RBLX",
-    "rv": 1.01,
-    "gap": 0.0226,
-    "atr": 3.471,
-    "high": 57.900001525878906,
-    "done": true,
-    "last": 58.53,
-    "distPct": 1.1,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+    "symbol": "PLTR",
+    "rv": 1.09,
+    "gap": 0.0598,
+    "atr": 9.1451,
+    "high": 174.1699981689453,
+    "done": false,
+    "last": 173.41,
+    "distPct": -0.44,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.15,
-  "windowEnd": "2026-11-27T10:35:00-05:00"
+  "spyChangePct": 0.02,
+  "windowEnd": "2026-11-30T10:35:00-05:00"
  },
- "publishedAt": 1796049016.2385485,
+ "publishedAt": 1796049422.238563,
  "bars": {
   "2026-11-04:V": [
    [
@@ -4721,9 +4721,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-11-30T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet SNOW, DIS, PANW, MU, PLTR. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-11-30T10:35:00-05:00",
   "windowEnd": "2026-11-30T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -4840,11 +4840,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-11-30T09:30:16-05:00",
+  "at": "2026-11-30T09:37:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 208,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
