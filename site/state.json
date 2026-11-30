@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-11-30T10:31:02-05:00",
+ "updatedAt": "2026-11-30T10:36:02-05:00",
  "status": "Markt offen. In Play heute: SNOW, DIS, PANW, MU, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5380.33,
-   "equity": 10147.09,
+   "equity": 10174.45,
    "realizedPnl": 71.89,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-30T09:46:02-05:00",
      "source": "Yahoo 5m",
-     "last": 397.23,
+     "last": 399.51,
      "strategy": "inplay-1"
     }
    ],
@@ -251,7 +251,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9933.38,
+   "equity": 9927.97,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -264,7 +264,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 356.14
+     "last": 355.36
     },
     {
      "symbol": "TMO",
@@ -276,7 +276,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 689.47,
+     "last": 688.92,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -338,12 +338,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-05T15:28:37-05:00",
-   "symbol": "AAPL",
-   "outcome": "gekauft",
-   "detail": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 18 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-11-05T15:28:59-05:00",
    "symbol": "HD",
@@ -691,6 +685,18 @@
    "symbol": "SNOW",
    "outcome": "aussortiert",
    "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+  },
+  {
+   "timestamp": "2026-11-30T10:36:01-05:00",
+   "symbol": "DIS",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-11-30T10:36:01-05:00",
+   "symbol": "PLTR",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -716,11 +722,11 @@
     "gap": 0.0135,
     "atr": 3.4369,
     "high": 128.02499389648438,
-    "done": false,
-    "last": 126.79,
-    "distPct": -0.97,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 126.76,
+    "distPct": -0.99,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "PANW",
@@ -752,17 +758,17 @@
     "gap": 0.0598,
     "atr": 9.1451,
     "high": 174.1699981689453,
-    "done": false,
-    "last": 172.28,
-    "distPct": -1.09,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 172.12,
+    "distPct": -1.18,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.18,
+  "spyChangePct": -0.28,
   "windowEnd": "2026-11-30T10:35:00-05:00"
  },
- "publishedAt": 1796052662.9513206,
+ "publishedAt": 1796052962.7924109,
  "bars": {
   "2026-11-04:V": [
    [
@@ -4814,13 +4820,17 @@
    [
     1796052300,
     397.23
+   ],
+   [
+    1796052600,
+    399.51
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet DIS, PLTR. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-11-30T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-11-30T15:55:00-05:00",
   "windowEnd": "2026-11-30T10:35:00-05:00",
   "dayBuys": 1,
   "maxDayTrades": 3
@@ -4937,7 +4947,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-11-30T10:31:02-05:00",
+  "at": "2026-11-30T10:36:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
