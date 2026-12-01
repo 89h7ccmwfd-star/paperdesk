@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T09:30:15-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-01T09:36:24-05:00",
+ "status": "Markt offen. In Play heute: AVGO, XOM, CVX, COIN, BAC.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -248,7 +248,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9914.89,
+   "equity": 9930.56,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -261,7 +261,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 352.39
+     "last": 350.32
     },
     {
      "symbol": "TMO",
@@ -273,7 +273,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 687.9,
+     "last": 690.73,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -697,75 +697,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "scanned": 98,
   "matches": 6,
   "symbols": [
    {
-    "symbol": "SNOW",
-    "rv": 1.65,
-    "gap": 0.0522,
-    "atr": 16.4806,
-    "high": 286.6700134277344,
-    "done": true,
-    "last": 287.12,
-    "distPct": 0.16,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+    "symbol": "AVGO",
+    "rv": 1.66,
+    "gap": 0.0271,
+    "atr": 23.4889,
+    "high": 334.9700012207031,
+    "done": false,
+    "last": 333.1,
+    "distPct": -0.56,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "DIS",
+    "symbol": "XOM",
+    "rv": 1.54,
+    "gap": 0.0198,
+    "atr": 3.665,
+    "high": 166.02999877929688,
+    "done": false,
+    "last": 165.66,
+    "distPct": -0.22,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "CVX",
+    "rv": 1.43,
+    "gap": 0.0184,
+    "atr": 4.5086,
+    "high": 217.5,
+    "done": false,
+    "last": 217.42,
+    "distPct": -0.04,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "COIN",
+    "rv": 1.39,
+    "gap": 0.0689,
+    "atr": 7.5296,
+    "high": 112.94999694824219,
+    "done": false,
+    "last": 112.81,
+    "distPct": -0.12,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "BAC",
     "rv": 1.18,
-    "gap": 0.0135,
-    "atr": 3.4369,
-    "high": 128.02499389648438,
-    "done": true,
-    "last": 126.76,
-    "distPct": -0.99,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
-   },
-   {
-    "symbol": "PANW",
-    "rv": 1.16,
-    "gap": 0.0641,
-    "atr": 19.6095,
-    "high": 390.0,
-    "done": true,
-    "last": 390.65,
-    "distPct": 0.17,
-    "status": "gekauft",
-    "why": "Gekauft zu 390.88"
-   },
-   {
-    "symbol": "MU",
-    "rv": 1.1,
-    "gap": 0.1181,
-    "atr": 70.9115,
-    "high": 688.2999877929688,
-    "done": true,
-    "last": 688.72,
-    "distPct": 0.06,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-   },
-   {
-    "symbol": "PLTR",
-    "rv": 1.09,
-    "gap": 0.0598,
-    "atr": 9.1451,
-    "high": 174.1699981689453,
-    "done": true,
-    "last": 172.12,
-    "distPct": -1.18,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "gap": 0.012,
+    "atr": 1.1005,
+    "high": 49.27000045776367,
+    "done": false,
+    "last": 49.23,
+    "distPct": -0.08,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.31,
-  "windowEnd": "2026-11-30T10:35:00-05:00"
+  "spyChangePct": -0.07,
+  "windowEnd": "2026-12-01T10:35:00-05:00"
  },
- "publishedAt": 1796135415.8839028,
+ "publishedAt": 1796135784.0902243,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5093,9 +5093,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-01T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet AVGO, XOM, CVX, COIN, BAC. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-01T10:35:00-05:00",
   "windowEnd": "2026-12-01T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -5212,11 +5212,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T09:30:15-05:00",
+  "at": "2026-12-01T09:36:24-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 208,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
