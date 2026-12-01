@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T09:46:01-05:00",
+ "updatedAt": "2026-12-01T09:51:02-05:00",
  "status": "Markt offen. In Play heute: AVGO, XOM, CVX, COIN, BAC.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 10224.69,
-   "equity": 10224.69,
+   "cash": 5506.95,
+   "equity": 10223.69,
    "realizedPnl": 224.69,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "AVGO",
+     "side": "Long",
+     "qty": 14,
+     "entry": 336.91,
+     "stop": 331.03,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-01T09:51:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 336.91,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -242,13 +256,28 @@
      "pnl": 152.8,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-01T09:51:01-05:00",
+     "action": "BUY",
+     "symbol": "AVGO",
+     "qty": 14,
+     "price": 336.91,
+     "stop": 331.03,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 82.32,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.66x, Gap 2.7%, Ausbruch ueber 334.97, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 45%, Schnitt -0.175R, Seed 19. News: 19 Meldungen, keine schwere.",
+     "trigger": 334.97,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9965.26,
+   "equity": 9938.06,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -261,7 +290,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.73
+     "last": 350.92
     },
     {
      "symbol": "TMO",
@@ -273,7 +302,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 695.57,
+     "last": 691.63,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -335,12 +364,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-05T15:28:59-05:00",
-   "symbol": "HD",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-05T15:28:59-05:00",
    "symbol": "CVS",
@@ -694,6 +717,12 @@
    "symbol": "PLTR",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-01T09:51:01-05:00",
+   "symbol": "AVGO",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.66x, Gap 2.7%, Ausbruch ueber 334.97, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 45%, Schnitt -0.175R, Seed 19. News: 19 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -707,11 +736,11 @@
     "gap": 0.0271,
     "atr": 23.4889,
     "high": 334.9700012207031,
-    "done": false,
-    "last": 333.2,
-    "distPct": -0.53,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 336.71,
+    "distPct": 0.52,
+    "status": "gekauft",
+    "why": "Gekauft zu 336.91"
    },
    {
     "symbol": "XOM",
@@ -720,8 +749,8 @@
     "atr": 3.665,
     "high": 166.02999877929688,
     "done": false,
-    "last": 163.57,
-    "distPct": -1.48,
+    "last": 163.16,
+    "distPct": -1.73,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -732,8 +761,8 @@
     "atr": 4.5086,
     "high": 217.5,
     "done": false,
-    "last": 215.24,
-    "distPct": -1.04,
+    "last": 214.74,
+    "distPct": -1.27,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -744,8 +773,8 @@
     "atr": 7.5296,
     "high": 112.94999694824219,
     "done": false,
-    "last": 111.48,
-    "distPct": -1.3,
+    "last": 112.87,
+    "distPct": -0.07,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -757,15 +786,15 @@
     "high": 49.27000045776367,
     "done": false,
     "last": 49.19,
-    "distPct": -0.15,
+    "distPct": -0.17,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.08,
+  "spyChangePct": 0.29,
   "windowEnd": "2026-12-01T10:35:00-05:00"
  },
- "publishedAt": 1796136361.8083055,
+ "publishedAt": 1796136662.3802297,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5090,14 +5119,32 @@
     1796071800,
     404.02
    ]
+  ],
+  "2026-12-01:AVGO": [
+   [
+    1796135400,
+    333.1
+   ],
+   [
+    1796135700,
+    330.57
+   ],
+   [
+    1796136000,
+    333.2
+   ],
+   [
+    1796136300,
+    336.71
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet AVGO, XOM, CVX, COIN, BAC. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet XOM, CVX, COIN, BAC. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-01T10:35:00-05:00",
   "windowEnd": "2026-12-01T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -5127,7 +5174,7 @@
     "turnover": 8.22,
     "fees": 18.0,
     "feeSharePct": 2.3,
-    "slippageCost": 46.25,
+    "slippageCost": 49.05,
     "days": 6,
     "byMonth": {
      "2026-11": 224.69
@@ -5159,7 +5206,7 @@
      "turnover": 7.7,
      "fees": 16.0,
      "feeSharePct": 2.2,
-     "slippageCost": 46.25,
+     "slippageCost": 49.05,
      "days": 5,
      "byMonth": {
       "2026-11": 192.07
@@ -5212,9 +5259,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T09:46:01-05:00",
+  "at": "2026-12-01T09:51:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 13,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -5600,6 +5647,29 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1796072161-PANW-18",
    "createdAt": "2026-11-30T15:56:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "AVGO",
+   "type": "market",
+   "signalAt": "2026-12-01T09:50:00-05:00",
+   "refPrice": 336.71,
+   "requestedQty": 14,
+   "executedAt": "2026-12-01T09:51:01-05:00",
+   "filledQty": 14,
+   "fillPrice": 336.91,
+   "costPerShare": 0.2,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 331.03,
+    "plannedRisk": 82.32
+   },
+   "id": "1796136661-AVGO-19",
+   "createdAt": "2026-12-01T09:51:01-05:00"
   }
  ],
  "review": {
