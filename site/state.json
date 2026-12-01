@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T10:16:01-05:00",
+ "updatedAt": "2026-12-01T10:21:01-05:00",
  "status": "Markt offen. In Play heute: AVGO, XOM, CVX, COIN, BAC.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5506.95,
-   "equity": 10186.17,
+   "equity": 10203.95,
    "realizedPnl": 224.69,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-01T09:51:01-05:00",
      "source": "Yahoo 5m",
-     "last": 334.23,
+     "last": 335.5,
      "strategy": "inplay-1"
     }
    ],
@@ -277,7 +277,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9874.01,
+   "equity": 9868.68,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -290,7 +290,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.08
+     "last": 351.02
     },
     {
      "symbol": "TMO",
@@ -302,7 +302,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 682.72,
+     "last": 681.69,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -749,8 +749,8 @@
     "atr": 3.665,
     "high": 166.02999877929688,
     "done": false,
-    "last": 162.76,
-    "distPct": -1.97,
+    "last": 162.96,
+    "distPct": -1.85,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -761,8 +761,8 @@
     "atr": 4.5086,
     "high": 217.5,
     "done": false,
-    "last": 213.96,
-    "distPct": -1.63,
+    "last": 214.5,
+    "distPct": -1.38,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -773,8 +773,8 @@
     "atr": 7.5296,
     "high": 112.94999694824219,
     "done": false,
-    "last": 112.34,
-    "distPct": -0.54,
+    "last": 112.38,
+    "distPct": -0.51,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -785,16 +785,16 @@
     "atr": 1.1005,
     "high": 49.27000045776367,
     "done": false,
-    "last": 48.92,
-    "distPct": -0.7,
+    "last": 49.0,
+    "distPct": -0.55,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.22,
+  "spyChangePct": -0.1,
   "windowEnd": "2026-12-01T10:35:00-05:00"
  },
- "publishedAt": 1796138161.597974,
+ "publishedAt": 1796138461.394285,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5156,6 +5156,10 @@
    [
     1796137800,
     334.23
+   ],
+   [
+    1796138100,
+    335.5
    ]
   ]
  },
@@ -5279,7 +5283,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T10:16:01-05:00",
+  "at": "2026-12-01T10:21:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 12,
   "failed": 0,
