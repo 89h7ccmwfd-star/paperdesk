@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T10:36:02-05:00",
+ "updatedAt": "2026-12-01T10:41:02-05:00",
  "status": "Markt offen. In Play heute: AVGO, XOM, CVX, COIN, BAC.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 521.19,
-   "equity": 10240.33,
+   "equity": 10216.67,
    "realizedPnl": 224.69,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-01T09:51:01-05:00",
      "source": "Yahoo 5m",
-     "last": 338.17,
+     "last": 338.24,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-01T10:36:01-05:00",
      "source": "Yahoo 5m",
-     "last": 113.29,
+     "last": 112.73,
      "strategy": "inplay-1"
     }
    ],
@@ -305,7 +305,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9899.5,
+   "equity": 9903.83,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -318,7 +318,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.4
+     "last": 351.41
     },
     {
      "symbol": "TMO",
@@ -330,7 +330,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 686.27,
+     "last": 686.6,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -819,7 +819,7 @@
     "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": 0.13,
+  "spyChangePct": 0.25,
   "windowEnd": "2026-12-01T10:35:00-05:00"
  },
  "publishedAt": 1796139362.335771,
@@ -5200,6 +5200,10 @@
    [
     1796139000,
     338.17
+   ],
+   [
+    1796139300,
+    338.24
    ]
   ],
   "2026-12-01:COIN": [
@@ -5254,6 +5258,10 @@
    [
     1796139000,
     113.22
+   ],
+   [
+    1796139300,
+    112.73
    ]
   ]
  },
@@ -5377,9 +5385,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T10:36:02-05:00",
+  "at": "2026-12-01T10:41:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 14,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
