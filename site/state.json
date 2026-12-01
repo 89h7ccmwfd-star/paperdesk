@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T15:51:02-05:00",
+ "updatedAt": "2026-12-01T15:56:02-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5418.71,
-   "equity": 10235.83,
-   "realizedPnl": 136.45,
-   "positions": [
-    {
-     "symbol": "AVGO",
-     "side": "Long",
-     "qty": 14,
-     "entry": 336.91,
-     "stop": 331.03,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-01T09:51:01-05:00",
-     "source": "Yahoo 5m",
-     "last": 344.08,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 10221.25,
+   "equity": 10221.25,
+   "realizedPnl": 221.25,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -297,13 +283,24 @@
      "pnl": -88.24,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-01T15:56:01-05:00",
+     "action": "SELL",
+     "symbol": "AVGO",
+     "qty": 14,
+     "price": 343.11,
+     "fee": 1.0,
+     "pnl": 84.8,
+     "source": "Yahoo 5m",
+     "reason": "Flat by, Tagesschluss"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9860.3,
+   "equity": 9840.5,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -316,7 +313,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.24
+     "last": 351.49
     },
     {
      "symbol": "TMO",
@@ -328,7 +325,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 680.43,
+     "last": 677.53,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -820,7 +817,7 @@
   "spyChangePct": 0.55,
   "windowEnd": "2026-12-01T10:35:00-05:00"
  },
- "publishedAt": 1796157662.178868,
+ "publishedAt": 1796158562.4740684,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5450,6 +5447,10 @@
    [
     1796157900,
     344.08
+   ],
+   [
+    1796158200,
+    343.32
    ]
   ],
   "2026-12-01:COIN": [
@@ -5756,13 +5757,17 @@
    [
     1796157900,
     110.81
+   ],
+   [
+    1796158200,
+    110.01
    ]
   ]
  },
  "plan": {
   "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
-  "next": "2026-12-01T15:55:00-05:00",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-01T10:35:00-05:00",
   "dayBuys": 2,
   "maxDayTrades": 3
@@ -5770,68 +5775,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 10,
+    "trades": 11,
     "strategy": "alle",
-    "netPnl": 136.45,
-    "returnPct": 1.36,
-    "winRate": 0.4,
-    "avgWin": 124.46,
+    "netPnl": 221.25,
+    "returnPct": 2.21,
+    "winRate": 0.4545,
+    "avgWin": 116.53,
     "avgLoss": -60.23,
-    "profitFactor": 1.378,
-    "expectancy": 13.65,
+    "profitFactor": 1.612,
+    "expectancy": 20.11,
     "expectancyCI": {
-     "low": -42.64,
-     "high": 77.297
+     "low": -32.9,
+     "high": 78.55272727272728
     },
-    "avgR": 0.103,
-    "sharpe": 2.05,
-    "sortino": 4.77,
+    "avgR": 0.188,
+    "sharpe": 3.37,
+    "sortino": 8.58,
     "maxDrawdown": -273.15,
     "maxDrawdownPct": -2.64,
-    "recoveryFactor": 0.5,
-    "avgHoldMin": 184.3,
-    "exposurePct": 67.5,
-    "turnover": 9.21,
-    "fees": 20.0,
+    "recoveryFactor": 0.81,
+    "avgHoldMin": 200.8,
+    "exposurePct": 80.9,
+    "turnover": 10.16,
+    "fees": 22.0,
     "feeSharePct": 2.3,
-    "slippageCost": 55.2,
+    "slippageCost": 58.14,
     "days": 7,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -88.24
+     "2026-12": -3.44
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 9,
+     "trades": 10,
      "strategy": "inplay-1",
-     "netPnl": 103.83,
-     "returnPct": 1.04,
-     "winRate": 0.3333,
-     "avgWin": 155.07,
+     "netPnl": 188.63,
+     "returnPct": 1.89,
+     "winRate": 0.4,
+     "avgWin": 137.5,
      "avgLoss": -60.23,
-     "profitFactor": 1.287,
-     "expectancy": 11.54,
+     "profitFactor": 1.522,
+     "expectancy": 18.86,
      "expectancyCI": {
-      "low": -54.38777777777778,
-      "high": 83.94222222222223
+      "low": -42.37499999999999,
+      "high": 85.057
      },
-     "avgR": 0.035,
-     "sharpe": 1.69,
-     "sortino": 3.98,
+     "avgR": 0.135,
+     "sharpe": 3.07,
+     "sortino": 7.93,
      "maxDrawdown": -273.15,
      "maxDrawdownPct": -2.65,
-     "recoveryFactor": 0.38,
-     "avgHoldMin": 171.0,
-     "exposurePct": 65.8,
-     "turnover": 8.69,
-     "fees": 18.0,
+     "recoveryFactor": 0.69,
+     "avgHoldMin": 190.4,
+     "exposurePct": 81.4,
+     "turnover": 9.64,
+     "fees": 20.0,
      "feeSharePct": 2.2,
-     "slippageCost": 55.2,
+     "slippageCost": 58.14,
      "days": 6,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -88.24
+      "2026-12": -3.44
      }
     },
     "vor Versionierung": {
@@ -5881,7 +5886,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T15:51:02-05:00",
+  "at": "2026-12-01T15:56:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
@@ -6333,6 +6338,24 @@
    "reason": "Stop",
    "id": "1796142361-COIN-21",
    "createdAt": "2026-12-01T11:26:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "AVGO",
+   "type": "market",
+   "executedAt": "2026-12-01T15:56:01-05:00",
+   "requestedQty": 14,
+   "filledQty": 14,
+   "refPrice": 343.32,
+   "fillPrice": 343.11,
+   "costPerShare": 0.21,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Flat by, Tagesschluss",
+   "id": "1796158561-AVGO-22",
+   "createdAt": "2026-12-01T15:56:01-05:00"
   }
  ],
  "review": {
