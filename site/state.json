@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T10:31:01-05:00",
+ "updatedAt": "2026-12-01T10:36:02-05:00",
  "status": "Markt offen. In Play heute: AVGO, XOM, CVX, COIN, BAC.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5506.95,
-   "equity": 10210.67,
+   "cash": 521.19,
+   "equity": 10240.33,
    "realizedPnl": 224.69,
    "positions": [
     {
@@ -19,7 +19,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-01T09:51:01-05:00",
      "source": "Yahoo 5m",
-     "last": 335.98,
+     "last": 338.17,
+     "strategy": "inplay-1"
+    },
+    {
+     "symbol": "COIN",
+     "side": "Long",
+     "qty": 44,
+     "entry": 113.29,
+     "stop": 111.4,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-01T10:36:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 113.29,
      "strategy": "inplay-1"
     }
    ],
@@ -271,13 +284,28 @@
      "reason": "In Play: Volumen 1.66x, Gap 2.7%, Ausbruch ueber 334.97, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 45%, Schnitt -0.175R, Seed 19. News: 19 Meldungen, keine schwere.",
      "trigger": 334.97,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-01T10:36:01-05:00",
+     "action": "BUY",
+     "symbol": "COIN",
+     "qty": 44,
+     "price": 113.29,
+     "stop": 111.4,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 83.16,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.39x, Gap 6.9%, Ausbruch ueber 112.95, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 53%, Schnitt -0.134R, Seed 19. News: 19 Meldungen, keine schwere.",
+     "trigger": 112.95,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9888.82,
+   "equity": 9899.5,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -290,7 +318,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.17
+     "last": 350.4
     },
     {
      "symbol": "TMO",
@@ -302,7 +330,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 684.81,
+     "last": 686.27,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -364,30 +392,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-05T15:28:59-05:00",
-   "symbol": "CVS",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-05T15:28:59-05:00",
-   "symbol": "AXP",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-05T15:28:59-05:00",
-   "symbol": "LOW",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-05T15:28:59-05:00",
-   "symbol": "TGT",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-06T13:37:48-05:00",
    "symbol": "NVDA",
@@ -723,6 +727,30 @@
    "symbol": "AVGO",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.66x, Gap 2.7%, Ausbruch ueber 334.97, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 45%, Schnitt -0.175R, Seed 19. News: 19 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-01T10:36:00-05:00",
+   "symbol": "XOM",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-01T10:36:01-05:00",
+   "symbol": "CVX",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-01T10:36:01-05:00",
+   "symbol": "BAC",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-01T10:36:01-05:00",
+   "symbol": "COIN",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.39x, Gap 6.9%, Ausbruch ueber 112.95, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 53%, Schnitt -0.134R, Seed 19. News: 19 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -748,11 +776,11 @@
     "gap": 0.0198,
     "atr": 3.665,
     "high": 166.02999877929688,
-    "done": false,
-    "last": 163.1,
-    "distPct": -1.76,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 163.24,
+    "distPct": -1.68,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "CVX",
@@ -760,11 +788,11 @@
     "gap": 0.0184,
     "atr": 4.5086,
     "high": 217.5,
-    "done": false,
-    "last": 214.53,
-    "distPct": -1.37,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 214.85,
+    "distPct": -1.22,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "COIN",
@@ -772,11 +800,11 @@
     "gap": 0.0689,
     "atr": 7.5296,
     "high": 112.94999694824219,
-    "done": false,
-    "last": 112.68,
-    "distPct": -0.23,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 113.22,
+    "distPct": 0.24,
+    "status": "gekauft",
+    "why": "Gekauft zu 113.29"
    },
    {
     "symbol": "BAC",
@@ -784,17 +812,17 @@
     "gap": 0.012,
     "atr": 1.1005,
     "high": 49.27000045776367,
-    "done": false,
-    "last": 49.0,
-    "distPct": -0.55,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 49.04,
+    "distPct": -0.46,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.02,
+  "spyChangePct": 0.13,
   "windowEnd": "2026-12-01T10:35:00-05:00"
  },
- "publishedAt": 1796139061.5396082,
+ "publishedAt": 1796139362.335771,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5168,15 +5196,73 @@
    [
     1796138700,
     335.98
+   ],
+   [
+    1796139000,
+    338.17
+   ]
+  ],
+  "2026-12-01:COIN": [
+   [
+    1796135400,
+    112.81
+   ],
+   [
+    1796135700,
+    110.88
+   ],
+   [
+    1796136000,
+    111.48
+   ],
+   [
+    1796136300,
+    112.87
+   ],
+   [
+    1796136600,
+    112.73
+   ],
+   [
+    1796136900,
+    112.95
+   ],
+   [
+    1796137200,
+    112.75
+   ],
+   [
+    1796137500,
+    112.0
+   ],
+   [
+    1796137800,
+    112.34
+   ],
+   [
+    1796138100,
+    112.38
+   ],
+   [
+    1796138400,
+    111.74
+   ],
+   [
+    1796138700,
+    112.68
+   ],
+   [
+    1796139000,
+    113.22
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet XOM, CVX, COIN, BAC. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-01T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-01T15:55:00-05:00",
   "windowEnd": "2026-12-01T10:35:00-05:00",
-  "dayBuys": 1,
+  "dayBuys": 2,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -5291,9 +5377,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T10:31:01-05:00",
+  "at": "2026-12-01T10:36:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 12,
+  "requests": 14,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -5702,6 +5788,29 @@
    },
    "id": "1796136661-AVGO-19",
    "createdAt": "2026-12-01T09:51:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "COIN",
+   "type": "market",
+   "signalAt": "2026-12-01T10:35:00-05:00",
+   "refPrice": 113.2201,
+   "requestedQty": 44,
+   "executedAt": "2026-12-01T10:36:01-05:00",
+   "filledQty": 44,
+   "fillPrice": 113.29,
+   "costPerShare": 0.0699,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 111.4,
+    "plannedRisk": 83.16
+   },
+   "id": "1796139361-COIN-20",
+   "createdAt": "2026-12-01T10:36:01-05:00"
   }
  ],
  "review": {
