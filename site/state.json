@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-01T15:26:02-05:00",
- "status": "Markt offen. In Play heute: AVGO, XOM, CVX, COIN, BAC.",
+ "updatedAt": "2026-12-01T15:31:02-05:00",
+ "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5418.71,
-   "equity": 10257.39,
+   "equity": 10250.25,
    "realizedPnl": 136.45,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-01T09:51:01-05:00",
      "source": "Yahoo 5m",
-     "last": 345.62,
+     "last": 345.11,
      "strategy": "inplay-1"
     }
    ],
@@ -303,7 +303,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9856.96,
+   "equity": 9849.01,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -316,7 +316,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.62
+     "last": 350.88
     },
     {
      "symbol": "TMO",
@@ -328,7 +328,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 680.13,
+     "last": 678.92,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -5430,6 +5430,10 @@
    [
     1796156400,
     345.62
+   ],
+   [
+    1796156700,
+    345.11
    ]
   ],
   "2026-12-01:COIN": [
@@ -5716,6 +5720,10 @@
    [
     1796156400,
     110.28
+   ],
+   [
+    1796156700,
+    109.86
    ]
   ]
  },
@@ -5841,9 +5849,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-01T15:26:02-05:00",
+  "at": "2026-12-01T15:31:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 9,
+  "requests": 8,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
