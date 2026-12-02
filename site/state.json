@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T10:56:01-05:00",
+ "updatedAt": "2026-12-02T11:01:01-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5156.87,
-   "equity": 10147.92,
+   "equity": 10142.73,
    "realizedPnl": 154.11,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-02T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 28.85,
+     "last": 28.82,
      "strategy": "inplay-1"
     }
    ],
@@ -381,7 +381,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9963.12,
+   "equity": 9972.42,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -394,7 +394,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.92
+     "last": 351.23
     },
     {
      "symbol": "TMO",
@@ -406,7 +406,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 695.21,
+     "last": 696.45,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -895,7 +895,7 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.0,
+  "spyChangePct": 0.11,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
  "publishedAt": 1796223961.9028606,
@@ -5912,6 +5912,10 @@
    [
     1796226600,
     1002.39
+   ],
+   [
+    1796226900,
+    1000.61
    ]
   ],
   "2026-12-02:LLY": [
@@ -5973,7 +5977,7 @@
    ],
    [
     1796226000,
-    1419.0
+    1419.02
    ],
    [
     1796226300,
@@ -5982,6 +5986,10 @@
    [
     1796226600,
     1419.19
+   ],
+   [
+    1796226900,
+    1418.27
    ]
   ],
   "2026-12-02:PFE": [
@@ -6052,6 +6060,10 @@
    [
     1796226600,
     28.85
+   ],
+   [
+    1796226900,
+    28.82
    ]
   ]
  },
@@ -6177,7 +6189,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T10:56:01-05:00",
+  "at": "2026-12-02T11:01:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
