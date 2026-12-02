@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T09:46:02-05:00",
+ "updatedAt": "2026-12-02T09:51:02-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 6165.77,
-   "equity": 10220.25,
+   "cash": 1907.29,
+   "equity": 10197.45,
    "realizedPnl": 221.25,
    "positions": [
     {
@@ -19,7 +19,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-02T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 1013.62,
+     "last": 1008.17,
+     "strategy": "inplay-1"
+    },
+    {
+     "symbol": "LLY",
+     "side": "Long",
+     "qty": 3,
+     "entry": 1419.16,
+     "stop": 1409.67,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-02T09:51:02-05:00",
+     "source": "Yahoo 5m",
+     "last": 1419.16,
      "strategy": "inplay-1"
     }
    ],
@@ -323,13 +336,28 @@
      "reason": "In Play: Volumen 5.81x, Gap 1.2%, Ausbruch ueber 1007.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.065R, Seed 19. News: 2 Meldungen, keine schwere.",
      "trigger": 1007.0,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-02T09:51:02-05:00",
+     "action": "BUY",
+     "symbol": "LLY",
+     "qty": 3,
+     "price": 1419.16,
+     "stop": 1409.67,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 28.47,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 2.25x, Gap 0.9%, Ausbruch ueber 1417.54, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 70%, Schnitt -0.255R, Seed 19. News: 15 Meldungen, keine schwere.",
+     "trigger": 1417.54,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9956.96,
+   "equity": 9973.93,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -342,7 +370,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.43
+     "last": 350.55
     },
     {
      "symbol": "TMO",
@@ -354,7 +382,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 694.47,
+     "last": 696.86,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -416,18 +444,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-06T13:37:48-05:00",
-   "symbol": "INTC",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch verpasst, Bot lief zu spaet"
-  },
-  {
-   "timestamp": "2026-11-06T13:37:48-05:00",
-   "symbol": "GOOGL",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch verpasst, Bot lief zu spaet"
-  },
   {
    "timestamp": "2026-11-09T09:41:02-05:00",
    "symbol": "AMAT",
@@ -775,6 +791,18 @@
    "symbol": "REGN",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 5.81x, Gap 1.2%, Ausbruch ueber 1007.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.065R, Seed 19. News: 2 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-02T09:51:02-05:00",
+   "symbol": "LLY",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 2.25x, Gap 0.9%, Ausbruch ueber 1417.54, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 70%, Schnitt -0.255R, Seed 19. News: 15 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-02T09:51:02-05:00",
+   "symbol": "AMGN",
+   "outcome": "aussortiert",
+   "detail": "zu wenig virtuelles Geld"
   }
  ],
  "inPlay": {
@@ -800,11 +828,11 @@
     "gap": 0.0089,
     "atr": 37.921,
     "high": 1417.5400390625,
-    "done": false,
-    "last": 1413.85,
-    "distPct": -0.26,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 1418.31,
+    "distPct": 0.05,
+    "status": "gekauft",
+    "why": "Gekauft zu 1419.16"
    },
    {
     "symbol": "AMGN",
@@ -812,11 +840,11 @@
     "gap": 0.0135,
     "atr": 12.0445,
     "high": 483.1099853515625,
-    "done": false,
-    "last": 481.77,
-    "distPct": -0.28,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 483.71,
+    "distPct": 0.12,
+    "status": "aussortiert",
+    "why": "zu wenig virtuelles Geld"
    },
    {
     "symbol": "PFE",
@@ -825,8 +853,8 @@
     "atr": 0.6062,
     "high": 28.81999969482422,
     "done": false,
-    "last": 28.76,
-    "distPct": -0.21,
+    "last": 28.8,
+    "distPct": -0.09,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -843,10 +871,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.07,
+  "spyChangePct": 0.32,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
- "publishedAt": 1796222762.2012744,
+ "publishedAt": 1796223062.8660593,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5804,15 +5832,37 @@
    [
     1796222400,
     1013.01
+   ],
+   [
+    1796222700,
+    1008.17
+   ]
+  ],
+  "2026-12-02:LLY": [
+   [
+    1796221800,
+    1412.39
+   ],
+   [
+    1796222100,
+    1405.22
+   ],
+   [
+    1796222400,
+    1413.85
+   ],
+   [
+    1796222700,
+    1418.31
    ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet LLY, AMGN, PFE. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet PFE. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-02T10:35:00-05:00",
   "windowEnd": "2026-12-02T10:35:00-05:00",
-  "dayBuys": 1,
+  "dayBuys": 2,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -5929,9 +5979,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T09:46:02-05:00",
+  "at": "2026-12-02T09:51:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 12,
+  "requests": 13,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -6422,6 +6472,44 @@
    },
    "id": "1796222761-REGN-23",
    "createdAt": "2026-12-02T09:46:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "LLY",
+   "type": "market",
+   "signalAt": "2026-12-02T09:50:00-05:00",
+   "refPrice": 1418.3101,
+   "requestedQty": 3,
+   "executedAt": "2026-12-02T09:51:02-05:00",
+   "filledQty": 3,
+   "fillPrice": 1419.16,
+   "costPerShare": 0.8499,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 1409.67,
+    "plannedRisk": 28.47
+   },
+   "id": "1796223062-LLY-24",
+   "createdAt": "2026-12-02T09:51:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "AMGN",
+   "type": "market",
+   "signalAt": "2026-12-02T09:50:00-05:00",
+   "refPrice": 483.71,
+   "requestedQty": 10,
+   "filledQty": 0,
+   "status": "rejected",
+   "reason": "zu wenig virtuelles Geld",
+   "id": "1796223062-AMGN-25",
+   "createdAt": "2026-12-02T09:51:02-05:00"
   }
  ],
  "review": {
