@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T09:56:01-05:00",
+ "updatedAt": "2026-12-02T10:01:01-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 6132.75,
-   "equity": 10171.11,
+   "cash": 1135.51,
+   "equity": 10171.43,
    "realizedPnl": 188.23,
    "positions": [
     {
@@ -19,7 +19,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-02T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 1009.59,
+     "last": 1009.92,
+     "strategy": "inplay-1"
+    },
+    {
+     "symbol": "PFE",
+     "side": "Long",
+     "qty": 173,
+     "entry": 28.88,
+     "stop": 28.72,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-02T10:01:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 28.88,
      "strategy": "inplay-1"
     }
    ],
@@ -349,13 +362,28 @@
      "pnl": -33.02,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-02T10:01:01-05:00",
+     "action": "BUY",
+     "symbol": "PFE",
+     "qty": 173,
+     "price": 28.88,
+     "stop": 28.72,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 27.68,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.37x, Gap 0.6%, Ausbruch ueber 28.82, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.142R, Seed 19. News: 12 Meldungen, keine schwere.",
+     "trigger": 28.82,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9973.58,
+   "equity": 9981.4,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -368,7 +396,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.25
+     "last": 350.89
     },
     {
      "symbol": "TMO",
@@ -380,7 +408,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 696.61,
+     "last": 697.83,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -442,12 +470,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-09T09:41:02-05:00",
-   "symbol": "AMAT",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 3.1x, Gap 3.1%, Ausbruch ueber 352.04, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 52%, Schnitt -0.135R, Seed 19. News: 18 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-11-09T09:41:03-05:00",
    "symbol": "AVGO",
@@ -801,6 +823,12 @@
    "symbol": "AMGN",
    "outcome": "aussortiert",
    "detail": "zu wenig virtuelles Geld"
+  },
+  {
+   "timestamp": "2026-12-02T10:01:01-05:00",
+   "symbol": "PFE",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.37x, Gap 0.6%, Ausbruch ueber 28.82, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.142R, Seed 19. News: 12 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -850,11 +878,11 @@
     "gap": 0.0062,
     "atr": 0.6062,
     "high": 28.81999969482422,
-    "done": false,
-    "last": 28.77,
-    "distPct": -0.16,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 28.86,
+    "distPct": 0.16,
+    "status": "gekauft",
+    "why": "Gekauft zu 28.88"
    },
    {
     "symbol": "AXP",
@@ -869,10 +897,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.36,
+  "spyChangePct": 0.27,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
- "publishedAt": 1796223361.7132313,
+ "publishedAt": 1796223661.9217858,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5838,6 +5866,10 @@
    [
     1796223000,
     1009.59
+   ],
+   [
+    1796223300,
+    1009.92
    ]
   ],
   "2026-12-02:LLY": [
@@ -5860,15 +5892,45 @@
    [
     1796223000,
     1409.05
+   ],
+   [
+    1796223300,
+    1409.12
+   ]
+  ],
+  "2026-12-02:PFE": [
+   [
+    1796221800,
+    28.79
+   ],
+   [
+    1796222100,
+    28.65
+   ],
+   [
+    1796222400,
+    28.76
+   ],
+   [
+    1796222700,
+    28.8
+   ],
+   [
+    1796223000,
+    28.77
+   ],
+   [
+    1796223300,
+    28.86
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet PFE. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-02T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-02T15:55:00-05:00",
   "windowEnd": "2026-12-02T10:35:00-05:00",
-  "dayBuys": 2,
+  "dayBuys": 3,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -5985,9 +6047,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T09:56:01-05:00",
+  "at": "2026-12-02T10:01:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 12,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -6534,6 +6596,29 @@
    "reason": "Stop",
    "id": "1796223360-LLY-26",
    "createdAt": "2026-12-02T09:56:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "PFE",
+   "type": "market",
+   "signalAt": "2026-12-02T10:00:00-05:00",
+   "refPrice": 28.865,
+   "requestedQty": 173,
+   "executedAt": "2026-12-02T10:01:01-05:00",
+   "filledQty": 173,
+   "fillPrice": 28.88,
+   "costPerShare": 0.015,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 28.72,
+    "plannedRisk": 27.68
+   },
+   "id": "1796223661-PFE-27",
+   "createdAt": "2026-12-02T10:01:01-05:00"
   }
  ],
  "review": {
