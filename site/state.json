@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T09:41:01-05:00",
+ "updatedAt": "2026-12-02T09:46:02-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 10221.25,
-   "equity": 10221.25,
+   "cash": 6165.77,
+   "equity": 10220.25,
    "realizedPnl": 221.25,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "REGN",
+     "side": "Long",
+     "qty": 4,
+     "entry": 1013.62,
+     "stop": 1006.19,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-02T09:46:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 1013.62,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -294,13 +308,28 @@
      "pnl": 84.8,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-02T09:46:01-05:00",
+     "action": "BUY",
+     "symbol": "REGN",
+     "qty": 4,
+     "price": 1013.62,
+     "stop": 1006.19,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 29.72,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 5.81x, Gap 1.2%, Ausbruch ueber 1007.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.065R, Seed 19. News: 2 Meldungen, keine schwere.",
+     "trigger": 1007.0,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9911.77,
+   "equity": 9956.96,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -313,7 +342,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.83
+     "last": 350.43
     },
     {
      "symbol": "TMO",
@@ -325,7 +354,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 687.9,
+     "last": 694.47,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -387,12 +416,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-06T13:37:48-05:00",
-   "symbol": "CSCO",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-06T13:37:48-05:00",
    "symbol": "INTC",
@@ -746,6 +769,12 @@
    "symbol": "AXP",
    "outcome": "aussortiert",
    "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+  },
+  {
+   "timestamp": "2026-12-02T09:46:01-05:00",
+   "symbol": "REGN",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 5.81x, Gap 1.2%, Ausbruch ueber 1007.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.065R, Seed 19. News: 2 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -759,11 +788,11 @@
     "gap": 0.0116,
     "atr": 29.6964,
     "high": 1007.0,
-    "done": false,
-    "last": 1006.61,
-    "distPct": -0.04,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 1013.01,
+    "distPct": 0.6,
+    "status": "gekauft",
+    "why": "Gekauft zu 1013.62"
    },
    {
     "symbol": "LLY",
@@ -772,8 +801,8 @@
     "atr": 37.921,
     "high": 1417.5400390625,
     "done": false,
-    "last": 1405.22,
-    "distPct": -0.87,
+    "last": 1413.85,
+    "distPct": -0.26,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -784,8 +813,8 @@
     "atr": 12.0445,
     "high": 483.1099853515625,
     "done": false,
-    "last": 478.65,
-    "distPct": -0.92,
+    "last": 481.77,
+    "distPct": -0.28,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -796,8 +825,8 @@
     "atr": 0.6062,
     "high": 28.81999969482422,
     "done": false,
-    "last": 28.65,
-    "distPct": -0.59,
+    "last": 28.76,
+    "distPct": -0.21,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -814,10 +843,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": -0.11,
+  "spyChangePct": 0.07,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
- "publishedAt": 1796222461.250812,
+ "publishedAt": 1796222762.2012744,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5762,14 +5791,28 @@
     1796158200,
     110.01
    ]
+  ],
+  "2026-12-02:REGN": [
+   [
+    1796221800,
+    1006.12
+   ],
+   [
+    1796222100,
+    1006.61
+   ],
+   [
+    1796222400,
+    1013.01
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet REGN, LLY, AMGN, PFE. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet LLY, AMGN, PFE. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-02T10:35:00-05:00",
   "windowEnd": "2026-12-02T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -5886,9 +5929,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T09:41:01-05:00",
+  "at": "2026-12-02T09:46:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 12,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -6356,6 +6399,29 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1796158561-AVGO-22",
    "createdAt": "2026-12-01T15:56:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "REGN",
+   "type": "market",
+   "signalAt": "2026-12-02T09:45:00-05:00",
+   "refPrice": 1013.01,
+   "requestedQty": 4,
+   "executedAt": "2026-12-02T09:46:01-05:00",
+   "filledQty": 4,
+   "fillPrice": 1013.62,
+   "costPerShare": 0.61,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 1006.19,
+    "plannedRisk": 29.72
+   },
+   "id": "1796222761-REGN-23",
+   "createdAt": "2026-12-02T09:46:01-05:00"
   }
  ],
  "review": {
