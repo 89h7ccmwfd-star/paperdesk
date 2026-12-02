@@ -1,13 +1,13 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T09:51:02-05:00",
+ "updatedAt": "2026-12-02T09:56:01-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 1907.29,
-   "equity": 10197.45,
-   "realizedPnl": 221.25,
+   "cash": 6132.75,
+   "equity": 10171.11,
+   "realizedPnl": 188.23,
    "positions": [
     {
      "symbol": "REGN",
@@ -19,20 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-02T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 1008.17,
-     "strategy": "inplay-1"
-    },
-    {
-     "symbol": "LLY",
-     "side": "Long",
-     "qty": 3,
-     "entry": 1419.16,
-     "stop": 1409.67,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-02T09:51:02-05:00",
-     "source": "Yahoo 5m",
-     "last": 1419.16,
+     "last": 1009.59,
      "strategy": "inplay-1"
     }
    ],
@@ -351,13 +338,24 @@
      "reason": "In Play: Volumen 2.25x, Gap 0.9%, Ausbruch ueber 1417.54, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 70%, Schnitt -0.255R, Seed 19. News: 15 Meldungen, keine schwere.",
      "trigger": 1417.54,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-02T09:55:00-05:00",
+     "action": "SELL",
+     "symbol": "LLY",
+     "qty": 3,
+     "price": 1408.82,
+     "fee": 1.0,
+     "pnl": -33.02,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9973.93,
+   "equity": 9973.58,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -370,7 +368,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.55
+     "last": 351.25
     },
     {
      "symbol": "TMO",
@@ -382,7 +380,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 696.86,
+     "last": 696.61,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -853,8 +851,8 @@
     "atr": 0.6062,
     "high": 28.81999969482422,
     "done": false,
-    "last": 28.8,
-    "distPct": -0.09,
+    "last": 28.77,
+    "distPct": -0.16,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -871,10 +869,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.32,
+  "spyChangePct": 0.36,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
- "publishedAt": 1796223062.8660593,
+ "publishedAt": 1796223361.7132313,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5836,6 +5834,10 @@
    [
     1796222700,
     1008.17
+   ],
+   [
+    1796223000,
+    1009.59
    ]
   ],
   "2026-12-02:LLY": [
@@ -5854,6 +5856,10 @@
    [
     1796222700,
     1418.31
+   ],
+   [
+    1796223000,
+    1409.05
    ]
   ]
  },
@@ -5868,68 +5874,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 11,
+    "trades": 12,
     "strategy": "alle",
-    "netPnl": 221.25,
-    "returnPct": 2.21,
-    "winRate": 0.4545,
+    "netPnl": 188.23,
+    "returnPct": 1.88,
+    "winRate": 0.4167,
     "avgWin": 116.53,
-    "avgLoss": -60.23,
-    "profitFactor": 1.612,
-    "expectancy": 20.11,
+    "avgLoss": -56.34,
+    "profitFactor": 1.477,
+    "expectancy": 15.69,
     "expectancyCI": {
-     "low": -32.9,
-     "high": 78.55272727272728
+     "low": -33.471666666666664,
+     "high": 71.09333333333333
     },
-    "avgR": 0.188,
-    "sharpe": 3.37,
-    "sortino": 8.58,
+    "avgR": 0.075,
+    "sharpe": 2.7,
+    "sortino": 6.74,
     "maxDrawdown": -273.15,
     "maxDrawdownPct": -2.64,
-    "recoveryFactor": 0.81,
-    "avgHoldMin": 200.8,
-    "exposurePct": 80.9,
-    "turnover": 10.16,
-    "fees": 22.0,
-    "feeSharePct": 2.3,
-    "slippageCost": 58.14,
-    "days": 7,
+    "recoveryFactor": 0.69,
+    "avgHoldMin": 184.4,
+    "exposurePct": 70.9,
+    "turnover": 11.01,
+    "fees": 24.0,
+    "feeSharePct": 2.5,
+    "slippageCost": 63.24,
+    "days": 8,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -3.44
+     "2026-12": -36.46
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 10,
+     "trades": 11,
      "strategy": "inplay-1",
-     "netPnl": 188.63,
-     "returnPct": 1.89,
-     "winRate": 0.4,
+     "netPnl": 155.61,
+     "returnPct": 1.56,
+     "winRate": 0.3636,
      "avgWin": 137.5,
-     "avgLoss": -60.23,
-     "profitFactor": 1.522,
-     "expectancy": 18.86,
+     "avgLoss": -56.34,
+     "profitFactor": 1.395,
+     "expectancy": 14.15,
      "expectancyCI": {
-      "low": -42.37499999999999,
-      "high": 85.057
+      "low": -41.53909090909091,
+      "high": 73.50454545454546
      },
-     "avgR": 0.135,
-     "sharpe": 3.07,
-     "sortino": 7.93,
+     "avgR": 0.017,
+     "sharpe": 2.37,
+     "sortino": 6.0,
      "maxDrawdown": -273.15,
      "maxDrawdownPct": -2.65,
-     "recoveryFactor": 0.69,
-     "avgHoldMin": 190.4,
-     "exposurePct": 81.4,
-     "turnover": 9.64,
-     "fees": 20.0,
-     "feeSharePct": 2.2,
-     "slippageCost": 58.14,
-     "days": 6,
+     "recoveryFactor": 0.57,
+     "avgHoldMin": 173.4,
+     "exposurePct": 69.9,
+     "turnover": 10.49,
+     "fees": 22.0,
+     "feeSharePct": 2.3,
+     "slippageCost": 63.24,
+     "days": 7,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -3.44
+      "2026-12": -36.46
      }
     },
     "vor Versionierung": {
@@ -5979,9 +5985,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T09:51:02-05:00",
+  "at": "2026-12-02T09:56:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 13,
+  "requests": 11,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -6510,6 +6516,24 @@
    "reason": "zu wenig virtuelles Geld",
    "id": "1796223062-AMGN-25",
    "createdAt": "2026-12-02T09:51:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "LLY",
+   "type": "stop",
+   "executedAt": "2026-12-02T09:55:00-05:00",
+   "requestedQty": 3,
+   "filledQty": 3,
+   "refPrice": 1409.67,
+   "fillPrice": 1408.82,
+   "costPerShare": 0.85,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796223360-LLY-26",
+   "createdAt": "2026-12-02T09:56:00-05:00"
   }
  ],
  "review": {
