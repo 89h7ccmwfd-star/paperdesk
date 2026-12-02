@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T12:01:01-05:00",
+ "updatedAt": "2026-12-02T12:06:01-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5156.87,
-   "equity": 10132.35,
-   "realizedPnl": 154.11,
-   "positions": [
-    {
-     "symbol": "PFE",
-     "side": "Long",
-     "qty": 173,
-     "entry": 28.88,
-     "stop": 28.72,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-02T10:01:01-05:00",
-     "source": "Yahoo 5m",
-     "last": 28.76,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 10120.97,
+   "equity": 10120.97,
+   "realizedPnl": 120.97,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -375,13 +361,24 @@
      "pnl": -34.12,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-02T12:05:00-05:00",
+     "action": "SELL",
+     "symbol": "PFE",
+     "qty": 173,
+     "price": 28.7,
+     "fee": 1.0,
+     "pnl": -33.14,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9985.9,
+   "equity": 9980.87,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -394,7 +391,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.39
+     "last": 350.87
     },
     {
      "symbol": "TMO",
@@ -406,7 +403,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 698.33,
+     "last": 697.76,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -895,10 +892,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.16,
+  "spyChangePct": 0.1,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
- "publishedAt": 1796227562.2719703,
+ "publishedAt": 1796231161.8916364,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5964,6 +5961,10 @@
    [
     1796230500,
     1007.61
+   ],
+   [
+    1796230800,
+    1010.0
    ]
   ],
   "2026-12-02:LLY": [
@@ -6077,7 +6078,7 @@
    ],
    [
     1796229900,
-    1415.19
+    1415.0
    ],
    [
     1796230200,
@@ -6086,6 +6087,10 @@
    [
     1796230500,
     1414.31
+   ],
+   [
+    1796230800,
+    1413.78
    ]
   ],
   "2026-12-02:PFE": [
@@ -6208,13 +6213,17 @@
    [
     1796230500,
     28.76
+   ],
+   [
+    1796230800,
+    28.73
    ]
   ]
  },
  "plan": {
   "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
-  "next": "2026-12-02T15:55:00-05:00",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-02T10:35:00-05:00",
   "dayBuys": 3,
   "maxDayTrades": 3
@@ -6222,68 +6231,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 13,
+    "trades": 14,
     "strategy": "alle",
-    "netPnl": 154.11,
-    "returnPct": 1.54,
-    "winRate": 0.3846,
+    "netPnl": 120.97,
+    "returnPct": 1.21,
+    "winRate": 0.3571,
     "avgWin": 116.53,
-    "avgLoss": -53.57,
-    "profitFactor": 1.36,
-    "expectancy": 11.85,
+    "avgLoss": -51.3,
+    "profitFactor": 1.262,
+    "expectancy": 8.64,
     "expectancyCI": {
-     "low": -34.00153846153846,
-     "high": 64.37307692307692
+     "low": -34.12285714285714,
+     "high": 56.537142857142854
     },
-    "avgR": -0.019,
-    "sharpe": 2.19,
-    "sortino": 5.26,
+    "avgR": -0.103,
+    "sharpe": 1.71,
+    "sortino": 3.86,
     "maxDrawdown": -273.15,
     "maxDrawdownPct": -2.64,
-    "recoveryFactor": 0.56,
-    "avgHoldMin": 171.6,
-    "exposurePct": 71.5,
-    "turnover": 11.82,
-    "fees": 26.0,
-    "feeSharePct": 2.6,
-    "slippageCost": 68.08,
+    "recoveryFactor": 0.44,
+    "avgHoldMin": 168.2,
+    "exposurePct": 75.5,
+    "turnover": 12.81,
+    "fees": 28.0,
+    "feeSharePct": 2.7,
+    "slippageCost": 74.14,
     "days": 8,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -70.58
+     "2026-12": -103.72
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 12,
+     "trades": 13,
      "strategy": "inplay-1",
-     "netPnl": 121.49,
-     "returnPct": 1.21,
-     "winRate": 0.3333,
+     "netPnl": 88.35,
+     "returnPct": 0.88,
+     "winRate": 0.3077,
      "avgWin": 137.5,
-     "avgLoss": -53.57,
-     "profitFactor": 1.284,
-     "expectancy": 10.12,
+     "avgLoss": -51.3,
+     "profitFactor": 1.191,
+     "expectancy": 6.8,
      "expectancyCI": {
-      "low": -41.29666666666667,
-      "high": 66.32833333333333
+      "low": -41.420769230769224,
+      "high": 59.19615384615385
      },
-     "avgR": -0.08,
-     "sharpe": 1.85,
-     "sortino": 4.48,
+     "avgR": -0.166,
+     "sharpe": 1.35,
+     "sortino": 3.08,
      "maxDrawdown": -273.15,
      "maxDrawdownPct": -2.65,
-     "recoveryFactor": 0.44,
-     "avgHoldMin": 160.6,
-     "exposurePct": 70.6,
-     "turnover": 11.3,
-     "fees": 24.0,
-     "feeSharePct": 2.5,
-     "slippageCost": 68.08,
+     "recoveryFactor": 0.32,
+     "avgHoldMin": 157.7,
+     "exposurePct": 75.1,
+     "turnover": 12.29,
+     "fees": 26.0,
+     "feeSharePct": 2.6,
+     "slippageCost": 74.14,
      "days": 7,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -70.58
+      "2026-12": -103.72
      }
     },
     "vor Versionierung": {
@@ -6333,7 +6342,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T12:01:01-05:00",
+  "at": "2026-12-02T12:06:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
@@ -6923,6 +6932,24 @@
    "reason": "Stop",
    "id": "1796223960-REGN-28",
    "createdAt": "2026-12-02T10:06:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "PFE",
+   "type": "stop",
+   "executedAt": "2026-12-02T12:05:00-05:00",
+   "requestedQty": 173,
+   "filledQty": 173,
+   "refPrice": 28.72,
+   "fillPrice": 28.7,
+   "costPerShare": 0.02,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796231160-PFE-29",
+   "createdAt": "2026-12-02T12:06:00-05:00"
   }
  ],
  "review": {
