@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T15:16:01-05:00",
+ "updatedAt": "2026-12-02T15:16:13-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
@@ -6798,7 +6798,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T15:16:01-05:00",
+  "at": "2026-12-02T15:16:13-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
