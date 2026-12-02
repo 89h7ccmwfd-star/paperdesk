@@ -1,27 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T10:01:01-05:00",
+ "updatedAt": "2026-12-02T10:06:01-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 1135.51,
-   "equity": 10171.43,
-   "realizedPnl": 188.23,
+   "cash": 5156.87,
+   "equity": 10149.65,
+   "realizedPnl": 154.11,
    "positions": [
-    {
-     "symbol": "REGN",
-     "side": "Long",
-     "qty": 4,
-     "entry": 1013.62,
-     "stop": 1006.19,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-02T09:46:01-05:00",
-     "source": "Yahoo 5m",
-     "last": 1009.92,
-     "strategy": "inplay-1"
-    },
     {
      "symbol": "PFE",
      "side": "Long",
@@ -32,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-02T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 28.88,
+     "last": 28.86,
      "strategy": "inplay-1"
     }
    ],
@@ -377,13 +364,24 @@
      "reason": "In Play: Volumen 1.37x, Gap 0.6%, Ausbruch ueber 28.82, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.142R, Seed 19. News: 12 Meldungen, keine schwere.",
      "trigger": 28.82,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-02T10:05:00-05:00",
+     "action": "SELL",
+     "symbol": "REGN",
+     "qty": 4,
+     "price": 1005.59,
+     "fee": 1.0,
+     "pnl": -34.12,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9981.4,
+   "equity": 9980.0,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -396,7 +394,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.89
+     "last": 350.82
     },
     {
      "symbol": "TMO",
@@ -408,7 +406,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 697.83,
+     "last": 697.65,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -897,10 +895,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.27,
+  "spyChangePct": 0.29,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
- "publishedAt": 1796223661.9217858,
+ "publishedAt": 1796223961.9028606,
  "bars": {
   "2026-11-04:V": [
    [
@@ -5870,6 +5868,10 @@
    [
     1796223300,
     1009.92
+   ],
+   [
+    1796223600,
+    1006.13
    ]
   ],
   "2026-12-02:LLY": [
@@ -5896,6 +5898,10 @@
    [
     1796223300,
     1409.12
+   ],
+   [
+    1796223600,
+    1412.0
    ]
   ],
   "2026-12-02:PFE": [
@@ -5922,6 +5928,10 @@
    [
     1796223300,
     28.86
+   ],
+   [
+    1796223600,
+    28.86
    ]
   ]
  },
@@ -5936,68 +5946,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 12,
+    "trades": 13,
     "strategy": "alle",
-    "netPnl": 188.23,
-    "returnPct": 1.88,
-    "winRate": 0.4167,
+    "netPnl": 154.11,
+    "returnPct": 1.54,
+    "winRate": 0.3846,
     "avgWin": 116.53,
-    "avgLoss": -56.34,
-    "profitFactor": 1.477,
-    "expectancy": 15.69,
+    "avgLoss": -53.57,
+    "profitFactor": 1.36,
+    "expectancy": 11.85,
     "expectancyCI": {
-     "low": -33.471666666666664,
-     "high": 71.09333333333333
+     "low": -34.00153846153846,
+     "high": 64.37307692307692
     },
-    "avgR": 0.075,
-    "sharpe": 2.7,
-    "sortino": 6.74,
+    "avgR": -0.019,
+    "sharpe": 2.19,
+    "sortino": 5.26,
     "maxDrawdown": -273.15,
     "maxDrawdownPct": -2.64,
-    "recoveryFactor": 0.69,
-    "avgHoldMin": 184.4,
-    "exposurePct": 70.9,
-    "turnover": 11.01,
-    "fees": 24.0,
-    "feeSharePct": 2.5,
-    "slippageCost": 63.24,
+    "recoveryFactor": 0.56,
+    "avgHoldMin": 171.6,
+    "exposurePct": 71.5,
+    "turnover": 11.82,
+    "fees": 26.0,
+    "feeSharePct": 2.6,
+    "slippageCost": 68.08,
     "days": 8,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -36.46
+     "2026-12": -70.58
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 11,
+     "trades": 12,
      "strategy": "inplay-1",
-     "netPnl": 155.61,
-     "returnPct": 1.56,
-     "winRate": 0.3636,
+     "netPnl": 121.49,
+     "returnPct": 1.21,
+     "winRate": 0.3333,
      "avgWin": 137.5,
-     "avgLoss": -56.34,
-     "profitFactor": 1.395,
-     "expectancy": 14.15,
+     "avgLoss": -53.57,
+     "profitFactor": 1.284,
+     "expectancy": 10.12,
      "expectancyCI": {
-      "low": -41.53909090909091,
-      "high": 73.50454545454546
+      "low": -41.29666666666667,
+      "high": 66.32833333333333
      },
-     "avgR": 0.017,
-     "sharpe": 2.37,
-     "sortino": 6.0,
+     "avgR": -0.08,
+     "sharpe": 1.85,
+     "sortino": 4.48,
      "maxDrawdown": -273.15,
      "maxDrawdownPct": -2.65,
-     "recoveryFactor": 0.57,
-     "avgHoldMin": 173.4,
-     "exposurePct": 69.9,
-     "turnover": 10.49,
-     "fees": 22.0,
-     "feeSharePct": 2.3,
-     "slippageCost": 63.24,
+     "recoveryFactor": 0.44,
+     "avgHoldMin": 160.6,
+     "exposurePct": 70.6,
+     "turnover": 11.3,
+     "fees": 24.0,
+     "feeSharePct": 2.5,
+     "slippageCost": 68.08,
      "days": 7,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -36.46
+      "2026-12": -70.58
      }
     },
     "vor Versionierung": {
@@ -6047,9 +6057,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T10:01:01-05:00",
+  "at": "2026-12-02T10:06:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 12,
+  "requests": 11,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -6619,6 +6629,24 @@
    },
    "id": "1796223661-PFE-27",
    "createdAt": "2026-12-02T10:01:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "REGN",
+   "type": "stop",
+   "executedAt": "2026-12-02T10:05:00-05:00",
+   "requestedQty": 4,
+   "filledQty": 4,
+   "refPrice": 1006.19,
+   "fillPrice": 1005.59,
+   "costPerShare": 0.6,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796223960-REGN-28",
+   "createdAt": "2026-12-02T10:06:00-05:00"
   }
  ],
  "review": {
