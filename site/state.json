@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-02T14:51:02-05:00",
+ "updatedAt": "2026-12-02T14:56:01-05:00",
  "status": "Markt offen. In Play heute: REGN, LLY, AMGN, PFE, AXP.",
  "accounts": {
   "day": {
@@ -378,7 +378,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10027.9,
+   "equity": 10029.29,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -391,7 +391,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 352.02
+     "last": 351.91
     },
     {
      "symbol": "TMO",
@@ -403,7 +403,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 704.15,
+     "last": 704.38,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -892,7 +892,7 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.31,
+  "spyChangePct": 0.28,
   "windowEnd": "2026-12-02T10:35:00-05:00"
  },
  "publishedAt": 1796238662.0135117,
@@ -6097,6 +6097,10 @@
    [
     1796240700,
     998.99
+   ],
+   [
+    1796241000,
+    1000.0
    ]
   ],
   "2026-12-02:LLY": [
@@ -6355,6 +6359,10 @@
    [
     1796240700,
     1412.1
+   ],
+   [
+    1796241000,
+    1411.6
    ]
   ],
   "2026-12-02:PFE": [
@@ -6613,6 +6621,10 @@
    [
     1796240700,
     28.58
+   ],
+   [
+    1796241000,
+    28.58
    ]
   ]
  },
@@ -6738,7 +6750,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-02T14:51:02-05:00",
+  "at": "2026-12-02T14:56:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
