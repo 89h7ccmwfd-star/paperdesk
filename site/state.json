@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-03T09:30:27-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-03T09:36:30-05:00",
+ "status": "Markt offen. In Play heute: NET, PANW, CRWD, MU.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -378,7 +378,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10016.28,
+   "equity": 9953.79,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -391,7 +391,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.04
+     "last": 346.99
     },
     {
      "symbol": "TMO",
@@ -403,7 +403,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 702.77,
+     "last": 695.0,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -827,75 +827,63 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scanned": 98,
-  "matches": 6,
+  "matches": 4,
   "symbols": [
    {
-    "symbol": "REGN",
-    "rv": 5.81,
-    "gap": 0.0116,
-    "atr": 29.6964,
-    "high": 1007.0,
-    "done": true,
-    "last": 1013.01,
-    "distPct": 0.6,
-    "status": "gekauft",
-    "why": "Gekauft zu 1013.62"
+    "symbol": "NET",
+    "rv": 5.34,
+    "gap": 0.1137,
+    "atr": 22.4108,
+    "high": 378.0,
+    "done": false,
+    "last": 370.8,
+    "distPct": -1.9,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "LLY",
-    "rv": 2.25,
-    "gap": 0.0089,
-    "atr": 37.921,
-    "high": 1417.5400390625,
-    "done": true,
-    "last": 1418.31,
-    "distPct": 0.05,
-    "status": "gekauft",
-    "why": "Gekauft zu 1419.16"
+    "symbol": "PANW",
+    "rv": 4.17,
+    "gap": 0.1029,
+    "atr": 22.5672,
+    "high": 461.79998779296875,
+    "done": false,
+    "last": 455.53,
+    "distPct": -1.36,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "AMGN",
-    "rv": 1.75,
-    "gap": 0.0135,
-    "atr": 12.0445,
-    "high": 483.1099853515625,
-    "done": true,
-    "last": 483.71,
-    "distPct": 0.12,
-    "status": "aussortiert",
-    "why": "zu wenig virtuelles Geld"
+    "symbol": "CRWD",
+    "rv": 3.41,
+    "gap": 0.0887,
+    "atr": 15.9757,
+    "high": 271.1099853515625,
+    "done": false,
+    "last": 265.85,
+    "distPct": -1.94,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "PFE",
-    "rv": 1.37,
-    "gap": 0.0062,
-    "atr": 0.6062,
-    "high": 28.81999969482422,
-    "done": true,
-    "last": 28.86,
-    "distPct": 0.16,
-    "status": "gekauft",
-    "why": "Gekauft zu 28.88"
-   },
-   {
-    "symbol": "AXP",
-    "rv": 1.19,
-    "gap": 0.0042,
-    "atr": 6.5595,
-    "high": 318.0,
-    "done": true,
-    "last": 318.12,
-    "distPct": 0.04,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+    "symbol": "MU",
+    "rv": 1.03,
+    "gap": 0.0261,
+    "atr": 73.0671,
+    "high": 750.1599731445312,
+    "done": false,
+    "last": 749.02,
+    "distPct": -0.15,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.37,
-  "windowEnd": "2026-12-02T10:35:00-05:00"
+  "spyChangePct": 0.09,
+  "windowEnd": "2026-12-03T10:35:00-05:00"
  },
- "publishedAt": 1796308227.21512,
+ "publishedAt": 1796308590.1185791,
  "bars": {
   "2026-11-04:V": [
    [
@@ -6773,9 +6761,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-03T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet NET, PANW, CRWD, MU. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-03T10:35:00-05:00",
   "windowEnd": "2026-12-03T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -6894,11 +6882,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-03T09:30:27-05:00",
+  "at": "2026-12-03T09:36:30-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 207,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
