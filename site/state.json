@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-03T15:06:01-05:00",
+ "updatedAt": "2026-12-03T15:11:02-05:00",
  "status": "Markt offen. In Play heute: NET, PANW, CRWD, MU.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5465.33,
-   "equity": 10015.07,
+   "equity": 10035.35,
    "realizedPnl": -17.11,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-03T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 758.29,
+     "last": 761.67,
      "strategy": "inplay-1"
     }
    ],
@@ -459,7 +459,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9953.52,
+   "equity": 9952.11,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -472,7 +472,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 346.12
+     "last": 346.29
     },
     {
      "symbol": "TMO",
@@ -484,7 +484,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 695.21,
+     "last": 694.96,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -961,7 +961,7 @@
     "why": "Gekauft zu 752.76"
    }
   ],
-  "spyChangePct": 0.67,
+  "spyChangePct": 0.72,
   "windowEnd": "2026-12-03T10:35:00-05:00"
  },
  "publishedAt": 1796327461.9388773,
@@ -7108,6 +7108,10 @@
    [
     1796328000,
     273.3
+   ],
+   [
+    1796328300,
+    273.39
    ]
   ],
   "2026-12-03:PANW": [
@@ -7378,6 +7382,10 @@
    [
     1796328000,
     466.5
+   ],
+   [
+    1796328300,
+    467.1
    ]
   ],
   "2026-12-03:MU": [
@@ -7648,6 +7656,10 @@
    [
     1796328000,
     758.29
+   ],
+   [
+    1796328300,
+    761.67
    ]
   ]
  },
@@ -7773,7 +7785,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-03T15:06:01-05:00",
+  "at": "2026-12-03T15:11:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
