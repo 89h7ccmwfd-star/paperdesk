@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-03T10:21:01-05:00",
+ "updatedAt": "2026-12-03T10:26:01-05:00",
  "status": "Markt offen. In Play heute: NET, PANW, CRWD, MU.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5465.33,
-   "equity": 9984.05,
+   "equity": 9959.63,
    "realizedPnl": -17.11,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-03T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 753.12,
+     "last": 749.05,
      "strategy": "inplay-1"
     }
    ],
@@ -459,7 +459,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10009.34,
+   "equity": 10009.63,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -472,7 +472,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 346.17
+     "last": 345.93
     },
     {
      "symbol": "TMO",
@@ -484,7 +484,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 703.17,
+     "last": 703.28,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -919,8 +919,8 @@
     "atr": 22.4108,
     "high": 378.0,
     "done": false,
-    "last": 373.56,
-    "distPct": -1.17,
+    "last": 371.6,
+    "distPct": -1.69,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -961,10 +961,10 @@
     "why": "Gekauft zu 752.76"
    }
   ],
-  "spyChangePct": 0.41,
+  "spyChangePct": 0.32,
   "windowEnd": "2026-12-03T10:35:00-05:00"
  },
- "publishedAt": 1796311261.7203856,
+ "publishedAt": 1796311561.590257,
  "bars": {
   "2026-11-04:V": [
    [
@@ -6880,6 +6880,10 @@
    [
     1796310900,
     268.47
+   ],
+   [
+    1796311200,
+    267.85
    ]
   ],
   "2026-12-03:PANW": [
@@ -6922,6 +6926,10 @@
    [
     1796310900,
     464.86
+   ],
+   [
+    1796311200,
+    463.38
    ]
   ],
   "2026-12-03:MU": [
@@ -6964,6 +6972,10 @@
    [
     1796310900,
     753.12
+   ],
+   [
+    1796311200,
+    749.05
    ]
   ]
  },
@@ -7089,7 +7101,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-03T10:21:01-05:00",
+  "at": "2026-12-03T10:26:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
