@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-03T10:31:02-05:00",
+ "updatedAt": "2026-12-03T10:36:03-05:00",
  "status": "Markt offen. In Play heute: NET, PANW, CRWD, MU.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 5465.33,
-   "equity": 9985.07,
+   "equity": 9998.87,
    "realizedPnl": -17.11,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-03T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 753.29,
+     "last": 755.59,
      "strategy": "inplay-1"
     }
    ],
@@ -459,7 +459,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10010.44,
+   "equity": 10004.85,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -472,7 +472,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 346.16
+     "last": 345.36
     },
     {
      "symbol": "TMO",
@@ -484,7 +484,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 703.33,
+     "last": 702.76,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -546,12 +546,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-09T09:46:12-05:00",
-   "symbol": "NET",
-   "outcome": "aussortiert",
-   "detail": "zu wenig virtuelles Geld"
-  },
   {
    "timestamp": "2026-11-09T10:36:02-05:00",
    "symbol": "ABNB",
@@ -905,6 +899,12 @@
    "symbol": "MU",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.03x, Gap 2.6%, Ausbruch ueber 750.16, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 46%, Schnitt -0.137R, Seed 19. News: 20 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-03T10:36:02-05:00",
+   "symbol": "NET",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -918,11 +918,11 @@
     "gap": 0.1137,
     "atr": 22.4108,
     "high": 378.0,
-    "done": false,
-    "last": 374.27,
-    "distPct": -0.99,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 373.05,
+    "distPct": -1.31,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "PANW",
@@ -961,10 +961,10 @@
     "why": "Gekauft zu 752.76"
    }
   ],
-  "spyChangePct": 0.43,
+  "spyChangePct": 0.51,
   "windowEnd": "2026-12-03T10:35:00-05:00"
  },
- "publishedAt": 1796311862.411874,
+ "publishedAt": 1796312163.1256087,
  "bars": {
   "2026-11-04:V": [
    [
@@ -6888,6 +6888,10 @@
    [
     1796311500,
     270.52
+   ],
+   [
+    1796311800,
+    271.5
    ]
   ],
   "2026-12-03:PANW": [
@@ -6938,6 +6942,10 @@
    [
     1796311500,
     467.09
+   ],
+   [
+    1796311800,
+    470.69
    ]
   ],
   "2026-12-03:MU": [
@@ -6988,6 +6996,10 @@
    [
     1796311500,
     753.29
+   ],
+   [
+    1796311800,
+    755.59
    ]
   ]
  },
@@ -7113,7 +7125,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-03T10:31:02-05:00",
+  "at": "2026-12-03T10:36:03-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
