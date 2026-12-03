@@ -1,13 +1,13 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-03T09:41:02-05:00",
+ "updatedAt": "2026-12-03T09:46:02-05:00",
  "status": "Markt offen. In Play heute: NET, PANW, CRWD, MU.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 585.25,
-   "equity": 10118.97,
-   "realizedPnl": 120.97,
+   "cash": 885.83,
+   "equity": 10020.39,
+   "realizedPnl": 44.09,
    "positions": [
     {
      "symbol": "PANW",
@@ -19,20 +19,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-03T09:41:01-05:00",
      "source": "Yahoo 5m",
-     "last": 463.97,
+     "last": 461.8,
      "strategy": "inplay-1"
     },
     {
-     "symbol": "CRWD",
+     "symbol": "MU",
      "side": "Long",
-     "qty": 18,
-     "entry": 271.89,
-     "stop": 267.89,
+     "qty": 6,
+     "entry": 752.76,
+     "stop": 734.49,
      "target": null,
      "entryFee": 1.0,
-     "openedAt": "2026-12-03T09:41:02-05:00",
+     "openedAt": "2026-12-03T09:46:01-05:00",
      "source": "Yahoo 5m",
-     "last": 271.89,
+     "last": 752.76,
      "strategy": "inplay-1"
     }
    ],
@@ -429,13 +429,39 @@
      "reason": "In Play: Volumen 3.41x, Gap 8.9%, Ausbruch ueber 271.11, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 55%, Schnitt 0.269R, Seed 19. News: 16 Meldungen, keine schwere.",
      "trigger": 271.11,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-03T09:45:00-05:00",
+     "action": "SELL",
+     "symbol": "CRWD",
+     "qty": 18,
+     "price": 267.73,
+     "fee": 1.0,
+     "pnl": -76.88,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-03T09:46:01-05:00",
+     "action": "BUY",
+     "symbol": "MU",
+     "qty": 6,
+     "price": 752.76,
+     "stop": 734.49,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 109.62,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.03x, Gap 2.6%, Ausbruch ueber 750.16, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 46%, Schnitt -0.137R, Seed 19. News: 20 Meldungen, keine schwere.",
+     "trigger": 750.16,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9993.96,
+   "equity": 9989.91,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -448,7 +474,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 346.88
+     "last": 345.73
     },
     {
      "symbol": "TMO",
@@ -460,7 +486,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 700.77,
+     "last": 700.52,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -522,12 +548,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-09T09:46:12-05:00",
-   "symbol": "TMO",
-   "outcome": "gekauft",
-   "detail": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 12 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-11-09T09:46:12-05:00",
    "symbol": "NET",
@@ -881,6 +901,12 @@
    "symbol": "CRWD",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 3.41x, Gap 8.9%, Ausbruch ueber 271.11, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 55%, Schnitt 0.269R, Seed 19. News: 16 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-03T09:46:01-05:00",
+   "symbol": "MU",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.03x, Gap 2.6%, Ausbruch ueber 750.16, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 46%, Schnitt -0.137R, Seed 19. News: 20 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -895,8 +921,8 @@
     "atr": 22.4108,
     "high": 378.0,
     "done": false,
-    "last": 372.1,
-    "distPct": -1.56,
+    "last": 371.49,
+    "distPct": -1.72,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -930,17 +956,17 @@
     "gap": 0.0261,
     "atr": 73.0671,
     "high": 750.1599731445312,
-    "done": false,
-    "last": 747.94,
-    "distPct": -0.3,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 752.31,
+    "distPct": 0.29,
+    "status": "gekauft",
+    "why": "Gekauft zu 752.76"
    }
   ],
-  "spyChangePct": 0.22,
+  "spyChangePct": 0.18,
   "windowEnd": "2026-12-03T10:35:00-05:00"
  },
- "publishedAt": 1796308862.9056435,
+ "publishedAt": 1796309162.264468,
  "bars": {
   "2026-11-04:V": [
    [
@@ -6824,6 +6850,10 @@
    [
     1796308500,
     271.72
+   ],
+   [
+    1796308800,
+    267.32
    ]
   ],
   "2026-12-03:PANW": [
@@ -6834,82 +6864,100 @@
    [
     1796308500,
     463.69
+   ],
+   [
+    1796308800,
+    461.8
+   ]
+  ],
+  "2026-12-03:MU": [
+   [
+    1796308200,
+    749.02
+   ],
+   [
+    1796308500,
+    747.94
+   ],
+   [
+    1796308800,
+    752.31
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet NET, MU. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-03T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-03T15:55:00-05:00",
   "windowEnd": "2026-12-03T10:35:00-05:00",
-  "dayBuys": 2,
+  "dayBuys": 3,
   "maxDayTrades": 3
  },
  "metrics": {
   "day": {
    "all": {
-    "trades": 14,
+    "trades": 15,
     "strategy": "alle",
-    "netPnl": 120.97,
-    "returnPct": 1.21,
-    "winRate": 0.3571,
+    "netPnl": 44.09,
+    "returnPct": 0.44,
+    "winRate": 0.3333,
     "avgWin": 116.53,
-    "avgLoss": -51.3,
-    "profitFactor": 1.262,
-    "expectancy": 8.64,
+    "avgLoss": -53.85,
+    "profitFactor": 1.082,
+    "expectancy": 2.94,
     "expectancyCI": {
-     "low": -34.12285714285714,
-     "high": 56.537142857142854
+     "low": -37.907333333333334,
+     "high": 48.596000000000004
     },
-    "avgR": -0.103,
-    "sharpe": 1.71,
-    "sortino": 3.86,
-    "maxDrawdown": -273.15,
-    "maxDrawdownPct": -2.64,
-    "recoveryFactor": 0.44,
-    "avgHoldMin": 168.2,
-    "exposurePct": 75.5,
-    "turnover": 12.81,
-    "fees": 28.0,
+    "avgR": -0.167,
+    "sharpe": 0.65,
+    "sortino": 1.37,
+    "maxDrawdown": -300.95,
+    "maxDrawdownPct": -2.91,
+    "recoveryFactor": 0.15,
+    "avgHoldMin": 157.3,
+    "exposurePct": 67.2,
+    "turnover": 13.78,
+    "fees": 30.0,
     "feeSharePct": 2.7,
-    "slippageCost": 76.94,
-    "days": 8,
+    "slippageCost": 82.83,
+    "days": 9,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -103.72
+     "2026-12": -180.6
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 13,
+     "trades": 14,
      "strategy": "inplay-1",
-     "netPnl": 88.35,
-     "returnPct": 0.88,
-     "winRate": 0.3077,
+     "netPnl": 11.47,
+     "returnPct": 0.11,
+     "winRate": 0.2857,
      "avgWin": 137.5,
-     "avgLoss": -51.3,
-     "profitFactor": 1.191,
-     "expectancy": 6.8,
+     "avgLoss": -53.85,
+     "profitFactor": 1.021,
+     "expectancy": 0.82,
      "expectancyCI": {
-      "low": -41.420769230769224,
-      "high": 59.19615384615385
+      "low": -43.24142857142857,
+      "high": 50.67714285714286
      },
-     "avgR": -0.166,
-     "sharpe": 1.35,
-     "sortino": 3.08,
-     "maxDrawdown": -273.15,
-     "maxDrawdownPct": -2.65,
-     "recoveryFactor": 0.32,
-     "avgHoldMin": 157.7,
-     "exposurePct": 75.1,
-     "turnover": 12.29,
-     "fees": 26.0,
+     "avgR": -0.23,
+     "sharpe": 0.25,
+     "sortino": 0.54,
+     "maxDrawdown": -300.95,
+     "maxDrawdownPct": -2.92,
+     "recoveryFactor": 0.04,
+     "avgHoldMin": 146.8,
+     "exposurePct": 65.9,
+     "turnover": 13.26,
+     "fees": 28.0,
      "feeSharePct": 2.6,
-     "slippageCost": 76.94,
-     "days": 7,
+     "slippageCost": 82.83,
+     "days": 8,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -103.72
+      "2026-12": -180.6
      }
     },
     "vor Versionierung": {
@@ -6959,7 +7007,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-03T09:41:02-05:00",
+  "at": "2026-12-03T09:46:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 14,
   "failed": 0,
@@ -7613,6 +7661,47 @@
    },
    "id": "1796308862-CRWD-31",
    "createdAt": "2026-12-03T09:41:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "CRWD",
+   "type": "stop",
+   "executedAt": "2026-12-03T09:45:00-05:00",
+   "requestedQty": 18,
+   "filledQty": 18,
+   "refPrice": 267.89,
+   "fillPrice": 267.73,
+   "costPerShare": 0.16,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796309160-CRWD-32",
+   "createdAt": "2026-12-03T09:46:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "MU",
+   "type": "market",
+   "signalAt": "2026-12-03T09:45:00-05:00",
+   "refPrice": 752.31,
+   "requestedQty": 6,
+   "executedAt": "2026-12-03T09:46:01-05:00",
+   "filledQty": 6,
+   "fillPrice": 752.76,
+   "costPerShare": 0.45,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 734.49,
+    "plannedRisk": 109.62
+   },
+   "id": "1796309161-MU-33",
+   "createdAt": "2026-12-03T09:46:01-05:00"
   }
  ],
  "review": {
