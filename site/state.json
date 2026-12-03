@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-03T15:16:01-05:00",
+ "updatedAt": "2026-12-03T15:16:15-05:00",
  "status": "Markt offen. In Play heute: NET, PANW, CRWD, MU.",
  "accounts": {
   "day": {
@@ -7797,7 +7797,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-03T15:16:01-05:00",
+  "at": "2026-12-03T15:16:15-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
