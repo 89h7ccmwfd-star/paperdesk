@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-04T09:30:14-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-04T09:36:34-05:00",
+ "status": "Markt offen. In Play heute: ABT, F, PFE, IBM, PG.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9949.36,
+   "equity": 9997.53,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 346.77
+     "last": 349.89
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 694.43,
+     "last": 700.42,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -905,63 +905,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "scanned": 98,
-  "matches": 4,
+  "matches": 11,
   "symbols": [
    {
-    "symbol": "NET",
-    "rv": 5.34,
-    "gap": 0.1137,
-    "atr": 22.4108,
-    "high": 378.0,
-    "done": true,
-    "last": 373.05,
-    "distPct": -1.31,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "ABT",
+    "rv": 2.16,
+    "gap": 0.0184,
+    "atr": 3.1248,
+    "high": 104.66999816894531,
+    "done": false,
+    "last": 104.42,
+    "distPct": -0.24,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "PANW",
-    "rv": 4.17,
-    "gap": 0.1029,
-    "atr": 22.5672,
-    "high": 461.79998779296875,
-    "done": true,
-    "last": 463.69,
-    "distPct": 0.41,
-    "status": "gekauft",
-    "why": "Gekauft zu 463.97"
+    "symbol": "F",
+    "rv": 1.86,
+    "gap": 0.0203,
+    "atr": 0.4004,
+    "high": 11.699999809265137,
+    "done": false,
+    "last": 11.61,
+    "distPct": -0.77,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "CRWD",
-    "rv": 3.41,
-    "gap": 0.0887,
-    "atr": 15.9757,
-    "high": 271.1099853515625,
-    "done": true,
-    "last": 271.72,
-    "distPct": 0.23,
-    "status": "gekauft",
-    "why": "Gekauft zu 271.89"
+    "symbol": "PFE",
+    "rv": 1.52,
+    "gap": 0.0092,
+    "atr": 0.622,
+    "high": 28.815000534057617,
+    "done": false,
+    "last": 28.8,
+    "distPct": -0.07,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "MU",
-    "rv": 1.03,
-    "gap": 0.0261,
-    "atr": 73.0671,
-    "high": 750.1599731445312,
-    "done": true,
-    "last": 752.31,
-    "distPct": 0.29,
-    "status": "gekauft",
-    "why": "Gekauft zu 752.76"
+    "symbol": "IBM",
+    "rv": 1.45,
+    "gap": 0.0043,
+    "atr": 8.5301,
+    "high": 278.5899963378906,
+    "done": false,
+    "last": 277.17,
+    "distPct": -0.51,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "PG",
+    "rv": 1.36,
+    "gap": 0.0117,
+    "atr": 2.7404,
+    "high": 178.24000549316406,
+    "done": false,
+    "last": 177.5,
+    "distPct": -0.42,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.77,
-  "windowEnd": "2026-12-03T10:35:00-05:00"
+  "spyChangePct": 0.22,
+  "windowEnd": "2026-12-04T10:35:00-05:00"
  },
- "publishedAt": 1796394614.6791847,
+ "publishedAt": 1796394994.2417037,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7769,9 +7781,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-04T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet ABT, F, PFE, IBM, PG. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-04T10:35:00-05:00",
   "windowEnd": "2026-12-04T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -7890,11 +7902,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-04T09:30:14-05:00",
+  "at": "2026-12-04T09:36:34-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 208,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
