@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-04T09:46:02-05:00",
+ "updatedAt": "2026-12-04T09:51:02-05:00",
  "status": "Markt offen. In Play heute: ABT, F, PFE, IBM, PG.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9975.19,
+   "equity": 9963.47,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.62
+     "last": 348.89
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 697.02,
+     "last": 695.84,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -916,8 +916,8 @@
     "atr": 3.1248,
     "high": 104.66999816894531,
     "done": false,
-    "last": 104.34,
-    "distPct": -0.32,
+    "last": 104.0,
+    "distPct": -0.64,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -928,8 +928,8 @@
     "atr": 0.4004,
     "high": 11.699999809265137,
     "done": false,
-    "last": 11.66,
-    "distPct": -0.35,
+    "last": 11.6,
+    "distPct": -0.9,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -952,8 +952,8 @@
     "atr": 8.5301,
     "high": 278.5899963378906,
     "done": false,
-    "last": 276.19,
-    "distPct": -0.86,
+    "last": 273.73,
+    "distPct": -1.74,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -964,16 +964,16 @@
     "atr": 2.7404,
     "high": 178.24000549316406,
     "done": false,
-    "last": 177.24,
-    "distPct": -0.56,
+    "last": 177.44,
+    "distPct": -0.45,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.02,
+  "spyChangePct": -0.46,
   "windowEnd": "2026-12-04T10:35:00-05:00"
  },
- "publishedAt": 1796395562.540156,
+ "publishedAt": 1796395862.0418327,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7902,7 +7902,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-04T09:46:02-05:00",
+  "at": "2026-12-04T09:51:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
