@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-04T09:36:34-05:00",
+ "updatedAt": "2026-12-04T09:41:02-05:00",
  "status": "Markt offen. In Play heute: ABT, F, PFE, IBM, PG.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9997.53,
+   "equity": 9979.22,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 349.89
+     "last": 349.94
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 700.42,
+     "last": 697.79,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -543,12 +543,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-09T10:36:02-05:00",
-   "symbol": "ABNB",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-11T10:21:02-05:00",
    "symbol": "DELL",
@@ -902,6 +896,12 @@
    "symbol": "NET",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-04T09:41:01-05:00",
+   "symbol": "PFE",
+   "outcome": "aussortiert",
+   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
   }
  ],
  "inPlay": {
@@ -916,8 +916,8 @@
     "atr": 3.1248,
     "high": 104.66999816894531,
     "done": false,
-    "last": 104.42,
-    "distPct": -0.24,
+    "last": 104.51,
+    "distPct": -0.15,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -928,8 +928,8 @@
     "atr": 0.4004,
     "high": 11.699999809265137,
     "done": false,
-    "last": 11.61,
-    "distPct": -0.77,
+    "last": 11.69,
+    "distPct": -0.13,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -939,11 +939,11 @@
     "gap": 0.0092,
     "atr": 0.622,
     "high": 28.815000534057617,
-    "done": false,
-    "last": 28.8,
-    "distPct": -0.07,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 28.93,
+    "distPct": 0.42,
+    "status": "aussortiert",
+    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    },
    {
     "symbol": "IBM",
@@ -952,8 +952,8 @@
     "atr": 8.5301,
     "high": 278.5899963378906,
     "done": false,
-    "last": 277.17,
-    "distPct": -0.51,
+    "last": 276.11,
+    "distPct": -0.89,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -970,10 +970,10 @@
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.22,
+  "spyChangePct": -0.04,
   "windowEnd": "2026-12-04T10:35:00-05:00"
  },
- "publishedAt": 1796394994.2417037,
+ "publishedAt": 1796395262.2356203,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7782,7 +7782,7 @@
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet ABT, F, PFE, IBM, PG. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet ABT, F, IBM, PG. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-04T10:35:00-05:00",
   "windowEnd": "2026-12-04T10:35:00-05:00",
   "dayBuys": 0,
@@ -7902,13 +7902,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-04T09:36:34-05:00",
+  "at": "2026-12-04T09:41:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 208,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 11,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
