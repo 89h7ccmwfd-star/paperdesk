@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-04T09:56:02-05:00",
+ "updatedAt": "2026-12-04T10:01:02-05:00",
  "status": "Markt offen. In Play heute: ABT, F, PFE, IBM, PG.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9982.5,
+   "equity": 9981.22,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 348.64
+     "last": 348.98
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 698.63,
+     "last": 698.35,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -917,7 +917,7 @@
     "high": 104.66999816894531,
     "done": false,
     "last": 103.71,
-    "distPct": -0.92,
+    "distPct": -0.91,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -929,7 +929,7 @@
     "high": 11.699999809265137,
     "done": false,
     "last": 11.65,
-    "distPct": -0.43,
+    "distPct": -0.38,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -964,16 +964,16 @@
     "atr": 2.7404,
     "high": 178.24000549316406,
     "done": false,
-    "last": 177.21,
-    "distPct": -0.58,
+    "last": 177.29,
+    "distPct": -0.53,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.16,
+  "spyChangePct": -0.24,
   "windowEnd": "2026-12-04T10:35:00-05:00"
  },
- "publishedAt": 1796396162.1134856,
+ "publishedAt": 1796396462.1343117,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7902,7 +7902,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-04T09:56:02-05:00",
+  "at": "2026-12-04T10:01:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
