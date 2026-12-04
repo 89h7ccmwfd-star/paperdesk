@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-04T10:21:02-05:00",
+ "updatedAt": "2026-12-04T10:26:02-05:00",
  "status": "Markt offen. In Play heute: ABT, F, PFE, IBM, PG.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9974.71,
+   "equity": 9971.24,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 347.72
+     "last": 347.63
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 697.78,
+     "last": 697.31,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -916,8 +916,8 @@
     "atr": 3.1248,
     "high": 104.66999816894531,
     "done": false,
-    "last": 104.15,
-    "distPct": -0.5,
+    "last": 104.16,
+    "distPct": -0.49,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -952,8 +952,8 @@
     "atr": 8.5301,
     "high": 278.5899963378906,
     "done": false,
-    "last": 275.06,
-    "distPct": -1.27,
+    "last": 274.09,
+    "distPct": -1.62,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -964,16 +964,16 @@
     "atr": 2.7404,
     "high": 178.24000549316406,
     "done": false,
-    "last": 177.8,
-    "distPct": -0.25,
+    "last": 177.84,
+    "distPct": -0.23,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.38,
+  "spyChangePct": -0.58,
   "windowEnd": "2026-12-04T10:35:00-05:00"
  },
- "publishedAt": 1796397662.533692,
+ "publishedAt": 1796397962.5871987,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7902,9 +7902,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-04T10:21:02-05:00",
+  "at": "2026-12-04T10:26:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 10,
+  "requests": 9,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
