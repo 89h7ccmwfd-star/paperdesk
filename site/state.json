@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-04T10:31:02-05:00",
+ "updatedAt": "2026-12-04T10:36:01-05:00",
  "status": "Markt offen. In Play heute: ABT, F, PFE, IBM, PG.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9956.84,
+   "equity": 9961.46,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 347.57
+     "last": 347.5
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 695.27,
+     "last": 695.95,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -543,24 +543,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-11T10:36:01-05:00",
-   "symbol": "NVDA",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-11T10:36:01-05:00",
-   "symbol": "AVGO",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-11T10:36:01-05:00",
-   "symbol": "COST",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-11T10:36:01-05:00",
    "symbol": "PANW",
@@ -902,6 +884,24 @@
    "symbol": "F",
    "outcome": "aussortiert",
    "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+  },
+  {
+   "timestamp": "2026-12-04T10:36:01-05:00",
+   "symbol": "ABT",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-04T10:36:01-05:00",
+   "symbol": "IBM",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-04T10:36:01-05:00",
+   "symbol": "PG",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -915,11 +915,11 @@
     "gap": 0.0184,
     "atr": 3.1248,
     "high": 104.66999816894531,
-    "done": false,
-    "last": 104.04,
-    "distPct": -0.6,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 103.92,
+    "distPct": -0.72,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "F",
@@ -951,11 +951,11 @@
     "gap": 0.0043,
     "atr": 8.5301,
     "high": 278.5899963378906,
-    "done": false,
-    "last": 273.7,
-    "distPct": -1.75,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 273.95,
+    "distPct": -1.67,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "PG",
@@ -963,17 +963,17 @@
     "gap": 0.0117,
     "atr": 2.7404,
     "high": 178.24000549316406,
-    "done": false,
-    "last": 177.54,
-    "distPct": -0.39,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 177.43,
+    "distPct": -0.45,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.55,
+  "spyChangePct": -0.6,
   "windowEnd": "2026-12-04T10:35:00-05:00"
  },
- "publishedAt": 1796398262.8822222,
+ "publishedAt": 1796398561.9535413,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7781,9 +7781,9 @@
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet ABT, IBM, PG. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-04T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-04T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -7902,7 +7902,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-04T10:31:02-05:00",
+  "at": "2026-12-04T10:36:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
