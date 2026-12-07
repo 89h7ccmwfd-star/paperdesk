@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-07T09:41:02-05:00",
+ "updatedAt": "2026-12-07T09:46:03-05:00",
  "status": "Markt offen. In Play heute: RBLX, SHOP, PFE, META, T.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10005.22,
+   "equity": 10009.97,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.9
+     "last": 351.35
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 701.23,
+     "last": 701.78,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -543,12 +543,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-11T10:36:01-05:00",
-   "symbol": "PANW",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-12T09:41:02-05:00",
    "symbol": "AVGO",
@@ -902,6 +896,12 @@
    "symbol": "PG",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-07T09:46:02-05:00",
+   "symbol": "SHOP",
+   "outcome": "aussortiert",
+   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
   }
  ],
  "inPlay": {
@@ -916,8 +916,8 @@
     "atr": 3.4549,
     "high": 67.25,
     "done": false,
-    "last": 66.9,
-    "distPct": -0.52,
+    "last": 66.11,
+    "distPct": -1.7,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -927,11 +927,11 @@
     "gap": 0.0518,
     "atr": 7.821,
     "high": 153.34739685058594,
-    "done": false,
-    "last": 151.99,
-    "distPct": -0.89,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 153.43,
+    "distPct": 0.05,
+    "status": "aussortiert",
+    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    },
    {
     "symbol": "PFE",
@@ -940,8 +940,8 @@
     "atr": 0.602,
     "high": 29.065000534057617,
     "done": false,
-    "last": 28.9,
-    "distPct": -0.58,
+    "last": 28.86,
+    "distPct": -0.69,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -952,8 +952,8 @@
     "atr": 25.7084,
     "high": 654.0900268554688,
     "done": false,
-    "last": 650.14,
-    "distPct": -0.6,
+    "last": 645.0,
+    "distPct": -1.39,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -964,16 +964,16 @@
     "atr": 0.5426,
     "high": 23.469999313354492,
     "done": false,
-    "last": 23.47,
-    "distPct": 0.0,
+    "last": 23.42,
+    "distPct": -0.23,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.27,
+  "spyChangePct": -0.23,
   "windowEnd": "2026-12-07T10:35:00-05:00"
  },
- "publishedAt": 1796654462.8499348,
+ "publishedAt": 1796654763.1001902,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7770,7 +7770,7 @@
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet RBLX, SHOP, PFE, META, T. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet RBLX, PFE, META, T. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-07T10:35:00-05:00",
   "windowEnd": "2026-12-07T10:35:00-05:00",
   "dayBuys": 0,
@@ -7890,7 +7890,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-07T09:41:02-05:00",
+  "at": "2026-12-07T09:46:03-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
