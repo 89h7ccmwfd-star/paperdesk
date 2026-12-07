@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-07T10:31:03-05:00",
+ "updatedAt": "2026-12-07T10:36:02-05:00",
  "status": "Markt offen. In Play heute: RBLX, SHOP, PFE, META, T.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10052.15,
+   "equity": 10051.85,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 348.78
+     "last": 348.56
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 708.54,
+     "last": 708.56,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -543,30 +543,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-12T09:41:02-05:00",
-   "symbol": "AVGO",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 2.76x, Gap 3.3%, Ausbruch ueber 361.88, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 49%, Schnitt -0.102R, Seed 19. News: 20 Meldungen, keine schwere."
-  },
-  {
-   "timestamp": "2026-11-12T10:36:01-05:00",
-   "symbol": "COST",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-16T10:06:01-05:00",
-   "symbol": "PEP",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
-   "timestamp": "2026-11-16T10:21:01-05:00",
-   "symbol": "PG",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-11-16T10:36:01-05:00",
    "symbol": "INTU",
@@ -902,6 +878,30 @@
    "symbol": "SHOP",
    "outcome": "aussortiert",
    "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+  },
+  {
+   "timestamp": "2026-12-07T10:36:01-05:00",
+   "symbol": "RBLX",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-07T10:36:02-05:00",
+   "symbol": "PFE",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-07T10:36:02-05:00",
+   "symbol": "META",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-07T10:36:02-05:00",
+   "symbol": "T",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -915,11 +915,11 @@
     "gap": 0.1049,
     "atr": 3.4549,
     "high": 67.25,
-    "done": false,
-    "last": 63.21,
-    "distPct": -6.01,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 63.28,
+    "distPct": -5.91,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "SHOP",
@@ -939,11 +939,11 @@
     "gap": 0.004,
     "atr": 0.602,
     "high": 29.065000534057617,
-    "done": false,
+    "done": true,
     "last": 28.86,
     "distPct": -0.71,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "META",
@@ -951,11 +951,11 @@
     "gap": 0.0199,
     "atr": 25.7084,
     "high": 654.0900268554688,
-    "done": false,
-    "last": 649.33,
-    "distPct": -0.73,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 651.06,
+    "distPct": -0.46,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "T",
@@ -963,17 +963,17 @@
     "gap": 0.0223,
     "atr": 0.5426,
     "high": 23.469999313354492,
-    "done": false,
-    "last": 23.26,
-    "distPct": -0.87,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 23.16,
+    "distPct": -1.32,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": 0.07,
+  "spyChangePct": 0.03,
   "windowEnd": "2026-12-07T10:35:00-05:00"
  },
- "publishedAt": 1796657463.375087,
+ "publishedAt": 1796657762.9532857,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7769,9 +7769,9 @@
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet RBLX, PFE, META, T. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-07T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-07T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -7890,7 +7890,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-07T10:31:03-05:00",
+  "at": "2026-12-07T10:36:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
