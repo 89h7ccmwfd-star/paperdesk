@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-07T10:11:02-05:00",
+ "updatedAt": "2026-12-07T10:16:02-05:00",
  "status": "Markt offen. In Play heute: RBLX, SHOP, PFE, META, T.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10052.58,
+   "equity": 10037.44,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 349.38
+     "last": 348.6
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 708.43,
+     "last": 706.49,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -916,8 +916,8 @@
     "atr": 3.4549,
     "high": 67.25,
     "done": false,
-    "last": 64.57,
-    "distPct": -3.99,
+    "last": 64.02,
+    "distPct": -4.8,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -940,8 +940,8 @@
     "atr": 0.602,
     "high": 29.065000534057617,
     "done": false,
-    "last": 28.89,
-    "distPct": -0.61,
+    "last": 28.85,
+    "distPct": -0.74,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -952,8 +952,8 @@
     "atr": 25.7084,
     "high": 654.0900268554688,
     "done": false,
-    "last": 646.8,
-    "distPct": -1.11,
+    "last": 646.44,
+    "distPct": -1.17,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -970,10 +970,10 @@
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.02,
+  "spyChangePct": -0.05,
   "windowEnd": "2026-12-07T10:35:00-05:00"
  },
- "publishedAt": 1796656262.8566399,
+ "publishedAt": 1796656562.4248948,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7890,7 +7890,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-07T10:11:02-05:00",
+  "at": "2026-12-07T10:16:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
