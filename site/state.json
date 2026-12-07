@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-07T13:56:01-05:00",
+ "updatedAt": "2026-12-07T14:01:01-05:00",
  "status": "Markt offen. In Play heute: RBLX, SHOP, PFE, META, T.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10023.66,
+   "equity": 10025.69,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 347.73
+     "last": 347.66
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 704.77,
+     "last": 705.08,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -970,7 +970,7 @@
     "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.41,
+  "spyChangePct": -0.51,
   "windowEnd": "2026-12-07T10:35:00-05:00"
  },
  "publishedAt": 1796669162.0078638,
@@ -7890,7 +7890,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-07T13:56:01-05:00",
+  "at": "2026-12-07T14:01:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 6,
   "failed": 0,
