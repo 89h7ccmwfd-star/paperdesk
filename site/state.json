@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-08T10:01:01-05:00",
+ "updatedAt": "2026-12-08T10:06:01-05:00",
  "status": "Markt offen. In Play heute: QCOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5070.33,
-   "equity": 9917.18,
-   "realizedPnl": -25.71,
-   "positions": [
-    {
-     "symbol": "QCOM",
-     "side": "Long",
-     "qty": 31,
-     "entry": 158.16,
-     "stop": 155.93,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-08T09:41:01-05:00",
-     "source": "Yahoo 5m",
-     "last": 156.35,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 9900.37,
+   "equity": 9900.37,
+   "realizedPnl": -99.63,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -479,13 +465,24 @@
      "reason": "In Play: Volumen 1.15x, Gap 0.5%, Ausbruch ueber 157.9, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.066R, Seed 19. News: 10 Meldungen, keine schwere.",
      "trigger": 157.9,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-08T10:05:00-05:00",
+     "action": "SELL",
+     "symbol": "QCOM",
+     "qty": 31,
+     "price": 155.84,
+     "fee": 1.0,
+     "pnl": -73.92,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10074.03,
+   "equity": 10078.88,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -498,7 +495,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.74
+     "last": 351.47
     },
     {
      "symbol": "TMO",
@@ -510,7 +507,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 710.82,
+     "last": 711.59,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -951,10 +948,10 @@
     "why": "Gekauft zu 158.16"
    }
   ],
-  "spyChangePct": 0.01,
+  "spyChangePct": -0.01,
   "windowEnd": "2026-12-08T10:35:00-05:00"
  },
- "publishedAt": 1796740862.026168,
+ "publishedAt": 1796742361.7359126,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7784,13 +7781,17 @@
    [
     1796741700,
     156.35
+   ],
+   [
+    1796742000,
+    156.78
    ]
   ]
  },
  "plan": {
   "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
-  "next": "2026-12-08T15:55:00-05:00",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-08T10:35:00-05:00",
   "dayBuys": 1,
   "maxDayTrades": 3
@@ -7798,68 +7799,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 17,
+    "trades": 18,
     "strategy": "alle",
-    "netPnl": -25.71,
-    "returnPct": -0.26,
-    "winRate": 0.2941,
+    "netPnl": -99.63,
+    "returnPct": -1.0,
+    "winRate": 0.2778,
     "avgWin": 116.53,
-    "avgLoss": -50.7,
-    "profitFactor": 0.958,
-    "expectancy": -1.51,
+    "avgLoss": -52.48,
+    "profitFactor": 0.854,
+    "expectancy": -5.53,
     "expectancyCI": {
-     "low": -38.40705882352941,
-     "high": 41.65941176470589
+     "low": -41.19833333333333,
+     "high": 36.23388888888889
     },
-    "avgR": -0.216,
-    "sharpe": -0.2,
-    "sortino": -0.38,
-    "maxDrawdown": -370.75,
-    "maxDrawdownPct": -3.58,
-    "recoveryFactor": -0.07,
-    "avgHoldMin": 161.1,
-    "exposurePct": 78.0,
-    "turnover": 15.61,
-    "fees": 34.0,
+    "avgR": -0.263,
+    "sharpe": -1.02,
+    "sortino": -1.85,
+    "maxDrawdown": -444.67,
+    "maxDrawdownPct": -4.3,
+    "recoveryFactor": -0.22,
+    "avgHoldMin": 153.5,
+    "exposurePct": 70.8,
+    "turnover": 16.58,
+    "fees": 36.0,
     "feeSharePct": 2.9,
-    "slippageCost": 90.93,
-    "days": 9,
+    "slippageCost": 96.65,
+    "days": 10,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -250.4
+     "2026-12": -324.32
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 16,
+     "trades": 17,
      "strategy": "inplay-1",
-     "netPnl": -58.33,
-     "returnPct": -0.58,
-     "winRate": 0.25,
+     "netPnl": -132.25,
+     "returnPct": -1.32,
+     "winRate": 0.2353,
      "avgWin": 137.5,
-     "avgLoss": -50.7,
-     "profitFactor": 0.904,
-     "expectancy": -3.65,
+     "avgLoss": -52.48,
+     "profitFactor": 0.806,
+     "expectancy": -7.78,
      "expectancyCI": {
-      "low": -42.774375,
-      "high": 41.237500000000004
+      "low": -44.972941176470584,
+      "high": 34.85235294117647
      },
-     "avgR": -0.274,
-     "sharpe": -0.62,
-     "sortino": -1.18,
-     "maxDrawdown": -370.75,
-     "maxDrawdownPct": -3.6,
-     "recoveryFactor": -0.16,
-     "avgHoldMin": 152.1,
-     "exposurePct": 78.0,
-     "turnover": 15.09,
-     "fees": 32.0,
+     "avgR": -0.321,
+     "sharpe": -1.46,
+     "sortino": -2.65,
+     "maxDrawdown": -444.67,
+     "maxDrawdownPct": -4.31,
+     "recoveryFactor": -0.3,
+     "avgHoldMin": 144.6,
+     "exposurePct": 70.0,
+     "turnover": 16.06,
+     "fees": 34.0,
      "feeSharePct": 2.8,
-     "slippageCost": 90.93,
-     "days": 8,
+     "slippageCost": 96.65,
+     "days": 9,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -250.4
+      "2026-12": -324.32
      }
     },
     "vor Versionierung": {
@@ -7909,7 +7910,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-08T10:01:01-05:00",
+  "at": "2026-12-08T10:06:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
@@ -8663,6 +8664,24 @@
    },
    "id": "1796740861-QCOM-36",
    "createdAt": "2026-12-08T09:41:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "QCOM",
+   "type": "stop",
+   "executedAt": "2026-12-08T10:05:00-05:00",
+   "requestedQty": 31,
+   "filledQty": 31,
+   "refPrice": 155.93,
+   "fillPrice": 155.84,
+   "costPerShare": 0.09,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796742360-QCOM-37",
+   "createdAt": "2026-12-08T10:06:00-05:00"
   }
  ],
  "review": {
