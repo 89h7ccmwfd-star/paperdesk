@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-07T15:56:01-05:00",
+ "updatedAt": "2026-12-08T09:30:13-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10063.82,
+   "equity": 10060.86,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 348.84
+     "last": 349.46
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 710.19,
+     "last": 709.59,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -973,7 +973,7 @@
   "spyChangePct": -0.66,
   "windowEnd": "2026-12-07T10:35:00-05:00"
  },
- "publishedAt": 1796676661.3790352,
+ "publishedAt": 1796740213.9688404,
  "bars": {
   "2026-11-04:V": [
    [
@@ -1793,6 +1793,10 @@
    [
     1796394600,
     162.3
+   ],
+   [
+    1796653800,
+    162.15
    ]
   ],
   "D:AAPL": [
@@ -2299,6 +2303,10 @@
    [
     1796394600,
     345.87
+   ],
+   [
+    1796653800,
+    349.46
    ]
   ],
   "2026-11-09:AMAT": [
@@ -3425,6 +3433,10 @@
    [
     1796394600,
     705.92
+   ],
+   [
+    1796653800,
+    709.34
    ]
   ],
   "2026-11-12:AVGO": [
@@ -7769,10 +7781,10 @@
   ]
  },
  "plan": {
-  "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
-  "next": null,
-  "windowEnd": "2026-12-07T10:35:00-05:00",
+  "phase": "start",
+  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
+  "next": "2026-12-08T09:35:00-05:00",
+  "windowEnd": "2026-12-08T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
  },
@@ -7890,7 +7902,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-07T15:56:01-05:00",
+  "at": "2026-12-08T09:30:13-05:00",
   "source": "Yahoo chart v8",
   "requests": 5,
   "failed": 0,
