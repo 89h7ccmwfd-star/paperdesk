@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-08T15:16:16-05:00",
+ "updatedAt": "2026-12-08T15:21:01-05:00",
  "status": "Markt offen. In Play heute: QCOM.",
  "accounts": {
   "day": {
@@ -482,7 +482,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10111.42,
+   "equity": 10106.56,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -495,7 +495,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 353.04
+     "last": 352.85
     },
     {
      "symbol": "TMO",
@@ -507,7 +507,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 715.79,
+     "last": 715.15,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -948,7 +948,7 @@
     "why": "Gekauft zu 158.16"
    }
   ],
-  "spyChangePct": 0.3,
+  "spyChangePct": 0.29,
   "windowEnd": "2026-12-08T10:35:00-05:00"
  },
  "publishedAt": 1796757665.1394887,
@@ -8033,6 +8033,10 @@
    [
     1796760600,
     157.33
+   ],
+   [
+    1796760900,
+    157.18
    ]
   ]
  },
@@ -8158,7 +8162,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-08T15:16:16-05:00",
+  "at": "2026-12-08T15:21:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
