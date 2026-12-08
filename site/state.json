@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-08T09:36:35-05:00",
+ "updatedAt": "2026-12-08T09:41:02-05:00",
  "status": "Markt offen. In Play heute: QCOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9974.29,
-   "equity": 9974.29,
+   "cash": 5070.33,
+   "equity": 9973.29,
    "realizedPnl": -25.71,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "QCOM",
+     "side": "Long",
+     "qty": 31,
+     "entry": 158.16,
+     "stop": 155.93,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-08T09:41:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 158.16,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -450,13 +464,28 @@
      "pnl": -8.6,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-08T09:41:01-05:00",
+     "action": "BUY",
+     "symbol": "QCOM",
+     "qty": 31,
+     "price": 158.16,
+     "stop": 155.93,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 69.13,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.15x, Gap 0.5%, Ausbruch ueber 157.9, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.066R, Seed 19. News: 10 Meldungen, keine schwere.",
+     "trigger": 157.9,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10059.86,
+   "equity": 10057.73,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +498,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.48
+     "last": 351.71
     },
     {
      "symbol": "TMO",
@@ -481,7 +510,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 708.87,
+     "last": 708.5,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -543,12 +572,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-16T10:36:01-05:00",
-   "symbol": "INTU",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-16T10:36:01-05:00",
    "symbol": "JNJ",
@@ -902,6 +925,12 @@
    "symbol": "T",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-08T09:41:01-05:00",
+   "symbol": "QCOM",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.15x, Gap 0.5%, Ausbruch ueber 157.9, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.066R, Seed 19. News: 10 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -915,17 +944,17 @@
     "gap": 0.0049,
     "atr": 8.8997,
     "high": 157.89500427246094,
-    "done": false,
-    "last": 157.46,
-    "distPct": -0.28,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 158.07,
+    "distPct": 0.11,
+    "status": "gekauft",
+    "why": "Gekauft zu 158.16"
    }
   ],
-  "spyChangePct": 0.08,
+  "spyChangePct": 0.22,
   "windowEnd": "2026-12-08T10:35:00-05:00"
  },
- "publishedAt": 1796740595.8149562,
+ "publishedAt": 1796740862.026168,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7730,14 +7759,24 @@
     1796331000,
     752.11
    ]
+  ],
+  "2026-12-08:QCOM": [
+   [
+    1796740200,
+    157.46
+   ],
+   [
+    1796740500,
+    158.07
+   ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet QCOM. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-08T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-08T15:55:00-05:00",
   "windowEnd": "2026-12-08T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -7854,13 +7893,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-08T09:36:35-05:00",
+  "at": "2026-12-08T09:41:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 204,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 9,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
@@ -8587,6 +8624,29 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1796331360-MU-35",
    "createdAt": "2026-12-03T15:56:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "QCOM",
+   "type": "market",
+   "signalAt": "2026-12-08T09:40:00-05:00",
+   "refPrice": 158.0658,
+   "requestedQty": 31,
+   "executedAt": "2026-12-08T09:41:01-05:00",
+   "filledQty": 31,
+   "fillPrice": 158.16,
+   "costPerShare": 0.0942,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 155.93,
+    "plannedRisk": 69.13
+   },
+   "id": "1796740861-QCOM-36",
+   "createdAt": "2026-12-08T09:41:01-05:00"
   }
  ],
  "review": {
