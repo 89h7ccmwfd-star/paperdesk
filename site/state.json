@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-08T09:30:13-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-08T09:36:35-05:00",
+ "status": "Markt offen. In Play heute: QCOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -456,7 +456,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10060.86,
+   "equity": 10059.86,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -469,7 +469,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 349.46
+     "last": 351.48
     },
     {
      "symbol": "TMO",
@@ -481,7 +481,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 709.59,
+     "last": 708.87,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -905,75 +905,27 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "scanned": 98,
-  "matches": 8,
+  "matches": 1,
   "symbols": [
    {
-    "symbol": "RBLX",
-    "rv": 6.44,
-    "gap": 0.1049,
-    "atr": 3.4549,
-    "high": 67.25,
-    "done": true,
-    "last": 63.28,
-    "distPct": -5.91,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
-   },
-   {
-    "symbol": "SHOP",
-    "rv": 3.5,
-    "gap": 0.0518,
-    "atr": 7.821,
-    "high": 153.34739685058594,
-    "done": true,
-    "last": 153.43,
-    "distPct": 0.05,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-   },
-   {
-    "symbol": "PFE",
-    "rv": 2.08,
-    "gap": 0.004,
-    "atr": 0.602,
-    "high": 29.065000534057617,
-    "done": true,
-    "last": 28.86,
-    "distPct": -0.71,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
-   },
-   {
-    "symbol": "META",
-    "rv": 1.37,
-    "gap": 0.0199,
-    "atr": 25.7084,
-    "high": 654.0900268554688,
-    "done": true,
-    "last": 651.06,
-    "distPct": -0.46,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
-   },
-   {
-    "symbol": "T",
-    "rv": 1.32,
-    "gap": 0.0223,
-    "atr": 0.5426,
-    "high": 23.469999313354492,
-    "done": true,
-    "last": 23.16,
-    "distPct": -1.32,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "QCOM",
+    "rv": 1.15,
+    "gap": 0.0049,
+    "atr": 8.8997,
+    "high": 157.89500427246094,
+    "done": false,
+    "last": 157.46,
+    "distPct": -0.28,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.66,
-  "windowEnd": "2026-12-07T10:35:00-05:00"
+  "spyChangePct": 0.08,
+  "windowEnd": "2026-12-08T10:35:00-05:00"
  },
- "publishedAt": 1796740213.9688404,
+ "publishedAt": 1796740595.8149562,
  "bars": {
   "2026-11-04:V": [
    [
@@ -7781,9 +7733,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-08T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet QCOM. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-08T10:35:00-05:00",
   "windowEnd": "2026-12-08T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -7902,11 +7854,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-08T09:30:13-05:00",
+  "at": "2026-12-08T09:36:35-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 204,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
