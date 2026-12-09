@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T09:37:02-05:00",
+ "updatedAt": "2026-12-09T09:41:02-05:00",
  "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
  "accounts": {
   "day": {
@@ -482,7 +482,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10010.01,
+   "equity": 9982.81,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -495,7 +495,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 352.14
+     "last": 351.7
     },
     {
      "symbol": "TMO",
@@ -507,7 +507,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 701.56,
+     "last": 697.8,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -942,8 +942,8 @@
     "atr": 7.37,
     "high": 315.0,
     "done": false,
-    "last": 314.12,
-    "distPct": -0.28,
+    "last": 314.14,
+    "distPct": -0.27,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -954,8 +954,8 @@
     "atr": 7.7721,
     "high": 107.4800033569336,
     "done": false,
-    "last": 107.11,
-    "distPct": -0.34,
+    "last": 106.75,
+    "distPct": -0.68,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -966,16 +966,16 @@
     "atr": 4.735,
     "high": 71.94999694824219,
     "done": false,
-    "last": 71.58,
-    "distPct": -0.51,
+    "last": 71.36,
+    "distPct": -0.82,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.15,
+  "spyChangePct": 0.24,
   "windowEnd": "2026-12-09T10:35:00-05:00"
  },
- "publishedAt": 1796827022.1050498,
+ "publishedAt": 1796827262.8316555,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8214,13 +8214,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T09:37:02-05:00",
+  "at": "2026-12-09T09:41:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 206,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 9,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
