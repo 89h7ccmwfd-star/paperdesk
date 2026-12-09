@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T09:30:19-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-09T09:37:02-05:00",
+ "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -482,7 +482,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10100.31,
+   "equity": 10010.01,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -495,7 +495,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 354.03
+     "last": 352.14
     },
     {
      "symbol": "TMO",
@@ -507,7 +507,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 713.92,
+     "last": 701.56,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -931,27 +931,51 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scanned": 98,
-  "matches": 1,
+  "matches": 3,
   "symbols": [
    {
-    "symbol": "QCOM",
-    "rv": 1.15,
-    "gap": 0.0049,
-    "atr": 8.8997,
-    "high": 157.89500427246094,
-    "done": true,
-    "last": 158.07,
-    "distPct": 0.11,
-    "status": "gekauft",
-    "why": "Gekauft zu 158.16"
+    "symbol": "AXP",
+    "rv": 1.38,
+    "gap": 0.0031,
+    "atr": 7.37,
+    "high": 315.0,
+    "done": false,
+    "last": 314.12,
+    "distPct": -0.28,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "COIN",
+    "rv": 1.2,
+    "gap": 0.0491,
+    "atr": 7.7721,
+    "high": 107.4800033569336,
+    "done": false,
+    "last": 107.11,
+    "distPct": -0.34,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "HOOD",
+    "rv": 1.01,
+    "gap": 0.0239,
+    "atr": 4.735,
+    "high": 71.94999694824219,
+    "done": false,
+    "last": 71.58,
+    "distPct": -0.51,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.27,
-  "windowEnd": "2026-12-08T10:35:00-05:00"
+  "spyChangePct": 0.15,
+  "windowEnd": "2026-12-09T10:35:00-05:00"
  },
- "publishedAt": 1796826619.777303,
+ "publishedAt": 1796827022.1050498,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8069,9 +8093,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-09T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet AXP, COIN, HOOD. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-09T10:35:00-05:00",
   "windowEnd": "2026-12-09T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -8190,11 +8214,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T09:30:19-05:00",
+  "at": "2026-12-09T09:37:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 206,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
