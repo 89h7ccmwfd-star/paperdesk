@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T14:26:02-05:00",
+ "updatedAt": "2026-12-09T14:31:02-05:00",
  "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 4919.01,
-   "equity": 9784.43,
-   "realizedPnl": -132.23,
-   "positions": [
-    {
-     "symbol": "COIN",
-     "side": "Long",
-     "qty": 46,
-     "entry": 107.56,
-     "stop": 105.61,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-09T09:46:03-05:00",
-     "source": "Yahoo 5m",
-     "last": 105.77,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 9773.31,
+   "equity": 9773.31,
+   "realizedPnl": -226.69,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -531,13 +517,24 @@
      "pnl": -32.6,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-09T14:30:00-05:00",
+     "action": "SELL",
+     "symbol": "COIN",
+     "qty": 46,
+     "price": 105.55,
+     "fee": 1.0,
+     "pnl": -94.46,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9937.0,
+   "equity": 9938.79,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -550,7 +547,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 348.78
+     "last": 348.31
     },
     {
      "symbol": "TMO",
@@ -562,7 +559,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 692.09,
+     "last": 692.48,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1027,10 +1024,10 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": -0.65,
+  "spyChangePct": -0.68,
   "windowEnd": "2026-12-09T10:35:00-05:00"
  },
- "publishedAt": 1796842867.0515382,
+ "publishedAt": 1796844662.0498817,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8382,6 +8379,10 @@
    [
     1796844000,
     105.77
+   ],
+   [
+    1796844300,
+    105.64
    ]
   ],
   "2026-12-09:AXP": [
@@ -8611,7 +8612,7 @@
    ],
    [
     1796843400,
-    309.06
+    309.02
    ],
    [
     1796843700,
@@ -8620,13 +8621,17 @@
    [
     1796844000,
     308.49
+   ],
+   [
+    1796844300,
+    309.05
    ]
   ]
  },
  "plan": {
   "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
-  "next": "2026-12-09T15:55:00-05:00",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-09T10:35:00-05:00",
   "dayBuys": 2,
   "maxDayTrades": 3
@@ -8634,68 +8639,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 19,
+    "trades": 20,
     "strategy": "alle",
-    "netPnl": -132.23,
-    "returnPct": -1.32,
-    "winRate": 0.2632,
+    "netPnl": -226.69,
+    "returnPct": -2.27,
+    "winRate": 0.25,
     "avgWin": 116.53,
-    "avgLoss": -51.06,
-    "profitFactor": 0.815,
-    "expectancy": -6.96,
+    "avgLoss": -53.96,
+    "profitFactor": 0.72,
+    "expectancy": -11.33,
     "expectancyCI": {
-     "low": -40.84105263157895,
-     "high": 31.47105263157895
+     "low": -45.034499999999994,
+     "high": 27.5805
     },
-    "avgR": -0.311,
-    "sharpe": -1.33,
-    "sortino": -2.38,
-    "maxDrawdown": -477.27,
-    "maxDrawdownPct": -4.61,
-    "recoveryFactor": -0.28,
-    "avgHoldMin": 145.6,
-    "exposurePct": 64.5,
-    "turnover": 17.53,
-    "fees": 38.0,
-    "feeSharePct": 3.0,
-    "slippageCost": 105.52,
+    "avgR": -0.348,
+    "sharpe": -2.27,
+    "sortino": -3.77,
+    "maxDrawdown": -571.73,
+    "maxDrawdownPct": -5.53,
+    "recoveryFactor": -0.4,
+    "avgHoldMin": 152.5,
+    "exposurePct": 71.1,
+    "turnover": 18.51,
+    "fees": 40.0,
+    "feeSharePct": 2.9,
+    "slippageCost": 108.28,
     "days": 11,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -356.92
+     "2026-12": -451.38
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 18,
+     "trades": 19,
      "strategy": "inplay-1",
-     "netPnl": -164.85,
-     "returnPct": -1.65,
-     "winRate": 0.2222,
+     "netPnl": -259.31,
+     "returnPct": -2.59,
+     "winRate": 0.2105,
      "avgWin": 137.5,
-     "avgLoss": -51.06,
-     "profitFactor": 0.769,
-     "expectancy": -9.16,
+     "avgLoss": -53.96,
+     "profitFactor": 0.68,
+     "expectancy": -13.65,
      "expectancyCI": {
-      "low": -44.166111111111114,
-      "high": 32.72944444444445
+      "low": -47.34842105263158,
+      "high": 27.004736842105263
      },
-     "avgR": -0.368,
-     "sharpe": -1.76,
-     "sortino": -3.15,
-     "maxDrawdown": -477.27,
-     "maxDrawdownPct": -4.63,
-     "recoveryFactor": -0.35,
-     "avgHoldMin": 136.8,
-     "exposurePct": 63.1,
-     "turnover": 17.01,
-     "fees": 36.0,
-     "feeSharePct": 2.9,
-     "slippageCost": 105.52,
+     "avgR": -0.404,
+     "sharpe": -2.75,
+     "sortino": -4.54,
+     "maxDrawdown": -571.73,
+     "maxDrawdownPct": -5.54,
+     "recoveryFactor": -0.45,
+     "avgHoldMin": 144.5,
+     "exposurePct": 70.4,
+     "turnover": 17.99,
+     "fees": 38.0,
+     "feeSharePct": 2.8,
+     "slippageCost": 108.28,
      "days": 10,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -356.92
+      "2026-12": -451.38
      }
     },
     "vor Versionierung": {
@@ -8745,7 +8750,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T14:26:02-05:00",
+  "at": "2026-12-09T14:31:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
@@ -9596,6 +9601,24 @@
    "reason": "Stop",
    "id": "1796827861-AXP-41",
    "createdAt": "2026-12-09T09:51:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "COIN",
+   "type": "stop",
+   "executedAt": "2026-12-09T14:30:00-05:00",
+   "requestedQty": 46,
+   "filledQty": 46,
+   "refPrice": 105.61,
+   "fillPrice": 105.55,
+   "costPerShare": 0.06,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796844660-COIN-42",
+   "createdAt": "2026-12-09T14:31:00-05:00"
   }
  ],
  "review": {
