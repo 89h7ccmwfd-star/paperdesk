@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T15:26:03-05:00",
- "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
+ "updatedAt": "2026-12-09T15:31:02-05:00",
+ "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -534,7 +534,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9929.23,
+   "equity": 9934.55,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -547,7 +547,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 349.27
+     "last": 348.57
     },
     {
      "symbol": "TMO",
@@ -559,7 +559,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 690.84,
+     "last": 691.8,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1027,7 +1027,7 @@
   "spyChangePct": -0.91,
   "windowEnd": "2026-12-09T10:35:00-05:00"
  },
- "publishedAt": 1796844662.0498817,
+ "publishedAt": 1796848262.12308,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8427,6 +8427,10 @@
    [
     1796847600,
     105.69
+   ],
+   [
+    1796847900,
+    105.8
    ]
   ],
   "2026-12-09:AXP": [
@@ -8713,6 +8717,10 @@
    [
     1796847600,
     309.41
+   ],
+   [
+    1796847900,
+    309.23
    ]
   ]
  },
@@ -8838,9 +8846,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T15:26:03-05:00",
+  "at": "2026-12-09T15:31:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 8,
+  "requests": 7,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
