@@ -1,14 +1,41 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T09:41:02-05:00",
+ "updatedAt": "2026-12-09T09:46:03-05:00",
  "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9900.37,
-   "equity": 9900.37,
+   "cash": 214.06,
+   "equity": 9898.37,
    "realizedPnl": -99.63,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "AXP",
+     "side": "Long",
+     "qty": 15,
+     "entry": 315.77,
+     "stop": 313.92,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-09T09:46:02-05:00",
+     "source": "Yahoo 5m",
+     "last": 315.77,
+     "strategy": "inplay-1"
+    },
+    {
+     "symbol": "COIN",
+     "side": "Long",
+     "qty": 46,
+     "entry": 107.56,
+     "stop": 105.61,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-09T09:46:03-05:00",
+     "source": "Yahoo 5m",
+     "last": 107.56,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -476,13 +503,43 @@
      "pnl": -73.92,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-09T09:46:02-05:00",
+     "action": "BUY",
+     "symbol": "AXP",
+     "qty": 15,
+     "price": 315.77,
+     "stop": 313.92,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 27.75,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.38x, Gap 0.3%, Ausbruch ueber 315.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.118R, Seed 19. News: 7 Meldungen, keine schwere.",
+     "trigger": 315.0,
+     "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-09T09:46:03-05:00",
+     "action": "BUY",
+     "symbol": "COIN",
+     "qty": 46,
+     "price": 107.56,
+     "stop": 105.61,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 89.7,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.2x, Gap 4.9%, Ausbruch ueber 107.48, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 60%, Schnitt -0.16R, Seed 19. News: 16 Meldungen, keine schwere.",
+     "trigger": 107.48,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9982.81,
+   "equity": 10031.98,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -495,7 +552,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.7
+     "last": 351.61
     },
     {
      "symbol": "TMO",
@@ -507,7 +564,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 697.8,
+     "last": 704.85,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -569,24 +626,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-16T10:36:01-05:00",
-   "symbol": "JNJ",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-16T10:36:01-05:00",
-   "symbol": "CVS",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-17T10:36:01-05:00",
-   "symbol": "NKE",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-18T09:41:01-05:00",
    "symbol": "SCHW",
@@ -928,6 +967,24 @@
    "symbol": "QCOM",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.15x, Gap 0.5%, Ausbruch ueber 157.9, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.066R, Seed 19. News: 10 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-09T09:46:02-05:00",
+   "symbol": "AXP",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.38x, Gap 0.3%, Ausbruch ueber 315.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.118R, Seed 19. News: 7 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-09T09:46:03-05:00",
+   "symbol": "COIN",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.2x, Gap 4.9%, Ausbruch ueber 107.48, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 60%, Schnitt -0.16R, Seed 19. News: 16 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-09T09:46:03-05:00",
+   "symbol": "HOOD",
+   "outcome": "aussortiert",
+   "detail": "zu wenig virtuelles Geld"
   }
  ],
  "inPlay": {
@@ -941,11 +998,11 @@
     "gap": 0.0031,
     "atr": 7.37,
     "high": 315.0,
-    "done": false,
-    "last": 314.14,
-    "distPct": -0.27,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 315.58,
+    "distPct": 0.18,
+    "status": "gekauft",
+    "why": "Gekauft zu 315.77"
    },
    {
     "symbol": "COIN",
@@ -953,11 +1010,11 @@
     "gap": 0.0491,
     "atr": 7.7721,
     "high": 107.4800033569336,
-    "done": false,
-    "last": 106.75,
-    "distPct": -0.68,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 107.49,
+    "distPct": 0.01,
+    "status": "gekauft",
+    "why": "Gekauft zu 107.56"
    },
    {
     "symbol": "HOOD",
@@ -965,17 +1022,17 @@
     "gap": 0.0239,
     "atr": 4.735,
     "high": 71.94999694824219,
-    "done": false,
-    "last": 71.36,
-    "distPct": -0.82,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 72.05,
+    "distPct": 0.14,
+    "status": "aussortiert",
+    "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.24,
+  "spyChangePct": 0.39,
   "windowEnd": "2026-12-09T10:35:00-05:00"
  },
- "publishedAt": 1796827262.8316555,
+ "publishedAt": 1796827563.8941202,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8090,14 +8147,42 @@
     1796763000,
     156.58
    ]
+  ],
+  "2026-12-09:COIN": [
+   [
+    1796826600,
+    107.11
+   ],
+   [
+    1796826900,
+    106.75
+   ],
+   [
+    1796827200,
+    107.49
+   ]
+  ],
+  "2026-12-09:AXP": [
+   [
+    1796826600,
+    314.12
+   ],
+   [
+    1796826900,
+    314.14
+   ],
+   [
+    1796827200,
+    315.58
+   ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet AXP, COIN, HOOD. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-09T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-09T15:55:00-05:00",
   "windowEnd": "2026-12-09T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 2,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -8127,7 +8212,7 @@
     "turnover": 16.58,
     "fees": 36.0,
     "feeSharePct": 2.9,
-    "slippageCost": 96.65,
+    "slippageCost": 99.82,
     "days": 10,
     "byMonth": {
      "2026-11": 224.69,
@@ -8160,7 +8245,7 @@
      "turnover": 16.06,
      "fees": 34.0,
      "feeSharePct": 2.8,
-     "slippageCost": 96.65,
+     "slippageCost": 99.82,
      "days": 9,
      "byMonth": {
       "2026-11": 192.07,
@@ -8214,9 +8299,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T09:41:02-05:00",
+  "at": "2026-12-09T09:46:03-05:00",
   "source": "Yahoo chart v8",
-  "requests": 9,
+  "requests": 13,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -8986,6 +9071,67 @@
    "reason": "Stop",
    "id": "1796742360-QCOM-37",
    "createdAt": "2026-12-08T10:06:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "AXP",
+   "type": "market",
+   "signalAt": "2026-12-09T09:45:00-05:00",
+   "refPrice": 315.58,
+   "requestedQty": 15,
+   "executedAt": "2026-12-09T09:46:02-05:00",
+   "filledQty": 15,
+   "fillPrice": 315.77,
+   "costPerShare": 0.19,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 313.92,
+    "plannedRisk": 27.75
+   },
+   "id": "1796827562-AXP-38",
+   "createdAt": "2026-12-09T09:46:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "COIN",
+   "type": "market",
+   "signalAt": "2026-12-09T09:45:00-05:00",
+   "refPrice": 107.491,
+   "requestedQty": 46,
+   "executedAt": "2026-12-09T09:46:03-05:00",
+   "filledQty": 46,
+   "fillPrice": 107.56,
+   "costPerShare": 0.069,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 105.61,
+    "plannedRisk": 89.7
+   },
+   "id": "1796827563-COIN-39",
+   "createdAt": "2026-12-09T09:46:03-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "HOOD",
+   "type": "market",
+   "signalAt": "2026-12-09T09:45:00-05:00",
+   "refPrice": 72.05,
+   "requestedQty": 69,
+   "filledQty": 0,
+   "status": "rejected",
+   "reason": "zu wenig virtuelles Geld",
+   "id": "1796827563-HOOD-40",
+   "createdAt": "2026-12-09T09:46:03-05:00"
   }
  ],
  "review": {
