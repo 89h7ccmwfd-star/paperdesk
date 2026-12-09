@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T15:41:02-05:00",
+ "updatedAt": "2026-12-09T15:46:03-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -534,7 +534,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9941.54,
+   "equity": 9959.59,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -547,7 +547,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 349.51
+     "last": 350.45
     },
     {
      "symbol": "TMO",
@@ -559,7 +559,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 692.53,
+     "last": 694.84,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -8439,6 +8439,10 @@
    [
     1796848500,
     106.31
+   ],
+   [
+    1796848800,
+    107.18
    ]
   ],
   "2026-12-09:AXP": [
@@ -8728,7 +8732,7 @@
    ],
    [
     1796847900,
-    309.23
+    309.21
    ],
    [
     1796848200,
@@ -8737,6 +8741,10 @@
    [
     1796848500,
     309.74
+   ],
+   [
+    1796848800,
+    310.37
    ]
   ]
  },
@@ -8862,7 +8870,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T15:41:02-05:00",
+  "at": "2026-12-09T15:46:03-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
