@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T12:11:02-05:00",
+ "updatedAt": "2026-12-09T12:16:02-05:00",
  "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4919.01,
-   "equity": 9860.79,
+   "equity": 9867.69,
    "realizedPnl": -132.23,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-09T09:46:03-05:00",
      "source": "Yahoo 5m",
-     "last": 107.43,
+     "last": 107.58,
      "strategy": "inplay-1"
     }
    ],
@@ -537,7 +537,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9962.24,
+   "equity": 9961.92,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -550,7 +550,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.11
+     "last": 351.23
     },
     {
      "symbol": "TMO",
@@ -562,7 +562,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 695.03,
+     "last": 694.95,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1027,7 +1027,7 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.06,
+  "spyChangePct": 0.08,
   "windowEnd": "2026-12-09T10:35:00-05:00"
  },
  "publishedAt": 1796835362.1488988,
@@ -8274,6 +8274,10 @@
    [
     1796835900,
     107.43
+   ],
+   [
+    1796836200,
+    107.58
    ]
   ],
   "2026-12-09:AXP": [
@@ -8395,7 +8399,7 @@
    ],
    [
     1796835300,
-    312.75
+    312.83
    ],
    [
     1796835600,
@@ -8404,6 +8408,10 @@
    [
     1796835900,
     312.77
+   ],
+   [
+    1796836200,
+    312.89
    ]
   ]
  },
@@ -8529,7 +8537,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T12:11:02-05:00",
+  "at": "2026-12-09T12:16:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
