@@ -1,27 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-09T09:46:03-05:00",
+ "updatedAt": "2026-12-09T09:51:02-05:00",
  "status": "Markt offen. In Play heute: AXP, COIN, HOOD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 214.06,
-   "equity": 9898.37,
-   "realizedPnl": -99.63,
+   "cash": 4919.01,
+   "equity": 9924.27,
+   "realizedPnl": -132.23,
    "positions": [
-    {
-     "symbol": "AXP",
-     "side": "Long",
-     "qty": 15,
-     "entry": 315.77,
-     "stop": 313.92,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-09T09:46:02-05:00",
-     "source": "Yahoo 5m",
-     "last": 315.77,
-     "strategy": "inplay-1"
-    },
     {
      "symbol": "COIN",
      "side": "Long",
@@ -32,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-09T09:46:03-05:00",
      "source": "Yahoo 5m",
-     "last": 107.56,
+     "last": 108.81,
      "strategy": "inplay-1"
     }
    ],
@@ -533,13 +520,24 @@
      "reason": "In Play: Volumen 1.2x, Gap 4.9%, Ausbruch ueber 107.48, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 60%, Schnitt -0.16R, Seed 19. News: 16 Meldungen, keine schwere.",
      "trigger": 107.48,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-09T09:50:00-05:00",
+     "action": "SELL",
+     "symbol": "AXP",
+     "qty": 15,
+     "price": 313.73,
+     "fee": 1.0,
+     "pnl": -32.6,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 10031.98,
+   "equity": 10056.26,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -552,7 +550,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 351.61
+     "last": 351.71
     },
     {
      "symbol": "TMO",
@@ -564,7 +562,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 704.85,
+     "last": 708.29,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1029,10 +1027,10 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.39,
+  "spyChangePct": 0.6,
   "windowEnd": "2026-12-09T10:35:00-05:00"
  },
- "publishedAt": 1796827563.8941202,
+ "publishedAt": 1796827862.438528,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8160,6 +8158,10 @@
    [
     1796827200,
     107.49
+   ],
+   [
+    1796827500,
+    108.81
    ]
   ],
   "2026-12-09:AXP": [
@@ -8174,6 +8176,10 @@
    [
     1796827200,
     315.58
+   ],
+   [
+    1796827500,
+    316.04
    ]
   ]
  },
@@ -8188,68 +8194,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 18,
+    "trades": 19,
     "strategy": "alle",
-    "netPnl": -99.63,
-    "returnPct": -1.0,
-    "winRate": 0.2778,
+    "netPnl": -132.23,
+    "returnPct": -1.32,
+    "winRate": 0.2632,
     "avgWin": 116.53,
-    "avgLoss": -52.48,
-    "profitFactor": 0.854,
-    "expectancy": -5.53,
+    "avgLoss": -51.06,
+    "profitFactor": 0.815,
+    "expectancy": -6.96,
     "expectancyCI": {
-     "low": -41.19833333333333,
-     "high": 36.23388888888889
+     "low": -40.84105263157895,
+     "high": 31.47105263157895
     },
-    "avgR": -0.263,
-    "sharpe": -1.02,
-    "sortino": -1.85,
-    "maxDrawdown": -444.67,
-    "maxDrawdownPct": -4.3,
-    "recoveryFactor": -0.22,
-    "avgHoldMin": 153.5,
-    "exposurePct": 70.8,
-    "turnover": 16.58,
-    "fees": 36.0,
-    "feeSharePct": 2.9,
-    "slippageCost": 99.82,
-    "days": 10,
+    "avgR": -0.311,
+    "sharpe": -1.33,
+    "sortino": -2.38,
+    "maxDrawdown": -477.27,
+    "maxDrawdownPct": -4.61,
+    "recoveryFactor": -0.28,
+    "avgHoldMin": 145.6,
+    "exposurePct": 64.5,
+    "turnover": 17.53,
+    "fees": 38.0,
+    "feeSharePct": 3.0,
+    "slippageCost": 105.52,
+    "days": 11,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -324.32
+     "2026-12": -356.92
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 17,
+     "trades": 18,
      "strategy": "inplay-1",
-     "netPnl": -132.25,
-     "returnPct": -1.32,
-     "winRate": 0.2353,
+     "netPnl": -164.85,
+     "returnPct": -1.65,
+     "winRate": 0.2222,
      "avgWin": 137.5,
-     "avgLoss": -52.48,
-     "profitFactor": 0.806,
-     "expectancy": -7.78,
+     "avgLoss": -51.06,
+     "profitFactor": 0.769,
+     "expectancy": -9.16,
      "expectancyCI": {
-      "low": -44.972941176470584,
-      "high": 34.85235294117647
+      "low": -44.166111111111114,
+      "high": 32.72944444444445
      },
-     "avgR": -0.321,
-     "sharpe": -1.46,
-     "sortino": -2.65,
-     "maxDrawdown": -444.67,
-     "maxDrawdownPct": -4.31,
-     "recoveryFactor": -0.3,
-     "avgHoldMin": 144.6,
-     "exposurePct": 70.0,
-     "turnover": 16.06,
-     "fees": 34.0,
-     "feeSharePct": 2.8,
-     "slippageCost": 99.82,
-     "days": 9,
+     "avgR": -0.368,
+     "sharpe": -1.76,
+     "sortino": -3.15,
+     "maxDrawdown": -477.27,
+     "maxDrawdownPct": -4.63,
+     "recoveryFactor": -0.35,
+     "avgHoldMin": 136.8,
+     "exposurePct": 63.1,
+     "turnover": 17.01,
+     "fees": 36.0,
+     "feeSharePct": 2.9,
+     "slippageCost": 105.52,
+     "days": 10,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -324.32
+      "2026-12": -356.92
      }
     },
     "vor Versionierung": {
@@ -8299,9 +8305,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-09T09:46:03-05:00",
+  "at": "2026-12-09T09:51:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 13,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -9132,6 +9138,24 @@
    "reason": "zu wenig virtuelles Geld",
    "id": "1796827563-HOOD-40",
    "createdAt": "2026-12-09T09:46:03-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "AXP",
+   "type": "stop",
+   "executedAt": "2026-12-09T09:50:00-05:00",
+   "requestedQty": 15,
+   "filledQty": 15,
+   "refPrice": 313.92,
+   "fillPrice": 313.73,
+   "costPerShare": 0.19,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796827861-AXP-41",
+   "createdAt": "2026-12-09T09:51:01-05:00"
   }
  ],
  "review": {
