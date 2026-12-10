@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-10T09:30:24-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-10T09:36:23-05:00",
+ "status": "Markt offen. In Play heute: AVGO, META.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -534,7 +534,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9974.55,
+   "equity": 9944.79,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -547,7 +547,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 352.4
+     "last": 350.19
     },
     {
      "symbol": "TMO",
@@ -559,7 +559,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 696.42,
+     "last": 692.8,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -983,51 +983,39 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scanned": 98,
-  "matches": 3,
+  "matches": 2,
   "symbols": [
    {
-    "symbol": "AXP",
-    "rv": 1.38,
-    "gap": 0.0031,
-    "atr": 7.37,
-    "high": 315.0,
-    "done": true,
-    "last": 315.58,
-    "distPct": 0.18,
-    "status": "gekauft",
-    "why": "Gekauft zu 315.77"
+    "symbol": "AVGO",
+    "rv": 5.47,
+    "gap": 0.0448,
+    "atr": 20.1225,
+    "high": 333.54998779296875,
+    "done": false,
+    "last": 331.62,
+    "distPct": -0.58,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "COIN",
-    "rv": 1.2,
-    "gap": 0.0491,
-    "atr": 7.7721,
-    "high": 107.4800033569336,
-    "done": true,
-    "last": 107.49,
-    "distPct": 0.01,
-    "status": "gekauft",
-    "why": "Gekauft zu 107.56"
-   },
-   {
-    "symbol": "HOOD",
-    "rv": 1.01,
-    "gap": 0.0239,
-    "atr": 4.735,
-    "high": 71.94999694824219,
-    "done": true,
-    "last": 72.05,
-    "distPct": 0.14,
-    "status": "aussortiert",
-    "why": "zu wenig virtuelles Geld"
+    "symbol": "META",
+    "rv": 1.09,
+    "gap": 0.0085,
+    "atr": 27.048,
+    "high": 663.0,
+    "done": false,
+    "last": 660.48,
+    "distPct": -0.38,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.91,
-  "windowEnd": "2026-12-09T10:35:00-05:00"
+  "spyChangePct": 0.43,
+  "windowEnd": "2026-12-10T10:35:00-05:00"
  },
- "publishedAt": 1796913024.3075402,
+ "publishedAt": 1796913383.4892082,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8765,9 +8753,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-10T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet AVGO, META. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-10T10:35:00-05:00",
   "windowEnd": "2026-12-10T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -8886,11 +8874,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-10T09:30:24-05:00",
+  "at": "2026-12-10T09:36:23-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 205,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
