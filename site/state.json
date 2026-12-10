@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-10T10:11:01-05:00",
+ "updatedAt": "2026-12-10T10:16:02-05:00",
  "status": "Markt offen. In Play heute: AVGO, META.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5051.51,
-   "equity": 9721.91,
-   "realizedPnl": -226.69,
-   "positions": [
-    {
-     "symbol": "AVGO",
-     "side": "Long",
-     "qty": 14,
-     "entry": 337.2,
-     "stop": 332.16,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-10T09:41:01-05:00",
-     "source": "Yahoo 5m",
-     "last": 333.6,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 9697.95,
+   "equity": 9697.95,
+   "realizedPnl": -302.05,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -557,13 +543,24 @@
      "reason": "In Play: Volumen 5.47x, Gap 4.5%, Ausbruch ueber 333.55, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 53%, Schnitt -0.089R, Seed 19. News: 18 Meldungen, keine schwere.",
      "trigger": 333.55,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-10T10:15:00-05:00",
+     "action": "SELL",
+     "symbol": "AVGO",
+     "qty": 14,
+     "price": 331.96,
+     "fee": 1.0,
+     "pnl": -75.36,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9876.2,
+   "equity": 9867.07,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -576,7 +573,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 350.37
+     "last": 349.9
     },
     {
      "symbol": "TMO",
@@ -588,7 +585,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 682.95,
+     "last": 681.78,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1041,10 +1038,10 @@
     "why": "News: Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp"
    }
   ],
-  "spyChangePct": -0.14,
+  "spyChangePct": -0.28,
   "windowEnd": "2026-12-10T10:35:00-05:00"
  },
- "publishedAt": 1796913661.7552943,
+ "publishedAt": 1796915762.0293653,
  "bars": {
   "2026-11-04:V": [
    [
@@ -8812,13 +8809,17 @@
    [
     1796915100,
     333.6
+   ],
+   [
+    1796915400,
+    332.29
    ]
   ]
  },
  "plan": {
   "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
-  "next": "2026-12-10T15:55:00-05:00",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-10T10:35:00-05:00",
   "dayBuys": 1,
   "maxDayTrades": 3
@@ -8826,68 +8827,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 20,
+    "trades": 21,
     "strategy": "alle",
-    "netPnl": -226.69,
-    "returnPct": -2.27,
-    "winRate": 0.25,
+    "netPnl": -302.05,
+    "returnPct": -3.02,
+    "winRate": 0.2381,
     "avgWin": 116.53,
-    "avgLoss": -53.96,
-    "profitFactor": 0.72,
-    "expectancy": -11.33,
+    "avgLoss": -55.29,
+    "profitFactor": 0.659,
+    "expectancy": -14.38,
     "expectancyCI": {
-     "low": -45.034499999999994,
-     "high": 27.5805
+     "low": -46.523333333333326,
+     "high": 22.041904761904764
     },
-    "avgR": -0.348,
-    "sharpe": -2.27,
-    "sortino": -3.77,
-    "maxDrawdown": -571.73,
-    "maxDrawdownPct": -5.53,
-    "recoveryFactor": -0.4,
-    "avgHoldMin": 152.5,
-    "exposurePct": 71.1,
-    "turnover": 18.51,
-    "fees": 40.0,
+    "avgR": -0.383,
+    "sharpe": -2.93,
+    "sortino": -4.7,
+    "maxDrawdown": -647.09,
+    "maxDrawdownPct": -6.26,
+    "recoveryFactor": -0.47,
+    "avgHoldMin": 146.9,
+    "exposurePct": 65.9,
+    "turnover": 19.44,
+    "fees": 42.0,
     "feeSharePct": 2.9,
-    "slippageCost": 111.08,
-    "days": 11,
+    "slippageCost": 113.88,
+    "days": 12,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -451.38
+     "2026-12": -526.74
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 19,
+     "trades": 20,
      "strategy": "inplay-1",
-     "netPnl": -259.31,
-     "returnPct": -2.59,
-     "winRate": 0.2105,
+     "netPnl": -334.67,
+     "returnPct": -3.35,
+     "winRate": 0.2,
      "avgWin": 137.5,
-     "avgLoss": -53.96,
-     "profitFactor": 0.68,
-     "expectancy": -13.65,
+     "avgLoss": -55.29,
+     "profitFactor": 0.622,
+     "expectancy": -16.73,
      "expectancyCI": {
-      "low": -47.34842105263158,
-      "high": 27.004736842105263
+      "low": -49.186,
+      "high": 21.8865
      },
-     "avgR": -0.404,
-     "sharpe": -2.75,
-     "sortino": -4.54,
-     "maxDrawdown": -571.73,
-     "maxDrawdownPct": -5.54,
-     "recoveryFactor": -0.45,
-     "avgHoldMin": 144.5,
-     "exposurePct": 70.4,
-     "turnover": 17.99,
-     "fees": 38.0,
+     "avgR": -0.438,
+     "sharpe": -3.41,
+     "sortino": -5.45,
+     "maxDrawdown": -647.09,
+     "maxDrawdownPct": -6.27,
+     "recoveryFactor": -0.52,
+     "avgHoldMin": 139.0,
+     "exposurePct": 64.8,
+     "turnover": 18.92,
+     "fees": 40.0,
      "feeSharePct": 2.8,
-     "slippageCost": 111.08,
-     "days": 10,
+     "slippageCost": 113.88,
+     "days": 11,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -451.38
+      "2026-12": -526.74
      }
     },
     "vor Versionierung": {
@@ -8937,7 +8938,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-10T10:11:01-05:00",
+  "at": "2026-12-10T10:16:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
@@ -9829,6 +9830,24 @@
    },
    "id": "1796913661-AVGO-43",
    "createdAt": "2026-12-10T09:41:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "AVGO",
+   "type": "stop",
+   "executedAt": "2026-12-10T10:15:00-05:00",
+   "requestedQty": 14,
+   "filledQty": 14,
+   "refPrice": 332.16,
+   "fillPrice": 331.96,
+   "costPerShare": 0.2,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1796915761-AVGO-44",
+   "createdAt": "2026-12-10T10:16:01-05:00"
   }
  ],
  "review": {
