@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-10T11:31:01-05:00",
+ "updatedAt": "2026-12-10T11:36:01-05:00",
  "status": "Markt offen. In Play heute: AVGO, META.",
  "accounts": {
   "day": {
@@ -560,7 +560,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9833.68,
+   "equity": 9849.05,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -573,7 +573,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 345.91
+     "last": 345.86
     },
     {
      "symbol": "TMO",
@@ -585,7 +585,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 678.15,
+     "last": 680.36,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -8873,6 +8873,10 @@
    [
     1796919900,
     329.64
+   ],
+   [
+    1796920200,
+    328.45
    ]
   ]
  },
@@ -8998,7 +9002,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-10T11:31:01-05:00",
+  "at": "2026-12-10T11:36:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
