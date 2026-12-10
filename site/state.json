@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-10T15:16:26-05:00",
+ "updatedAt": "2026-12-10T15:21:01-05:00",
  "status": "Markt offen. In Play heute: AVGO, META.",
  "accounts": {
   "day": {
@@ -560,7 +560,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9788.67,
+   "equity": 9786.97,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -573,7 +573,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 342.41
+     "last": 341.98
     },
     {
      "symbol": "TMO",
@@ -585,7 +585,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 672.72,
+     "last": 672.6,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1038,7 +1038,7 @@
     "why": "News: Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp"
    }
   ],
-  "spyChangePct": -2.04,
+  "spyChangePct": -2.05,
   "windowEnd": "2026-12-10T10:35:00-05:00"
  },
  "publishedAt": 1796931061.5448895,
@@ -9053,6 +9053,10 @@
    [
     1796933400,
     324.48
+   ],
+   [
+    1796933700,
+    324.57
    ]
   ]
  },
@@ -9178,7 +9182,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-10T15:16:26-05:00",
+  "at": "2026-12-10T15:21:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
