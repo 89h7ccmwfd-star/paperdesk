@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T10:16:01-05:00",
+ "updatedAt": "2026-12-11T10:21:02-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
@@ -586,7 +586,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9765.74,
+   "equity": 9763.47,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -599,7 +599,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 338.33
+     "last": 338.63
     },
     {
      "symbol": "TMO",
@@ -611,7 +611,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 670.61,
+     "last": 670.2,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1046,8 +1046,8 @@
     "atr": 21.0336,
     "high": 337.864990234375,
     "done": false,
-    "last": 333.55,
-    "distPct": -1.28,
+    "last": 332.51,
+    "distPct": -1.59,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1058,8 +1058,8 @@
     "atr": 28.4844,
     "high": 677.4400024414062,
     "done": false,
-    "last": 669.98,
-    "distPct": -1.1,
+    "last": 670.6,
+    "distPct": -1.01,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1082,8 +1082,8 @@
     "atr": 73.3252,
     "high": 744.0,
     "done": false,
-    "last": 738.25,
-    "distPct": -0.77,
+    "last": 734.56,
+    "distPct": -1.27,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1100,10 +1100,10 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.14,
+  "spyChangePct": 0.07,
   "windowEnd": "2026-12-11T10:35:00-05:00"
  },
- "publishedAt": 1797002161.983352,
+ "publishedAt": 1797002462.9199498,
  "bars": {
   "2026-11-04:V": [
    [
@@ -9185,6 +9185,10 @@
    [
     1797001800,
     11.69
+   ],
+   [
+    1797002100,
+    11.73
    ]
   ]
  },
@@ -9310,7 +9314,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T10:16:01-05:00",
+  "at": "2026-12-11T10:21:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
