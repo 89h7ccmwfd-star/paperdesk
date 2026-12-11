@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T15:26:01-05:00",
- "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
+ "updatedAt": "2026-12-11T15:31:01-05:00",
+ "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 399.35,
-   "equity": 9762.79,
+   "equity": 9757.61,
    "realizedPnl": -357.29,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:26:02-05:00",
      "source": "Yahoo 5m",
-     "last": 752.75,
+     "last": 752.54,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:36:02-05:00",
      "source": "Yahoo 5m",
-     "last": 346.21,
+     "last": 345.93,
      "strategy": "inplay-1"
     }
    ],
@@ -643,7 +643,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9757.24,
+   "equity": 9756.51,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -656,7 +656,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 339.47
+     "last": 339.49
     },
     {
      "symbol": "TMO",
@@ -668,7 +668,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 669.07,
+     "last": 668.96,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -9490,6 +9490,10 @@
    [
     1797020400,
     11.7
+   ],
+   [
+    1797020700,
+    11.67
    ]
   ],
   "2026-12-11:MU": [
@@ -9776,6 +9780,10 @@
    [
     1797020400,
     752.75
+   ],
+   [
+    1797020700,
+    752.54
    ]
   ],
   "2026-12-11:AVGO": [
@@ -10062,6 +10070,10 @@
    [
     1797020400,
     346.21
+   ],
+   [
+    1797020700,
+    345.93
    ]
   ]
  },
@@ -10187,9 +10199,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T15:26:01-05:00",
+  "at": "2026-12-11T15:31:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
