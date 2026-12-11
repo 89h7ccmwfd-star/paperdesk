@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T10:21:02-05:00",
+ "updatedAt": "2026-12-11T10:26:03-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9642.71,
-   "equity": 9642.71,
+   "cash": 5136.97,
+   "equity": 9641.71,
    "realizedPnl": -357.29,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "MU",
+     "side": "Long",
+     "qty": 6,
+     "entry": 750.79,
+     "stop": 732.45,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-11T10:26:02-05:00",
+     "source": "Yahoo 5m",
+     "last": 750.79,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -580,13 +594,28 @@
      "pnl": -55.24,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-11T10:26:02-05:00",
+     "action": "BUY",
+     "symbol": "MU",
+     "qty": 6,
+     "price": 750.79,
+     "stop": 732.45,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 110.04,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.17x, Gap 2.7%, Ausbruch ueber 744.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 37%, Schnitt -0.06R, Seed 19. News: 18 Meldungen, keine schwere.",
+     "trigger": 744.0,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9763.47,
+   "equity": 9766.91,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -599,7 +628,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 338.63
+     "last": 339.23
     },
     {
      "symbol": "TMO",
@@ -611,7 +640,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 670.2,
+     "last": 670.52,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -673,12 +702,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-19T10:06:01-05:00",
-   "symbol": "CRWD",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-11-19T10:36:01-05:00",
    "symbol": "PANW",
@@ -1032,6 +1055,12 @@
    "symbol": "NKE",
    "outcome": "aussortiert",
    "detail": "zu wenig virtuelles Geld"
+  },
+  {
+   "timestamp": "2026-12-11T10:26:02-05:00",
+   "symbol": "MU",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.17x, Gap 2.7%, Ausbruch ueber 744.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 37%, Schnitt -0.06R, Seed 19. News: 18 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1046,8 +1075,8 @@
     "atr": 21.0336,
     "high": 337.864990234375,
     "done": false,
-    "last": 332.51,
-    "distPct": -1.59,
+    "last": 337.11,
+    "distPct": -0.22,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1058,8 +1087,8 @@
     "atr": 28.4844,
     "high": 677.4400024414062,
     "done": false,
-    "last": 670.6,
-    "distPct": -1.01,
+    "last": 674.78,
+    "distPct": -0.39,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1081,11 +1110,11 @@
     "gap": 0.0266,
     "atr": 73.3252,
     "high": 744.0,
-    "done": false,
-    "last": 734.56,
-    "distPct": -1.27,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 750.34,
+    "distPct": 0.85,
+    "status": "gekauft",
+    "why": "Gekauft zu 750.79"
    },
    {
     "symbol": "NKE",
@@ -1100,10 +1129,10 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.07,
+  "spyChangePct": 0.37,
   "windowEnd": "2026-12-11T10:35:00-05:00"
  },
- "publishedAt": 1797002462.9199498,
+ "publishedAt": 1797002763.245227,
  "bars": {
   "2026-11-04:V": [
    [
@@ -9189,15 +9218,65 @@
    [
     1797002100,
     11.73
+   ],
+   [
+    1797002400,
+    11.76
+   ]
+  ],
+  "2026-12-11:MU": [
+   [
+    1796999400,
+    732.29
+   ],
+   [
+    1796999700,
+    730.56
+   ],
+   [
+    1797000000,
+    730.91
+   ],
+   [
+    1797000300,
+    737.62
+   ],
+   [
+    1797000600,
+    736.91
+   ],
+   [
+    1797000900,
+    721.42
+   ],
+   [
+    1797001200,
+    732.8
+   ],
+   [
+    1797001500,
+    735.34
+   ],
+   [
+    1797001800,
+    738.25
+   ],
+   [
+    1797002100,
+    734.56
+   ],
+   [
+    1797002400,
+    750.34
    ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet AVGO, META, MU. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet AVGO, META. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-11T10:35:00-05:00",
   "windowEnd": "2026-12-11T10:35:00-05:00",
-  "dayBuys": 1,
+  "dayBuys": 2,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -9227,7 +9306,7 @@
     "turnover": 20.44,
     "fees": 46.24,
     "feeSharePct": 3.1,
-    "slippageCost": 120.25,
+    "slippageCost": 122.98,
     "days": 13,
     "byMonth": {
      "2026-11": 224.69,
@@ -9260,7 +9339,7 @@
      "turnover": 19.92,
      "fees": 44.24,
      "feeSharePct": 3.0,
-     "slippageCost": 120.25,
+     "slippageCost": 122.98,
      "days": 12,
      "byMonth": {
       "2026-11": 192.07,
@@ -9314,9 +9393,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T10:21:02-05:00",
+  "at": "2026-12-11T10:26:03-05:00",
   "source": "Yahoo chart v8",
-  "requests": 10,
+  "requests": 12,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -10280,6 +10359,29 @@
    "reason": "Stop",
    "id": "1797000660-F-47",
    "createdAt": "2026-12-11T09:51:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "MU",
+   "type": "market",
+   "signalAt": "2026-12-11T10:25:00-05:00",
+   "refPrice": 750.335,
+   "requestedQty": 6,
+   "executedAt": "2026-12-11T10:26:02-05:00",
+   "filledQty": 6,
+   "fillPrice": 750.79,
+   "costPerShare": 0.455,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 732.45,
+    "plannedRisk": 110.04
+   },
+   "id": "1797002762-MU-48",
+   "createdAt": "2026-12-11T10:26:02-05:00"
   }
  ],
  "review": {
