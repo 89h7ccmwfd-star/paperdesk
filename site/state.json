@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T10:31:03-05:00",
+ "updatedAt": "2026-12-11T10:36:03-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5136.97,
-   "equity": 9625.15,
+   "cash": 399.35,
+   "equity": 9627.81,
    "realizedPnl": -357.29,
    "positions": [
     {
@@ -19,7 +19,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:26:02-05:00",
      "source": "Yahoo 5m",
-     "last": 748.03,
+     "last": 748.64,
+     "strategy": "inplay-1"
+    },
+    {
+     "symbol": "AVGO",
+     "side": "Long",
+     "qty": 14,
+     "entry": 338.33,
+     "stop": 333.07,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-11T10:36:02-05:00",
+     "source": "Yahoo 5m",
+     "last": 338.33,
      "strategy": "inplay-1"
     }
    ],
@@ -609,13 +622,28 @@
      "reason": "In Play: Volumen 1.17x, Gap 2.7%, Ausbruch ueber 744.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 37%, Schnitt -0.06R, Seed 19. News: 18 Meldungen, keine schwere.",
      "trigger": 744.0,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-11T10:36:02-05:00",
+     "action": "BUY",
+     "symbol": "AVGO",
+     "qty": 14,
+     "price": 338.33,
+     "stop": 333.07,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 73.64,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.81x, Gap 2.5%, Ausbruch ueber 337.86, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 40%, Schnitt -0.066R, Seed 19. News: 18 Meldungen, keine schwere.",
+     "trigger": 337.86,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9766.68,
+   "equity": 9772.97,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -628,7 +656,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 339.01
+     "last": 339.81
     },
     {
      "symbol": "TMO",
@@ -640,7 +668,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 670.55,
+     "last": 671.22,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -702,18 +730,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-19T10:36:01-05:00",
-   "symbol": "PANW",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-19T10:36:01-05:00",
-   "symbol": "CRM",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-20T09:41:00-05:00",
    "symbol": "UNP",
@@ -1061,6 +1077,18 @@
    "symbol": "MU",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.17x, Gap 2.7%, Ausbruch ueber 744.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 37%, Schnitt -0.06R, Seed 19. News: 18 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-11T10:36:02-05:00",
+   "symbol": "AVGO",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.81x, Gap 2.5%, Ausbruch ueber 337.86, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 40%, Schnitt -0.066R, Seed 19. News: 18 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-11T10:36:02-05:00",
+   "symbol": "META",
+   "outcome": "aussortiert",
+   "detail": "Tageslimit Trades erreicht"
   }
  ],
  "inPlay": {
@@ -1074,11 +1102,11 @@
     "gap": 0.0245,
     "atr": 21.0336,
     "high": 337.864990234375,
-    "done": false,
-    "last": 336.57,
-    "distPct": -0.38,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 338.13,
+    "distPct": 0.08,
+    "status": "gekauft",
+    "why": "Gekauft zu 338.33"
    },
    {
     "symbol": "META",
@@ -1086,11 +1114,11 @@
     "gap": 0.0276,
     "atr": 28.4844,
     "high": 677.4400024414062,
-    "done": false,
-    "last": 675.13,
-    "distPct": -0.34,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 678.11,
+    "distPct": 0.1,
+    "status": "aussortiert",
+    "why": "Tageslimit Trades erreicht"
    },
    {
     "symbol": "F",
@@ -1129,10 +1157,10 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.35,
+  "spyChangePct": 0.56,
   "windowEnd": "2026-12-11T10:35:00-05:00"
  },
- "publishedAt": 1797003063.2867239,
+ "publishedAt": 1797003363.5539007,
  "bars": {
   "2026-11-04:V": [
    [
@@ -9226,6 +9254,10 @@
    [
     1797002700,
     11.81
+   ],
+   [
+    1797003000,
+    11.83
    ]
   ],
   "2026-12-11:MU": [
@@ -9276,15 +9308,73 @@
    [
     1797002700,
     748.03
+   ],
+   [
+    1797003000,
+    748.64
+   ]
+  ],
+  "2026-12-11:AVGO": [
+   [
+    1796999400,
+    335.63
+   ],
+   [
+    1796999700,
+    331.14
+   ],
+   [
+    1797000000,
+    330.34
+   ],
+   [
+    1797000300,
+    335.1
+   ],
+   [
+    1797000600,
+    334.62
+   ],
+   [
+    1797000900,
+    332.56
+   ],
+   [
+    1797001200,
+    334.31
+   ],
+   [
+    1797001500,
+    333.5
+   ],
+   [
+    1797001800,
+    333.55
+   ],
+   [
+    1797002100,
+    332.51
+   ],
+   [
+    1797002400,
+    337.11
+   ],
+   [
+    1797002700,
+    336.57
+   ],
+   [
+    1797003000,
+    338.13
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet AVGO, META. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-11T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-11T15:55:00-05:00",
   "windowEnd": "2026-12-11T10:35:00-05:00",
-  "dayBuys": 2,
+  "dayBuys": 3,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -9314,7 +9404,7 @@
     "turnover": 20.44,
     "fees": 46.24,
     "feeSharePct": 3.1,
-    "slippageCost": 122.98,
+    "slippageCost": 125.78,
     "days": 13,
     "byMonth": {
      "2026-11": 224.69,
@@ -9347,7 +9437,7 @@
      "turnover": 19.92,
      "fees": 44.24,
      "feeSharePct": 3.0,
-     "slippageCost": 122.98,
+     "slippageCost": 125.78,
      "days": 12,
      "byMonth": {
       "2026-11": 192.07,
@@ -9401,9 +9491,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T10:31:03-05:00",
+  "at": "2026-12-11T10:36:03-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 13,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -10390,6 +10480,44 @@
    },
    "id": "1797002762-MU-48",
    "createdAt": "2026-12-11T10:26:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "AVGO",
+   "type": "market",
+   "signalAt": "2026-12-11T10:35:00-05:00",
+   "refPrice": 338.13,
+   "requestedQty": 14,
+   "executedAt": "2026-12-11T10:36:02-05:00",
+   "filledQty": 14,
+   "fillPrice": 338.33,
+   "costPerShare": 0.2,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 333.07,
+    "plannedRisk": 73.64
+   },
+   "id": "1797003362-AVGO-49",
+   "createdAt": "2026-12-11T10:36:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "META",
+   "type": "market",
+   "signalAt": "2026-12-11T10:35:00-05:00",
+   "refPrice": 678.11,
+   "requestedQty": 7,
+   "filledQty": 0,
+   "status": "rejected",
+   "reason": "Tageslimit Trades erreicht",
+   "id": "1797003362-META-50",
+   "createdAt": "2026-12-11T10:36:02-05:00"
   }
  ],
  "review": {
