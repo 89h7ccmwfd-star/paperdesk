@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-10T15:56:01-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-11T09:36:01-05:00",
+ "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -560,7 +560,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9782.9,
+   "equity": 9785.18,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -573,7 +573,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 341.38
+     "last": 341.89
     },
     {
      "symbol": "TMO",
@@ -585,7 +585,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 672.19,
+     "last": 672.37,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1009,39 +1009,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scanned": 98,
-  "matches": 2,
+  "matches": 6,
   "symbols": [
    {
     "symbol": "AVGO",
-    "rv": 5.47,
-    "gap": 0.0448,
-    "atr": 20.1225,
-    "high": 333.54998779296875,
-    "done": true,
-    "last": 337.0,
-    "distPct": 1.03,
-    "status": "gekauft",
-    "why": "Gekauft zu 337.2"
+    "rv": 1.81,
+    "gap": 0.0245,
+    "atr": 21.0336,
+    "high": 337.864990234375,
+    "done": false,
+    "last": 335.63,
+    "distPct": -0.66,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
     "symbol": "META",
-    "rv": 1.09,
-    "gap": 0.0085,
-    "atr": 27.048,
-    "high": 663.0,
-    "done": true,
-    "last": 664.26,
-    "distPct": 0.19,
-    "status": "aussortiert",
-    "why": "News: Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp"
+    "rv": 1.62,
+    "gap": 0.0276,
+    "atr": 28.4844,
+    "high": 677.4400024414062,
+    "done": false,
+    "last": 669.51,
+    "distPct": -1.17,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "F",
+    "rv": 1.6,
+    "gap": 0.0066,
+    "atr": 0.4346,
+    "high": 11.71500015258789,
+    "done": false,
+    "last": 11.68,
+    "distPct": -0.3,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "MU",
+    "rv": 1.17,
+    "gap": 0.0266,
+    "atr": 73.3252,
+    "high": 744.0,
+    "done": false,
+    "last": 732.29,
+    "distPct": -1.57,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "NKE",
+    "rv": 1.11,
+    "gap": 0.0044,
+    "atr": 1.3696,
+    "high": 34.650001525878906,
+    "done": false,
+    "last": 34.58,
+    "distPct": -0.22,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -2.16,
-  "windowEnd": "2026-12-10T10:35:00-05:00"
+  "spyChangePct": 0.29,
+  "windowEnd": "2026-12-11T10:35:00-05:00"
  },
- "publishedAt": 1796934961.5221455,
+ "publishedAt": 1796999761.2286181,
  "bars": {
   "2026-11-04:V": [
    [
@@ -1358,10 +1394,6 @@
    ]
   ],
   "D:XOM": [
-   [
-    1781098200,
-    150.62
-   ],
    [
     1781184600,
     146.6
@@ -1865,13 +1897,13 @@
    [
     1796826600,
     163.31
+   ],
+   [
+    1796913000,
+    161.01
    ]
   ],
   "D:AAPL": [
-   [
-    1781098200,
-    291.58
-   ],
    [
     1781184600,
     295.63
@@ -2375,6 +2407,10 @@
    [
     1796826600,
     352.27
+   ],
+   [
+    1796913000,
+    341.43
    ]
   ],
   "2026-11-09:AMAT": [
@@ -2999,10 +3035,6 @@
   ],
   "D:TMO": [
    [
-    1781098200,
-    482.04
-   ],
-   [
     1781184600,
     475.66
    ],
@@ -3505,6 +3537,10 @@
    [
     1796826600,
     696.4
+   ],
+   [
+    1796913000,
+    673.88
    ]
   ],
   "2026-11-12:AVGO": [
@@ -9089,11 +9125,11 @@
   ]
  },
  "plan": {
-  "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
-  "next": null,
-  "windowEnd": "2026-12-10T10:35:00-05:00",
-  "dayBuys": 1,
+  "phase": "fenster",
+  "text": "Beobachtet AVGO, META, F, MU, NKE. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-11T10:35:00-05:00",
+  "windowEnd": "2026-12-11T10:35:00-05:00",
+  "dayBuys": 0,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -9210,11 +9246,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-10T15:56:01-05:00",
+  "at": "2026-12-11T09:36:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 6,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 208,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
