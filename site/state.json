@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T09:46:02-05:00",
+ "updatedAt": "2026-12-11T09:51:02-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 4697.83,
-   "equity": 9695.83,
-   "realizedPnl": -302.05,
-   "positions": [
-    {
-     "symbol": "F",
-     "side": "Long",
-     "qty": 425,
-     "entry": 11.76,
-     "stop": 11.65,
-     "target": null,
-     "entryFee": 2.12,
-     "openedAt": "2026-12-11T09:41:02-05:00",
-     "source": "Yahoo 5m",
-     "last": 11.76,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 9642.71,
+   "equity": 9642.71,
+   "realizedPnl": -357.29,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -583,13 +569,24 @@
      "reason": "In Play: Volumen 1.6x, Gap 0.7%, Ausbruch ueber 11.72, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.239R, Seed 19. News: 5 Meldungen, keine schwere.",
      "trigger": 11.72,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-11T09:50:00-05:00",
+     "action": "SELL",
+     "symbol": "F",
+     "qty": 425,
+     "price": 11.64,
+     "fee": 2.12,
+     "pnl": -55.24,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9740.18,
+   "equity": 9748.58,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -602,7 +599,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 341.02
+     "last": 340.25
     },
     {
      "symbol": "TMO",
@@ -614,7 +611,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 666.19,
+     "last": 667.61,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1049,8 +1046,8 @@
     "atr": 21.0336,
     "high": 337.864990234375,
     "done": false,
-    "last": 330.34,
-    "distPct": -2.23,
+    "last": 335.1,
+    "distPct": -0.82,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1061,8 +1058,8 @@
     "atr": 28.4844,
     "high": 677.4400024414062,
     "done": false,
-    "last": 665.87,
-    "distPct": -1.71,
+    "last": 665.45,
+    "distPct": -1.77,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1085,8 +1082,8 @@
     "atr": 73.3252,
     "high": 744.0,
     "done": false,
-    "last": 730.91,
-    "distPct": -1.76,
+    "last": 737.62,
+    "distPct": -0.86,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1103,10 +1100,10 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.08,
+  "spyChangePct": 0.07,
   "windowEnd": "2026-12-11T10:35:00-05:00"
  },
- "publishedAt": 1797000362.7025597,
+ "publishedAt": 1797000662.6881385,
  "bars": {
   "2026-11-04:V": [
    [
@@ -9164,6 +9161,10 @@
    [
     1797000000,
     11.76
+   ],
+   [
+    1797000300,
+    11.69
    ]
   ]
  },
@@ -9178,68 +9179,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 21,
+    "trades": 22,
     "strategy": "alle",
-    "netPnl": -302.05,
-    "returnPct": -3.02,
-    "winRate": 0.2381,
+    "netPnl": -357.29,
+    "returnPct": -3.57,
+    "winRate": 0.2273,
     "avgWin": 116.53,
     "avgLoss": -55.29,
-    "profitFactor": 0.659,
-    "expectancy": -14.38,
+    "profitFactor": 0.62,
+    "expectancy": -16.24,
     "expectancyCI": {
-     "low": -46.523333333333326,
-     "high": 22.041904761904764
+     "low": -47.24727272727273,
+     "high": 18.768636363636368
     },
-    "avgR": -0.383,
-    "sharpe": -2.93,
-    "sortino": -4.7,
-    "maxDrawdown": -647.09,
-    "maxDrawdownPct": -6.26,
-    "recoveryFactor": -0.47,
-    "avgHoldMin": 146.9,
-    "exposurePct": 65.9,
-    "turnover": 19.44,
-    "fees": 42.0,
-    "feeSharePct": 2.9,
-    "slippageCost": 113.88,
-    "days": 12,
+    "avgR": -0.419,
+    "sharpe": -3.36,
+    "sortino": -5.28,
+    "maxDrawdown": -702.33,
+    "maxDrawdownPct": -6.79,
+    "recoveryFactor": -0.51,
+    "avgHoldMin": 140.6,
+    "exposurePct": 61.0,
+    "turnover": 20.44,
+    "fees": 46.24,
+    "feeSharePct": 3.1,
+    "slippageCost": 120.25,
+    "days": 13,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -526.74
+     "2026-12": -581.98
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 20,
+     "trades": 21,
      "strategy": "inplay-1",
-     "netPnl": -334.67,
-     "returnPct": -3.35,
-     "winRate": 0.2,
+     "netPnl": -389.91,
+     "returnPct": -3.9,
+     "winRate": 0.1905,
      "avgWin": 137.5,
      "avgLoss": -55.29,
-     "profitFactor": 0.622,
-     "expectancy": -16.73,
+     "profitFactor": 0.585,
+     "expectancy": -18.57,
      "expectancyCI": {
-      "low": -49.186,
-      "high": 21.8865
+      "low": -50.28285714285715,
+      "high": 17.791428571428572
      },
-     "avgR": -0.438,
-     "sharpe": -3.41,
-     "sortino": -5.45,
-     "maxDrawdown": -647.09,
-     "maxDrawdownPct": -6.27,
-     "recoveryFactor": -0.52,
-     "avgHoldMin": 139.0,
-     "exposurePct": 64.8,
-     "turnover": 18.92,
-     "fees": 40.0,
-     "feeSharePct": 2.8,
-     "slippageCost": 113.88,
-     "days": 11,
+     "avgR": -0.473,
+     "sharpe": -3.84,
+     "sortino": -6.01,
+     "maxDrawdown": -702.33,
+     "maxDrawdownPct": -6.81,
+     "recoveryFactor": -0.56,
+     "avgHoldMin": 132.8,
+     "exposurePct": 59.6,
+     "turnover": 19.92,
+     "fees": 44.24,
+     "feeSharePct": 3.0,
+     "slippageCost": 120.25,
+     "days": 12,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -526.74
+      "2026-12": -581.98
      }
     },
     "vor Versionierung": {
@@ -9289,7 +9290,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T09:46:02-05:00",
+  "at": "2026-12-11T09:51:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
@@ -10237,6 +10238,24 @@
    "reason": "zu wenig virtuelles Geld",
    "id": "1797000062-NKE-46",
    "createdAt": "2026-12-11T09:41:02-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "F",
+   "type": "stop",
+   "executedAt": "2026-12-11T09:50:00-05:00",
+   "requestedQty": 425,
+   "filledQty": 425,
+   "refPrice": 11.65,
+   "fillPrice": 11.64,
+   "costPerShare": 0.01,
+   "fee": 2.12,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1797000660-F-47",
+   "createdAt": "2026-12-11T09:51:00-05:00"
   }
  ],
  "review": {
