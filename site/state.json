@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T15:21:02-05:00",
+ "updatedAt": "2026-12-11T15:21:22-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
@@ -10175,7 +10175,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T15:21:02-05:00",
+  "at": "2026-12-11T15:21:22-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
