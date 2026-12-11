@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T12:56:03-05:00",
+ "updatedAt": "2026-12-11T13:01:03-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 399.35,
-   "equity": 9847.61,
+   "equity": 9850.69,
    "realizedPnl": -357.29,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:26:02-05:00",
      "source": "Yahoo 5m",
-     "last": 762.71,
+     "last": 762.99,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:36:02-05:00",
      "source": "Yahoo 5m",
-     "last": 348.0,
+     "last": 348.1,
      "strategy": "inplay-1"
     }
    ],
@@ -643,7 +643,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9818.79,
+   "equity": 9819.15,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -656,7 +656,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 341.58
+     "last": 341.55
     },
     {
      "symbol": "TMO",
@@ -668,7 +668,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 677.26,
+     "last": 677.32,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -9370,6 +9370,10 @@
    [
     1797011400,
     11.85
+   ],
+   [
+    1797011700,
+    11.87
    ]
   ],
   "2026-12-11:MU": [
@@ -9536,6 +9540,10 @@
    [
     1797011400,
     762.71
+   ],
+   [
+    1797011700,
+    762.99
    ]
   ],
   "2026-12-11:AVGO": [
@@ -9702,6 +9710,10 @@
    [
     1797011400,
     348.0
+   ],
+   [
+    1797011700,
+    348.1
    ]
   ]
  },
@@ -9827,7 +9839,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T12:56:03-05:00",
+  "at": "2026-12-11T13:01:03-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
