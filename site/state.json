@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T14:56:02-05:00",
+ "updatedAt": "2026-12-11T15:01:03-05:00",
  "status": "Markt offen. In Play heute: AVGO, META, F, MU, NKE.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 399.35,
-   "equity": 9847.99,
+   "equity": 9827.71,
    "realizedPnl": -357.29,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:26:02-05:00",
      "source": "Yahoo 5m",
-     "last": 757.5,
+     "last": 756.15,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-11T10:36:02-05:00",
      "source": "Yahoo 5m",
-     "last": 350.26,
+     "last": 349.39,
      "strategy": "inplay-1"
     }
    ],
@@ -643,7 +643,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9759.06,
+   "equity": 9760.88,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -656,7 +656,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 340.8
+     "last": 340.59
     },
     {
      "symbol": "TMO",
@@ -668,7 +668,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 668.95,
+     "last": 669.27,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1157,7 +1157,7 @@
     "why": "zu wenig virtuelles Geld"
    }
   ],
-  "spyChangePct": 0.65,
+  "spyChangePct": 0.63,
   "windowEnd": "2026-12-11T10:35:00-05:00"
  },
  "publishedAt": 1797018362.911519,
@@ -9466,6 +9466,10 @@
    [
     1797018600,
     11.76
+   ],
+   [
+    1797018900,
+    11.79
    ]
   ],
   "2026-12-11:MU": [
@@ -9728,6 +9732,10 @@
    [
     1797018600,
     757.5
+   ],
+   [
+    1797018900,
+    756.15
    ]
   ],
   "2026-12-11:AVGO": [
@@ -9990,6 +9998,10 @@
    [
     1797018600,
     350.26
+   ],
+   [
+    1797018900,
+    349.39
    ]
   ]
  },
@@ -10115,7 +10127,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T14:56:02-05:00",
+  "at": "2026-12-11T15:01:03-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
