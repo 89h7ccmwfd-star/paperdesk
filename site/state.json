@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-14T10:31:01-05:00",
+ "updatedAt": "2026-12-14T10:36:01-05:00",
  "status": "Markt offen. In Play heute: SBUX, PEP, ORCL, NOW, TSLA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4870.71,
-   "equity": 9865.35,
+   "equity": 9873.63,
    "realizedPnl": -207.45,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-14T09:41:01-05:00",
      "source": "Yahoo 5m",
-     "last": 138.74,
+     "last": 138.97,
      "strategy": "inplay-1"
     }
    ],
@@ -667,7 +667,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9808.16,
+   "equity": 9806.7,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -680,7 +680,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 338.33
+     "last": 338.3
     },
     {
      "symbol": "TMO",
@@ -692,7 +692,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 676.67,
+     "last": 676.47,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -754,12 +754,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-20T10:06:01-05:00",
-   "symbol": "UNH",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 2.99x, Gap 2.9%, Ausbruch ueber 345.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 41%, Schnitt -0.057R, Seed 19. News: 13 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-11-23T09:41:01-05:00",
    "symbol": "TSLA",
@@ -1113,6 +1107,12 @@
    "symbol": "TSLA",
    "outcome": "aussortiert",
    "detail": "News: Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
+  },
+  {
+   "timestamp": "2026-12-14T10:36:01-05:00",
+   "symbol": "SBUX",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -1126,11 +1126,11 @@
     "gap": 0.0048,
     "atr": 2.6614,
     "high": 104.04000091552734,
-    "done": false,
-    "last": 103.62,
-    "distPct": -0.4,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 103.7,
+    "distPct": -0.33,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "PEP",
@@ -1181,10 +1181,10 @@
     "why": "News: Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
    }
   ],
-  "spyChangePct": 0.37,
+  "spyChangePct": 0.29,
   "windowEnd": "2026-12-14T10:35:00-05:00"
  },
- "publishedAt": 1797262261.650912,
+ "publishedAt": 1797262561.9073184,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10196,13 +10196,17 @@
    [
     1797261900,
     138.74
+   ],
+   [
+    1797262200,
+    138.97
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet SBUX. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-14T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-14T15:55:00-05:00",
   "windowEnd": "2026-12-14T10:35:00-05:00",
   "dayBuys": 1,
   "maxDayTrades": 3
@@ -10321,7 +10325,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-14T10:31:01-05:00",
+  "at": "2026-12-14T10:36:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
