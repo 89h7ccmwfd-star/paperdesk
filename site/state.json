@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-14T09:36:22-05:00",
+ "updatedAt": "2026-12-14T09:41:02-05:00",
  "status": "Markt offen. In Play heute: SBUX, PEP, ORCL, NOW, TSLA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9792.55,
-   "equity": 9792.55,
+   "cash": 4870.71,
+   "equity": 9791.55,
    "realizedPnl": -207.45,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "PEP",
+     "side": "Long",
+     "qty": 36,
+     "entry": 136.69,
+     "stop": 136.01,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-14T09:41:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 136.69,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -632,13 +646,28 @@
      "pnl": 130.72,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-14T09:41:01-05:00",
+     "action": "BUY",
+     "symbol": "PEP",
+     "qty": 36,
+     "price": 136.69,
+     "stop": 136.01,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 24.48,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.57x, Gap 1.4%, Ausbruch ueber 136.39, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 61%, Schnitt 0.095R, Seed 19. News: 6 Meldungen, keine schwere.",
+     "trigger": 136.39,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9781.04,
+   "equity": 9789.83,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -651,7 +680,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 337.93
+     "last": 339.28
     },
     {
      "symbol": "TMO",
@@ -663,7 +692,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 672.91,
+     "last": 673.78,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -725,30 +754,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-20T09:41:00-05:00",
-   "symbol": "UNP",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
-   "timestamp": "2026-11-20T09:41:00-05:00",
-   "symbol": "MA",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
-   "timestamp": "2026-11-20T09:46:01-05:00",
-   "symbol": "MRK",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
-   "timestamp": "2026-11-20T10:01:01-05:00",
-   "symbol": "SPGI",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 2.74x, Gap 1.2%, Ausbruch ueber 451.64, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 58%, Schnitt -0.059R, Seed 19. News: 4 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-11-20T10:06:01-05:00",
    "symbol": "UNH",
@@ -1084,6 +1089,30 @@
    "symbol": "META",
    "outcome": "aussortiert",
    "detail": "Tageslimit Trades erreicht"
+  },
+  {
+   "timestamp": "2026-12-14T09:41:01-05:00",
+   "symbol": "PEP",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.57x, Gap 1.4%, Ausbruch ueber 136.39, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 61%, Schnitt 0.095R, Seed 19. News: 6 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-14T09:41:01-05:00",
+   "symbol": "ORCL",
+   "outcome": "aussortiert",
+   "detail": "zu wenig virtuelles Geld"
+  },
+  {
+   "timestamp": "2026-12-14T09:41:01-05:00",
+   "symbol": "NOW",
+   "outcome": "aussortiert",
+   "detail": "zu wenig virtuelles Geld"
+  },
+  {
+   "timestamp": "2026-12-14T09:41:01-05:00",
+   "symbol": "TSLA",
+   "outcome": "aussortiert",
+   "detail": "News: Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
   }
  ],
  "inPlay": {
@@ -1098,8 +1127,8 @@
     "atr": 2.6614,
     "high": 104.04000091552734,
     "done": false,
-    "last": 103.32,
-    "distPct": -0.69,
+    "last": 102.99,
+    "distPct": -1.01,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1109,11 +1138,11 @@
     "gap": 0.0136,
     "atr": 2.6875,
     "high": 136.38999938964844,
-    "done": false,
-    "last": 135.86,
-    "distPct": -0.39,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 136.61,
+    "distPct": 0.16,
+    "status": "gekauft",
+    "why": "Gekauft zu 136.69"
    },
    {
     "symbol": "ORCL",
@@ -1121,11 +1150,11 @@
     "gap": 0.026,
     "atr": 7.2646,
     "high": 101.83000183105469,
-    "done": false,
-    "last": 101.38,
-    "distPct": -0.44,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 102.98,
+    "distPct": 1.13,
+    "status": "aussortiert",
+    "why": "zu wenig virtuelles Geld"
    },
    {
     "symbol": "NOW",
@@ -1133,11 +1162,11 @@
     "gap": 0.0185,
     "atr": 4.3008,
     "high": 77.41999816894531,
-    "done": false,
-    "last": 77.4,
-    "distPct": -0.03,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 77.91,
+    "distPct": 0.63,
+    "status": "aussortiert",
+    "why": "zu wenig virtuelles Geld"
    },
    {
     "symbol": "TSLA",
@@ -1145,17 +1174,17 @@
     "gap": 0.023,
     "atr": 22.9504,
     "high": 365.7149963378906,
-    "done": false,
-    "last": 365.21,
-    "distPct": -0.14,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 369.41,
+    "distPct": 1.01,
+    "status": "aussortiert",
+    "why": "News: Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
    }
   ],
-  "spyChangePct": 0.17,
+  "spyChangePct": 0.42,
   "windowEnd": "2026-12-14T10:35:00-05:00"
  },
- "publishedAt": 1797258982.2255206,
+ "publishedAt": 1797259262.3139234,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10118,14 +10147,24 @@
     1797022200,
     348.02
    ]
+  ],
+  "2026-12-14:PEP": [
+   [
+    1797258600,
+    135.86
+   ],
+   [
+    1797258900,
+    136.61
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet SBUX, PEP, ORCL, NOW, TSLA. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet SBUX. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-14T10:35:00-05:00",
   "windowEnd": "2026-12-14T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -10242,13 +10281,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-14T09:36:22-05:00",
+  "at": "2026-12-14T09:41:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 208,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 13,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
@@ -11307,6 +11344,59 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1797022561-AVGO-52",
    "createdAt": "2026-12-11T15:56:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "PEP",
+   "type": "market",
+   "signalAt": "2026-12-14T09:40:00-05:00",
+   "refPrice": 136.61,
+   "requestedQty": 36,
+   "executedAt": "2026-12-14T09:41:01-05:00",
+   "filledQty": 36,
+   "fillPrice": 136.69,
+   "costPerShare": 0.08,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 136.01,
+    "plannedRisk": 24.48
+   },
+   "id": "1797259261-PEP-53",
+   "createdAt": "2026-12-14T09:41:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "ORCL",
+   "type": "market",
+   "signalAt": "2026-12-14T09:40:00-05:00",
+   "refPrice": 102.98,
+   "requestedQty": 48,
+   "filledQty": 0,
+   "status": "rejected",
+   "reason": "zu wenig virtuelles Geld",
+   "id": "1797259261-ORCL-54",
+   "createdAt": "2026-12-14T09:41:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "NOW",
+   "type": "market",
+   "signalAt": "2026-12-14T09:40:00-05:00",
+   "refPrice": 77.91,
+   "requestedQty": 64,
+   "filledQty": 0,
+   "status": "rejected",
+   "reason": "zu wenig virtuelles Geld",
+   "id": "1797259261-NOW-55",
+   "createdAt": "2026-12-14T09:41:01-05:00"
   }
  ],
  "review": {
