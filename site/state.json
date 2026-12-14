@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-14T11:26:01-05:00",
+ "updatedAt": "2026-12-14T11:31:01-05:00",
  "status": "Markt offen. In Play heute: SBUX, PEP, ORCL, NOW, TSLA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4870.71,
-   "equity": 9855.27,
+   "equity": 9856.71,
    "realizedPnl": -207.45,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-14T09:41:01-05:00",
      "source": "Yahoo 5m",
-     "last": 138.46,
+     "last": 138.5,
      "strategy": "inplay-1"
     }
    ],
@@ -667,7 +667,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9811.02,
+   "equity": 9802.82,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -680,7 +680,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 337.1
+     "last": 335.73
     },
     {
      "symbol": "TMO",
@@ -692,7 +692,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 677.43,
+     "last": 676.65,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1181,7 +1181,7 @@
     "why": "News: Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
    }
   ],
-  "spyChangePct": 0.07,
+  "spyChangePct": -0.01,
   "windowEnd": "2026-12-14T10:35:00-05:00"
  },
  "publishedAt": 1797262561.9073184,
@@ -10240,6 +10240,10 @@
    [
     1797265200,
     138.46
+   ],
+   [
+    1797265500,
+    138.5
    ]
   ]
  },
@@ -10365,7 +10369,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-14T11:26:01-05:00",
+  "at": "2026-12-14T11:31:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
