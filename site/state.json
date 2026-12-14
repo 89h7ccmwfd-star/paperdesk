@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-11T15:56:02-05:00",
+ "updatedAt": "2026-12-14T09:30:16-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -638,7 +638,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9778.59,
+   "equity": 9770.67,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -651,7 +651,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 339.12
+     "last": 338.45
     },
     {
      "symbol": "TMO",
@@ -663,7 +663,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 672.22,
+     "last": 671.28,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1155,7 +1155,7 @@
   "spyChangePct": 0.41,
   "windowEnd": "2026-12-11T10:35:00-05:00"
  },
- "publishedAt": 1797022562.08862,
+ "publishedAt": 1797258616.940896,
  "bars": {
   "2026-11-04:V": [
    [
@@ -1472,14 +1472,6 @@
    ]
   ],
   "D:XOM": [
-   [
-    1781184600,
-    146.6
-   ],
-   [
-    1781271000,
-    147.01
-   ],
    [
     1781530200,
     140.92
@@ -1979,17 +1971,13 @@
    [
     1796913000,
     161.01
+   ],
+   [
+    1796999400,
+    152.54
    ]
   ],
   "D:AAPL": [
-   [
-    1781184600,
-    295.63
-   ],
-   [
-    1781271000,
-    291.13
-   ],
    [
     1781530200,
     296.42
@@ -2489,6 +2477,10 @@
    [
     1796913000,
     341.43
+   ],
+   [
+    1796999400,
+    338.65
    ]
   ],
   "2026-11-09:AMAT": [
@@ -3113,14 +3105,6 @@
   ],
   "D:TMO": [
    [
-    1781184600,
-    475.66
-   ],
-   [
-    1781271000,
-    469.34
-   ],
-   [
     1781530200,
     473.72
    ],
@@ -3619,6 +3603,10 @@
    [
     1796913000,
     673.88
+   ],
+   [
+    1796999400,
+    671.34
    ]
   ],
   "2026-11-12:AVGO": [
@@ -10133,11 +10121,11 @@
   ]
  },
  "plan": {
-  "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
-  "next": null,
-  "windowEnd": "2026-12-11T10:35:00-05:00",
-  "dayBuys": 3,
+  "phase": "start",
+  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
+  "next": "2026-12-14T09:35:00-05:00",
+  "windowEnd": "2026-12-14T10:35:00-05:00",
+  "dayBuys": 0,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -10254,9 +10242,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-11T15:56:02-05:00",
+  "at": "2026-12-14T09:30:16-05:00",
   "source": "Yahoo chart v8",
-  "requests": 10,
+  "requests": 5,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
