@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-14T10:01:01-05:00",
+ "updatedAt": "2026-12-14T10:06:01-05:00",
  "status": "Markt offen. In Play heute: SBUX, PEP, ORCL, NOW, TSLA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4870.71,
-   "equity": 9848.43,
+   "equity": 9844.83,
    "realizedPnl": -207.45,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-14T09:41:01-05:00",
      "source": "Yahoo 5m",
-     "last": 138.27,
+     "last": 138.17,
      "strategy": "inplay-1"
     }
    ],
@@ -667,7 +667,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9789.85,
+   "equity": 9783.28,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -680,7 +680,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 339.29
+     "last": 339.61
     },
     {
      "symbol": "TMO",
@@ -692,7 +692,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 673.78,
+     "last": 672.75,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1127,8 +1127,8 @@
     "atr": 2.6614,
     "high": 104.04000091552734,
     "done": false,
-    "last": 103.28,
-    "distPct": -0.73,
+    "last": 103.4,
+    "distPct": -0.61,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1181,10 +1181,10 @@
     "why": "News: Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
    }
   ],
-  "spyChangePct": 0.25,
+  "spyChangePct": 0.4,
   "windowEnd": "2026-12-14T10:35:00-05:00"
  },
- "publishedAt": 1797260461.2967646,
+ "publishedAt": 1797260761.6894941,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10172,6 +10172,10 @@
    [
     1797260100,
     138.27
+   ],
+   [
+    1797260400,
+    138.17
    ]
   ]
  },
@@ -10297,7 +10301,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-14T10:01:01-05:00",
+  "at": "2026-12-14T10:06:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
