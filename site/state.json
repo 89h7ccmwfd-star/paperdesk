@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-14T09:30:16-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-14T09:36:22-05:00",
+ "status": "Markt offen. In Play heute: SBUX, PEP, ORCL, NOW, TSLA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -638,7 +638,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9770.67,
+   "equity": 9781.04,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -651,7 +651,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 338.45
+     "last": 337.93
     },
     {
      "symbol": "TMO",
@@ -663,7 +663,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 671.28,
+     "last": 672.91,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1087,75 +1087,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "scanned": 98,
-  "matches": 6,
+  "matches": 11,
   "symbols": [
    {
-    "symbol": "AVGO",
-    "rv": 1.81,
-    "gap": 0.0245,
-    "atr": 21.0336,
-    "high": 337.864990234375,
-    "done": true,
-    "last": 338.13,
-    "distPct": 0.08,
-    "status": "gekauft",
-    "why": "Gekauft zu 338.33"
+    "symbol": "SBUX",
+    "rv": 2.52,
+    "gap": 0.0048,
+    "atr": 2.6614,
+    "high": 104.04000091552734,
+    "done": false,
+    "last": 103.32,
+    "distPct": -0.69,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "META",
-    "rv": 1.62,
-    "gap": 0.0276,
-    "atr": 28.4844,
-    "high": 677.4400024414062,
-    "done": true,
-    "last": 678.11,
-    "distPct": 0.1,
-    "status": "aussortiert",
-    "why": "Tageslimit Trades erreicht"
+    "symbol": "PEP",
+    "rv": 1.57,
+    "gap": 0.0136,
+    "atr": 2.6875,
+    "high": 136.38999938964844,
+    "done": false,
+    "last": 135.86,
+    "distPct": -0.39,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "F",
-    "rv": 1.6,
-    "gap": 0.0066,
-    "atr": 0.4346,
-    "high": 11.71500015258789,
-    "done": true,
-    "last": 11.76,
-    "distPct": 0.34,
-    "status": "gekauft",
-    "why": "Gekauft zu 11.76"
+    "symbol": "ORCL",
+    "rv": 1.5,
+    "gap": 0.026,
+    "atr": 7.2646,
+    "high": 101.83000183105469,
+    "done": false,
+    "last": 101.38,
+    "distPct": -0.44,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "MU",
-    "rv": 1.17,
-    "gap": 0.0266,
-    "atr": 73.3252,
-    "high": 744.0,
-    "done": true,
-    "last": 750.34,
-    "distPct": 0.85,
-    "status": "gekauft",
-    "why": "Gekauft zu 750.79"
+    "symbol": "NOW",
+    "rv": 1.48,
+    "gap": 0.0185,
+    "atr": 4.3008,
+    "high": 77.41999816894531,
+    "done": false,
+    "last": 77.4,
+    "distPct": -0.03,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "NKE",
-    "rv": 1.11,
-    "gap": 0.0044,
-    "atr": 1.3696,
-    "high": 34.650001525878906,
-    "done": true,
-    "last": 34.71,
-    "distPct": 0.17,
-    "status": "aussortiert",
-    "why": "zu wenig virtuelles Geld"
+    "symbol": "TSLA",
+    "rv": 1.38,
+    "gap": 0.023,
+    "atr": 22.9504,
+    "high": 365.7149963378906,
+    "done": false,
+    "last": 365.21,
+    "distPct": -0.14,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.41,
-  "windowEnd": "2026-12-11T10:35:00-05:00"
+  "spyChangePct": 0.17,
+  "windowEnd": "2026-12-14T10:35:00-05:00"
  },
- "publishedAt": 1797258616.940896,
+ "publishedAt": 1797258982.2255206,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10121,9 +10121,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-14T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet SBUX, PEP, ORCL, NOW, TSLA. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-14T10:35:00-05:00",
   "windowEnd": "2026-12-14T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -10242,11 +10242,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-14T09:30:16-05:00",
+  "at": "2026-12-14T09:36:22-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 208,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
