@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-15T09:46:01-05:00",
+ "updatedAt": "2026-12-15T09:51:20-05:00",
  "status": "Markt offen. In Play heute: ORCL, SHOP.",
  "accounts": {
   "day": {
@@ -663,9 +663,9 @@
   },
   "swing": {
    "startingCash": 10000,
-   "cash": 4394.81,
-   "equity": 9712.88,
-   "realizedPnl": -50.11,
+   "cash": 9022.14,
+   "equity": 9685.44,
+   "realizedPnl": -286.12,
    "positions": [
     {
      "symbol": "AAPL",
@@ -677,20 +677,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 332.55
-    },
-    {
-     "symbol": "TMO",
-     "side": "Long",
-     "qty": 7,
-     "entry": 694.62,
-     "stop": 661.59,
-     "target": 760.67,
-     "entryFee": 1.0,
-     "openedAt": "2026-11-09T09:46:12-05:00",
-     "source": "Yahoo 5m",
-     "last": 664.71,
-     "strategy": "swing-reclaim-1"
+     "last": 331.65
     }
    ],
    "journal": [
@@ -746,6 +733,17 @@
      "source": "Yahoo 5m",
      "reason": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 12 Meldungen, keine schwere.",
      "strategy": "swing-reclaim-1"
+    },
+    {
+     "timestamp": "2026-12-15T09:50:00-05:00",
+     "action": "SELL",
+     "symbol": "TMO",
+     "qty": 7,
+     "price": 661.19,
+     "fee": 1.0,
+     "pnl": -236.01,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   }
@@ -1124,8 +1122,8 @@
     "atr": 6.9811,
     "high": 108.91000366210938,
     "done": false,
-    "last": 107.53,
-    "distPct": -1.27,
+    "last": 106.53,
+    "distPct": -2.19,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1142,10 +1140,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": -0.07,
+  "spyChangePct": -0.34,
   "windowEnd": "2026-12-15T10:35:00-05:00"
  },
- "publishedAt": 1797345961.5619445,
+ "publishedAt": 1797346280.1159258,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10542,10 +10540,68 @@
   },
   "swing": {
    "all": {
-    "trades": 0,
-    "strategy": "alle"
+    "trades": 1,
+    "strategy": "alle",
+    "netPnl": -236.01,
+    "returnPct": -2.36,
+    "winRate": 0.0,
+    "avgWin": null,
+    "avgLoss": -236.01,
+    "profitFactor": 0.0,
+    "expectancy": -236.01,
+    "expectancyCI": {
+     "low": -236.01,
+     "high": -236.01
+    },
+    "avgR": -1.021,
+    "sharpe": null,
+    "sortino": null,
+    "maxDrawdown": -236.01,
+    "maxDrawdownPct": -2.36,
+    "recoveryFactor": -1.0,
+    "avgHoldMin": 51843.8,
+    "exposurePct": 100.0,
+    "turnover": 0.95,
+    "fees": 2.0,
+    "feeSharePct": 0.9,
+    "slippageCost": 5.74,
+    "days": 1,
+    "byMonth": {
+     "2026-12": -236.01
+    }
    },
    "byStrategy": {
+    "swing-reclaim-1": {
+     "trades": 1,
+     "strategy": "swing-reclaim-1",
+     "netPnl": -236.01,
+     "returnPct": -2.36,
+     "winRate": 0.0,
+     "avgWin": null,
+     "avgLoss": -236.01,
+     "profitFactor": 0.0,
+     "expectancy": -236.01,
+     "expectancyCI": {
+      "low": -236.01,
+      "high": -236.01
+     },
+     "avgR": -1.021,
+     "sharpe": null,
+     "sortino": null,
+     "maxDrawdown": -236.01,
+     "maxDrawdownPct": -2.36,
+     "recoveryFactor": -1.0,
+     "avgHoldMin": 51843.8,
+     "exposurePct": 100.0,
+     "turnover": 0.95,
+     "fees": 2.0,
+     "feeSharePct": 0.9,
+     "slippageCost": 5.74,
+     "days": 1,
+     "byMonth": {
+      "2026-12": -236.01
+     }
+    },
     "vor Versionierung": {
      "trades": 0,
      "strategy": "vor Versionierung"
@@ -10554,11 +10610,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-15T09:46:01-05:00",
+  "at": "2026-12-15T09:51:20-05:00",
   "source": "Yahoo chart v8",
-  "requests": 7,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 204,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
@@ -11688,6 +11746,24 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1797281760-PEP-56",
    "createdAt": "2026-12-14T15:56:00-05:00"
+  },
+  {
+   "account": "swing",
+   "strategy": "swing-reclaim-1",
+   "side": "SELL",
+   "symbol": "TMO",
+   "type": "stop",
+   "executedAt": "2026-12-15T09:50:00-05:00",
+   "requestedQty": 7,
+   "filledQty": 7,
+   "refPrice": 661.59,
+   "fillPrice": 661.19,
+   "costPerShare": 0.4,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1797346260-TMO-57",
+   "createdAt": "2026-12-15T09:51:00-05:00"
   }
  ],
  "review": {
