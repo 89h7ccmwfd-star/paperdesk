@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-15T10:01:21-05:00",
+ "updatedAt": "2026-12-15T10:06:21-05:00",
  "status": "Markt offen. In Play heute: ORCL, SHOP.",
  "accounts": {
   "day": {
@@ -664,7 +664,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 9022.14,
-   "equity": 9682.94,
+   "equity": 9683.6,
    "realizedPnl": -286.12,
    "positions": [
     {
@@ -677,7 +677,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 330.4
+     "last": 330.73
     }
    ],
    "journal": [
@@ -1122,8 +1122,8 @@
     "atr": 6.9811,
     "high": 108.91000366210938,
     "done": false,
-    "last": 106.72,
-    "distPct": -2.01,
+    "last": 107.76,
+    "distPct": -1.05,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1140,10 +1140,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": -0.49,
+  "spyChangePct": -0.53,
   "windowEnd": "2026-12-15T10:35:00-05:00"
  },
- "publishedAt": 1797346881.8521144,
+ "publishedAt": 1797347181.164285,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10610,7 +10610,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-15T10:01:21-05:00",
+  "at": "2026-12-15T10:06:21-05:00",
   "source": "Yahoo chart v8",
   "requests": 203,
   "failed": 1,
