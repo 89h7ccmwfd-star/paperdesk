@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-15T09:35:45-05:00",
+ "updatedAt": "2026-12-15T09:41:01-05:00",
  "status": "Markt offen. In Play heute: ORCL, SHOP.",
  "accounts": {
   "day": {
@@ -664,7 +664,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 4394.81,
-   "equity": 9730.41,
+   "equity": 9729.14,
    "realizedPnl": -50.11,
    "positions": [
     {
@@ -677,7 +677,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 331.9
+     "last": 332.7
     },
     {
      "symbol": "TMO",
@@ -689,7 +689,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-09T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 667.4,
+     "last": 666.99,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -751,12 +751,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-23T09:41:01-05:00",
-   "symbol": "TSLA",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-11-23T09:46:01-05:00",
    "symbol": "TXN",
@@ -1110,6 +1104,12 @@
    "symbol": "SBUX",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-15T09:41:00-05:00",
+   "symbol": "SHOP",
+   "outcome": "aussortiert",
+   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
   }
  ],
  "inPlay": {
@@ -1124,8 +1124,8 @@
     "atr": 6.9811,
     "high": 108.91000366210938,
     "done": false,
-    "last": 108.44,
-    "distPct": -0.43,
+    "last": 108.21,
+    "distPct": -0.64,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1135,17 +1135,17 @@
     "gap": 0.0121,
     "atr": 8.6005,
     "high": 168.77000427246094,
-    "done": false,
-    "last": 167.81,
-    "distPct": -0.57,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 168.96,
+    "distPct": 0.11,
+    "status": "aussortiert",
+    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": -0.05,
+  "spyChangePct": -0.18,
   "windowEnd": "2026-12-15T10:35:00-05:00"
  },
- "publishedAt": 1797345345.3988943,
+ "publishedAt": 1797345661.2253146,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10434,7 +10434,7 @@
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet ORCL, SHOP. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet ORCL. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-15T10:35:00-05:00",
   "windowEnd": "2026-12-15T10:35:00-05:00",
   "dayBuys": 0,
@@ -10554,13 +10554,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-15T09:35:45-05:00",
+  "at": "2026-12-15T09:41:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 205,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 8,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
