@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T15:41:01-05:00",
+ "updatedAt": "2026-12-16T15:46:02-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -10785,6 +10785,10 @@
    [
     1797453300,
     543.94
+   ],
+   [
+    1797453600,
+    543.18
    ]
   ]
  },
@@ -10995,7 +10999,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T15:41:01-05:00",
+  "at": "2026-12-16T15:46:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 4,
   "failed": 0,
