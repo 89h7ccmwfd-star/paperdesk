@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T09:41:01-05:00",
+ "updatedAt": "2026-12-16T09:46:22-05:00",
  "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4876.36,
-   "equity": 9862.27,
+   "equity": 9832.93,
    "realizedPnl": -136.73,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-16T09:41:01-05:00",
      "source": "Yahoo 5m",
-     "last": 553.99,
+     "last": 550.73,
      "strategy": "inplay-1"
     }
    ],
@@ -1161,8 +1161,8 @@
     "atr": 4.735,
     "high": 160.55999755859375,
     "done": false,
-    "last": 159.77,
-    "distPct": -0.49,
+    "last": 159.08,
+    "distPct": -0.92,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1173,8 +1173,8 @@
     "atr": 6.5636,
     "high": 115.5,
     "done": false,
-    "last": 113.73,
-    "distPct": -1.53,
+    "last": 113.76,
+    "distPct": -1.5,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1185,8 +1185,8 @@
     "atr": 12.6782,
     "high": 170.72999572753906,
     "done": false,
-    "last": 170.39,
-    "distPct": -0.2,
+    "last": 167.8,
+    "distPct": -1.72,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1197,16 +1197,16 @@
     "atr": 5.0803,
     "high": 121.83000183105469,
     "done": false,
-    "last": 121.6,
-    "distPct": -0.19,
+    "last": 120.25,
+    "distPct": -1.29,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.04,
+  "spyChangePct": -0.11,
   "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797432061.7485287,
+ "publishedAt": 1797432382.2790115,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10500,6 +10500,10 @@
    [
     1797431700,
     553.65
+   ],
+   [
+    1797432000,
+    550.73
    ]
   ]
  },
@@ -10710,11 +10714,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T09:41:01-05:00",
+  "at": "2026-12-16T09:46:22-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 207,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
