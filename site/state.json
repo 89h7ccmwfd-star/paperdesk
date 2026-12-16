@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-15T15:56:01-05:00",
+ "updatedAt": "2026-12-16T09:30:20-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -664,7 +664,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 9022.14,
-   "equity": 9679.1,
+   "equity": 9677.4,
    "realizedPnl": -286.12,
    "positions": [
     {
@@ -677,7 +677,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-11-05T15:28:37-05:00",
      "source": "Yahoo 5m",
-     "last": 328.48
+     "last": 327.63
     }
    ],
    "journal": [
@@ -1143,7 +1143,7 @@
   "spyChangePct": -1.27,
   "windowEnd": "2026-12-15T10:35:00-05:00"
  },
- "publishedAt": 1797368161.3553584,
+ "publishedAt": 1797431420.643761,
  "bars": {
   "2026-11-04:V": [
    [
@@ -1460,10 +1460,6 @@
    ]
   ],
   "D:XOM": [
-   [
-    1781530200,
-    140.92
-   ],
    [
     1781616600,
     141.86
@@ -1967,13 +1963,13 @@
    [
     1797258600,
     151.23
+   ],
+   [
+    1797345000,
+    146.63
    ]
   ],
   "D:AAPL": [
-   [
-    1781530200,
-    296.42
-   ],
    [
     1781616600,
     299.24
@@ -2477,6 +2473,10 @@
    [
     1797258600,
     332.67
+   ],
+   [
+    1797345000,
+    327.68
    ]
   ],
   "2026-11-09:AMAT": [
@@ -3101,10 +3101,6 @@
   ],
   "D:TMO": [
    [
-    1781530200,
-    473.72
-   ],
-   [
     1781616600,
     472.63
    ],
@@ -3607,6 +3603,10 @@
    [
     1797258600,
     672.39
+   ],
+   [
+    1797345000,
+    662.67
    ]
   ],
   "2026-11-12:AVGO": [
@@ -10431,10 +10431,10 @@
   ]
  },
  "plan": {
-  "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
-  "next": null,
-  "windowEnd": "2026-12-15T10:35:00-05:00",
+  "phase": "start",
+  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
+  "next": "2026-12-16T09:35:00-05:00",
+  "windowEnd": "2026-12-16T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
  },
@@ -10610,7 +10610,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-15T15:56:01-05:00",
+  "at": "2026-12-16T09:30:20-05:00",
   "source": "Yahoo chart v8",
   "requests": 4,
   "failed": 0,
