@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T09:30:20-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-16T09:36:27-05:00",
+ "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -663,23 +663,10 @@
   },
   "swing": {
    "startingCash": 10000,
-   "cash": 9022.14,
-   "equity": 9677.4,
-   "realizedPnl": -286.12,
-   "positions": [
-    {
-     "symbol": "AAPL",
-     "side": "Long",
-     "qty": 2,
-     "entry": 345.37,
-     "stop": 325.32,
-     "target": 385.47,
-     "entryFee": 1.0,
-     "openedAt": "2026-11-05T15:28:37-05:00",
-     "source": "Yahoo 5m",
-     "last": 327.63
-    }
-   ],
+   "cash": 9671.38,
+   "equity": 9671.38,
+   "realizedPnl": -328.62,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -742,6 +729,17 @@
      "price": 661.19,
      "fee": 1.0,
      "pnl": -236.01,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-16T09:35:00-05:00",
+     "action": "SELL",
+     "symbol": "AAPL",
+     "qty": 2,
+     "price": 325.12,
+     "fee": 1.0,
+     "pnl": -42.5,
      "source": "Yahoo 5m",
      "reason": "Stop"
     }
@@ -1111,39 +1109,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scanned": 98,
-  "matches": 2,
+  "matches": 13,
   "symbols": [
    {
-    "symbol": "ORCL",
-    "rv": 5.94,
-    "gap": 0.0437,
-    "atr": 6.9811,
-    "high": 108.91000366210938,
-    "done": true,
-    "last": 107.72,
-    "distPct": -1.1,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "CAT",
+    "rv": 3.89,
+    "gap": 0.0329,
+    "atr": 21.98,
+    "high": 551.0,
+    "done": false,
+    "last": 546.99,
+    "distPct": -0.73,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "SHOP",
-    "rv": 1.02,
-    "gap": 0.0121,
-    "atr": 8.6005,
-    "high": 168.77000427246094,
-    "done": true,
-    "last": 168.96,
-    "distPct": 0.11,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+    "symbol": "MS",
+    "rv": 2.67,
+    "gap": 0.0077,
+    "atr": 4.735,
+    "high": 160.55999755859375,
+    "done": false,
+    "last": 160.04,
+    "distPct": -0.32,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "ORCL",
+    "rv": 2.05,
+    "gap": 0.0346,
+    "atr": 6.5636,
+    "high": 115.5,
+    "done": false,
+    "last": 114.67,
+    "distPct": -0.72,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "ARM",
+    "rv": 1.68,
+    "gap": 0.0803,
+    "atr": 12.6782,
+    "high": 170.72999572753906,
+    "done": false,
+    "last": 169.85,
+    "distPct": -0.51,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "CSCO",
+    "rv": 1.46,
+    "gap": 0.0193,
+    "atr": 5.0803,
+    "high": 121.83000183105469,
+    "done": false,
+    "last": 121.7,
+    "distPct": -0.11,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -1.27,
-  "windowEnd": "2026-12-15T10:35:00-05:00"
+  "spyChangePct": -0.01,
+  "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797431420.643761,
+ "publishedAt": 1797431787.823567,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10431,9 +10465,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-16T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet CAT, MS, ORCL, ARM, CSCO. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-16T10:35:00-05:00",
   "windowEnd": "2026-12-16T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -10540,34 +10574,34 @@
   },
   "swing": {
    "all": {
-    "trades": 1,
+    "trades": 2,
     "strategy": "alle",
-    "netPnl": -236.01,
-    "returnPct": -2.36,
+    "netPnl": -278.51,
+    "returnPct": -2.79,
     "winRate": 0.0,
     "avgWin": null,
-    "avgLoss": -236.01,
+    "avgLoss": -139.25,
     "profitFactor": 0.0,
-    "expectancy": -236.01,
+    "expectancy": -139.25,
     "expectancyCI": {
      "low": -236.01,
-     "high": -236.01
+     "high": -42.5
     },
-    "avgR": -1.021,
-    "sharpe": null,
-    "sortino": null,
-    "maxDrawdown": -236.01,
-    "maxDrawdownPct": -2.36,
+    "avgR": -1.04,
+    "sharpe": -16.3,
+    "sortino": -13.07,
+    "maxDrawdown": -278.51,
+    "maxDrawdownPct": -2.79,
     "recoveryFactor": -1.0,
-    "avgHoldMin": 51843.8,
+    "avgHoldMin": 55265.1,
     "exposurePct": 100.0,
-    "turnover": 0.95,
-    "fees": 2.0,
-    "feeSharePct": 0.9,
-    "slippageCost": 5.74,
-    "days": 1,
+    "turnover": 1.08,
+    "fees": 4.0,
+    "feeSharePct": 1.5,
+    "slippageCost": 6.14,
+    "days": 2,
     "byMonth": {
-     "2026-12": -236.01
+     "2026-12": -278.51
     }
    },
    "byStrategy": {
@@ -10603,18 +10637,47 @@
      }
     },
     "vor Versionierung": {
-     "trades": 0,
-     "strategy": "vor Versionierung"
+     "trades": 1,
+     "strategy": "vor Versionierung",
+     "netPnl": -42.5,
+     "returnPct": -0.43,
+     "winRate": 0.0,
+     "avgWin": null,
+     "avgLoss": -42.5,
+     "profitFactor": 0.0,
+     "expectancy": -42.5,
+     "expectancyCI": {
+      "low": -42.5,
+      "high": -42.5
+     },
+     "avgR": -1.06,
+     "sharpe": null,
+     "sortino": null,
+     "maxDrawdown": -42.5,
+     "maxDrawdownPct": -0.43,
+     "recoveryFactor": -1.0,
+     "avgHoldMin": 58686.4,
+     "exposurePct": 100.0,
+     "turnover": 0.13,
+     "fees": 2.0,
+     "feeSharePct": 4.9,
+     "slippageCost": 0.4,
+     "days": 1,
+     "byMonth": {
+      "2026-12": -42.5
+     }
     }
    }
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T09:30:20-05:00",
+  "at": "2026-12-16T09:36:27-05:00",
   "source": "Yahoo chart v8",
-  "requests": 4,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 207,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
@@ -11762,6 +11825,24 @@
    "reason": "Stop",
    "id": "1797346260-TMO-57",
    "createdAt": "2026-12-15T09:51:00-05:00"
+  },
+  {
+   "account": "swing",
+   "strategy": null,
+   "side": "SELL",
+   "symbol": "AAPL",
+   "type": "stop",
+   "executedAt": "2026-12-16T09:35:00-05:00",
+   "requestedQty": 2,
+   "filledQty": 2,
+   "refPrice": 325.32,
+   "fillPrice": 325.12,
+   "costPerShare": 0.2,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1797431760-AAPL-58",
+   "createdAt": "2026-12-16T09:36:00-05:00"
   }
  ],
  "review": {
