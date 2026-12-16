@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T10:31:23-05:00",
+ "updatedAt": "2026-12-16T10:36:23-05:00",
  "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
@@ -774,30 +774,6 @@
  },
  "decisions": [
   {
-   "timestamp": "2026-11-23T10:36:00-05:00",
-   "symbol": "RBLX",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-23T10:36:00-05:00",
-   "symbol": "ORCL",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
-  {
-   "timestamp": "2026-11-24T09:41:01-05:00",
-   "symbol": "GILD",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
-   "timestamp": "2026-11-24T09:41:01-05:00",
-   "symbol": "NKE",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
    "timestamp": "2026-11-24T09:41:01-05:00",
    "symbol": "VRTX",
    "outcome": "aussortiert",
@@ -1132,6 +1108,30 @@
    "symbol": "CAT",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 3.89x, Gap 3.3%, Ausbruch ueber 551.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.087R, Seed 19. News: 11 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-16T10:36:22-05:00",
+   "symbol": "MS",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-16T10:36:22-05:00",
+   "symbol": "ORCL",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-16T10:36:22-05:00",
+   "symbol": "ARM",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-16T10:36:22-05:00",
+   "symbol": "CSCO",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -1157,11 +1157,11 @@
     "gap": 0.0077,
     "atr": 4.735,
     "high": 160.55999755859375,
-    "done": false,
-    "last": 159.25,
-    "distPct": -0.82,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 159.38,
+    "distPct": -0.73,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "ORCL",
@@ -1169,11 +1169,11 @@
     "gap": 0.0346,
     "atr": 6.5636,
     "high": 115.5,
-    "done": false,
-    "last": 110.81,
-    "distPct": -4.06,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 110.54,
+    "distPct": -4.29,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "ARM",
@@ -1181,11 +1181,11 @@
     "gap": 0.0803,
     "atr": 12.6782,
     "high": 170.72999572753906,
-    "done": false,
-    "last": 167.43,
-    "distPct": -1.93,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 167.4,
+    "distPct": -1.95,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "CSCO",
@@ -1193,17 +1193,17 @@
     "gap": 0.0193,
     "atr": 5.0803,
     "high": 121.83000183105469,
-    "done": false,
-    "last": 118.69,
-    "distPct": -2.57,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 118.24,
+    "distPct": -2.95,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.13,
+  "spyChangePct": -0.2,
   "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797435083.648365,
+ "publishedAt": 1797435383.2589931,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10537,13 +10537,17 @@
    [
     1797434700,
     545.32
+   ],
+   [
+    1797435000,
+    543.08
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet MS, ORCL, ARM, CSCO. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-16T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-16T10:35:00-05:00",
   "dayBuys": 1,
   "maxDayTrades": 3
@@ -10747,7 +10751,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T10:31:23-05:00",
+  "at": "2026-12-16T10:36:23-05:00",
   "source": "Yahoo chart v8",
   "requests": 206,
   "failed": 1,
