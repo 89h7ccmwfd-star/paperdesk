@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T10:26:24-05:00",
+ "updatedAt": "2026-12-16T10:31:23-05:00",
  "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
@@ -1158,8 +1158,8 @@
     "atr": 4.735,
     "high": 160.55999755859375,
     "done": false,
-    "last": 159.47,
-    "distPct": -0.68,
+    "last": 159.25,
+    "distPct": -0.82,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1170,8 +1170,8 @@
     "atr": 6.5636,
     "high": 115.5,
     "done": false,
-    "last": 111.89,
-    "distPct": -3.13,
+    "last": 110.81,
+    "distPct": -4.06,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1182,8 +1182,8 @@
     "atr": 12.6782,
     "high": 170.72999572753906,
     "done": false,
-    "last": 166.92,
-    "distPct": -2.23,
+    "last": 167.43,
+    "distPct": -1.93,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1194,16 +1194,16 @@
     "atr": 5.0803,
     "high": 121.83000183105469,
     "done": false,
-    "last": 118.96,
-    "distPct": -2.36,
+    "last": 118.69,
+    "distPct": -2.57,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.05,
+  "spyChangePct": -0.13,
   "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797434784.1902966,
+ "publishedAt": 1797435083.648365,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10524,7 +10524,7 @@
    ],
    [
     1797433800,
-    547.31
+    547.16
    ],
    [
     1797434100,
@@ -10533,6 +10533,10 @@
    [
     1797434400,
     546.79
+   ],
+   [
+    1797434700,
+    545.32
    ]
   ]
  },
@@ -10743,7 +10747,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T10:26:24-05:00",
+  "at": "2026-12-16T10:31:23-05:00",
   "source": "Yahoo chart v8",
   "requests": 206,
   "failed": 1,
