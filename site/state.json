@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T09:36:27-05:00",
+ "updatedAt": "2026-12-16T09:41:01-05:00",
  "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9863.27,
-   "equity": 9863.27,
+   "cash": 4876.36,
+   "equity": 9862.27,
    "realizedPnl": -136.73,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "CAT",
+     "side": "Long",
+     "qty": 9,
+     "entry": 553.99,
+     "stop": 548.49,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-16T09:41:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 553.99,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -658,6 +672,21 @@
      "pnl": 70.72,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-16T09:41:01-05:00",
+     "action": "BUY",
+     "symbol": "CAT",
+     "qty": 9,
+     "price": 553.99,
+     "stop": 548.49,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 49.5,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 3.89x, Gap 3.3%, Ausbruch ueber 551.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.087R, Seed 19. News: 11 Meldungen, keine schwere.",
+     "trigger": 551.0,
+     "strategy": "inplay-1"
     }
    ]
   },
@@ -747,12 +776,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-23T09:46:01-05:00",
-   "symbol": "SPGI",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-11-23T10:36:00-05:00",
    "symbol": "RBLX",
@@ -1106,6 +1129,12 @@
    "symbol": "ORCL",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-16T09:41:01-05:00",
+   "symbol": "CAT",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 3.89x, Gap 3.3%, Ausbruch ueber 551.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.087R, Seed 19. News: 11 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1119,11 +1148,11 @@
     "gap": 0.0329,
     "atr": 21.98,
     "high": 551.0,
-    "done": false,
-    "last": 546.99,
-    "distPct": -0.73,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 553.65,
+    "distPct": 0.48,
+    "status": "gekauft",
+    "why": "Gekauft zu 553.99"
    },
    {
     "symbol": "MS",
@@ -1132,8 +1161,8 @@
     "atr": 4.735,
     "high": 160.55999755859375,
     "done": false,
-    "last": 160.04,
-    "distPct": -0.32,
+    "last": 159.77,
+    "distPct": -0.49,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1144,8 +1173,8 @@
     "atr": 6.5636,
     "high": 115.5,
     "done": false,
-    "last": 114.67,
-    "distPct": -0.72,
+    "last": 113.73,
+    "distPct": -1.53,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1156,8 +1185,8 @@
     "atr": 12.6782,
     "high": 170.72999572753906,
     "done": false,
-    "last": 169.85,
-    "distPct": -0.51,
+    "last": 170.39,
+    "distPct": -0.2,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1168,16 +1197,16 @@
     "atr": 5.0803,
     "high": 121.83000183105469,
     "done": false,
-    "last": 121.7,
-    "distPct": -0.11,
+    "last": 121.6,
+    "distPct": -0.19,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.01,
+  "spyChangePct": 0.04,
   "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797431787.823567,
+ "publishedAt": 1797432061.7485287,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10462,14 +10491,24 @@
     1797281400,
     138.79
    ]
+  ],
+  "2026-12-16:CAT": [
+   [
+    1797431400,
+    546.99
+   ],
+   [
+    1797431700,
+    553.65
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet CAT, MS, ORCL, ARM, CSCO. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet MS, ORCL, ARM, CSCO. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-16T10:35:00-05:00",
   "windowEnd": "2026-12-16T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -10671,13 +10710,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T09:36:27-05:00",
+  "at": "2026-12-16T09:41:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 207,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 11,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
@@ -11843,6 +11880,29 @@
    "reason": "Stop",
    "id": "1797431760-AAPL-58",
    "createdAt": "2026-12-16T09:36:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "CAT",
+   "type": "market",
+   "signalAt": "2026-12-16T09:40:00-05:00",
+   "refPrice": 553.653,
+   "requestedQty": 9,
+   "executedAt": "2026-12-16T09:41:01-05:00",
+   "filledQty": 9,
+   "fillPrice": 553.99,
+   "costPerShare": 0.337,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 548.49,
+    "plannedRisk": 49.5
+   },
+   "id": "1797432061-CAT-59",
+   "createdAt": "2026-12-16T09:41:01-05:00"
   }
  ],
  "review": {
