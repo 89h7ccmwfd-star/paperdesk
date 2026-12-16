@@ -1,28 +1,14 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T09:46:22-05:00",
+ "updatedAt": "2026-12-16T09:51:23-05:00",
  "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 4876.36,
-   "equity": 9832.93,
-   "realizedPnl": -136.73,
-   "positions": [
-    {
-     "symbol": "CAT",
-     "side": "Long",
-     "qty": 9,
-     "entry": 553.99,
-     "stop": 548.49,
-     "target": null,
-     "entryFee": 1.0,
-     "openedAt": "2026-12-16T09:41:01-05:00",
-     "source": "Yahoo 5m",
-     "last": 550.73,
-     "strategy": "inplay-1"
-    }
-   ],
+   "cash": 9808.8,
+   "equity": 9808.8,
+   "realizedPnl": -191.2,
+   "positions": [],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -687,6 +673,17 @@
      "reason": "In Play: Volumen 3.89x, Gap 3.3%, Ausbruch ueber 551.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 62%, Schnitt -0.087R, Seed 19. News: 11 Meldungen, keine schwere.",
      "trigger": 551.0,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-16T09:50:00-05:00",
+     "action": "SELL",
+     "symbol": "CAT",
+     "qty": 9,
+     "price": 548.16,
+     "fee": 1.0,
+     "pnl": -54.47,
+     "source": "Yahoo 5m",
+     "reason": "Stop"
     }
    ]
   },
@@ -1161,8 +1158,8 @@
     "atr": 4.735,
     "high": 160.55999755859375,
     "done": false,
-    "last": 159.08,
-    "distPct": -0.92,
+    "last": 158.42,
+    "distPct": -1.33,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1173,8 +1170,8 @@
     "atr": 6.5636,
     "high": 115.5,
     "done": false,
-    "last": 113.76,
-    "distPct": -1.5,
+    "last": 112.69,
+    "distPct": -2.43,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1185,8 +1182,8 @@
     "atr": 12.6782,
     "high": 170.72999572753906,
     "done": false,
-    "last": 167.8,
-    "distPct": -1.72,
+    "last": 166.73,
+    "distPct": -2.34,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1197,16 +1194,16 @@
     "atr": 5.0803,
     "high": 121.83000183105469,
     "done": false,
-    "last": 120.25,
-    "distPct": -1.29,
+    "last": 119.32,
+    "distPct": -2.06,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.11,
+  "spyChangePct": -0.36,
   "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797432382.2790115,
+ "publishedAt": 1797432683.699475,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10504,6 +10501,10 @@
    [
     1797432000,
     550.73
+   ],
+   [
+    1797432300,
+    541.77
    ]
   ]
  },
@@ -10518,68 +10519,68 @@
  "metrics": {
   "day": {
    "all": {
-    "trades": 25,
+    "trades": 26,
     "strategy": "alle",
-    "netPnl": -136.73,
-    "returnPct": -1.37,
-    "winRate": 0.32,
+    "netPnl": -191.2,
+    "returnPct": -1.91,
+    "winRate": 0.3077,
     "avgWin": 100.4,
-    "avgLoss": -55.29,
-    "profitFactor": 0.855,
-    "expectancy": -5.47,
+    "avgLoss": -55.24,
+    "profitFactor": 0.808,
+    "expectancy": -7.35,
     "expectancyCI": {
-     "low": -36.0236,
-     "high": 28.267200000000003
+     "low": -36.38423076923077,
+     "high": 25.372307692307693
     },
-    "avgR": -0.175,
-    "sharpe": -1.11,
-    "sortino": -1.86,
+    "avgR": -0.211,
+    "sharpe": -1.54,
+    "sortino": -2.54,
     "maxDrawdown": -647.09,
     "maxDrawdownPct": -6.26,
-    "recoveryFactor": -0.21,
-    "avgHoldMin": 164.7,
-    "exposurePct": 75.4,
-    "turnover": 23.29,
-    "fees": 52.24,
-    "feeSharePct": 3.0,
-    "slippageCost": 137.18,
-    "days": 14,
+    "recoveryFactor": -0.3,
+    "avgHoldMin": 158.7,
+    "exposurePct": 70.5,
+    "turnover": 24.28,
+    "fees": 54.24,
+    "feeSharePct": 3.1,
+    "slippageCost": 143.19,
+    "days": 15,
     "byMonth": {
      "2026-11": 224.69,
-     "2026-12": -361.42
+     "2026-12": -415.89
     }
    },
    "byStrategy": {
     "inplay-1": {
-     "trades": 24,
+     "trades": 25,
      "strategy": "inplay-1",
-     "netPnl": -169.35,
-     "returnPct": -1.69,
-     "winRate": 0.2917,
+     "netPnl": -223.82,
+     "returnPct": -2.24,
+     "winRate": 0.28,
      "avgWin": 110.08,
-     "avgLoss": -55.29,
-     "profitFactor": 0.82,
-     "expectancy": -7.06,
+     "avgLoss": -55.24,
+     "profitFactor": 0.775,
+     "expectancy": -8.95,
      "expectancyCI": {
-      "low": -38.403749999999995,
-      "high": 27.84875
+      "low": -38.4756,
+      "high": 24.752000000000002
      },
-     "avgR": -0.212,
-     "sharpe": -1.45,
-     "sortino": -2.43,
+     "avgR": -0.248,
+     "sharpe": -1.88,
+     "sortino": -3.09,
      "maxDrawdown": -647.09,
      "maxDrawdownPct": -6.27,
-     "recoveryFactor": -0.26,
-     "avgHoldMin": 158.9,
-     "exposurePct": 75.2,
-     "turnover": 22.77,
-     "fees": 50.24,
+     "recoveryFactor": -0.35,
+     "avgHoldMin": 152.9,
+     "exposurePct": 70.0,
+     "turnover": 23.76,
+     "fees": 52.24,
      "feeSharePct": 3.0,
-     "slippageCost": 137.18,
-     "days": 13,
+     "slippageCost": 143.19,
+     "days": 14,
      "byMonth": {
       "2026-11": 192.07,
-      "2026-12": -361.42
+      "2026-12": -415.89
      }
     },
     "vor Versionierung": {
@@ -10714,7 +10715,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T09:46:22-05:00",
+  "at": "2026-12-16T09:51:23-05:00",
   "source": "Yahoo chart v8",
   "requests": 207,
   "failed": 1,
@@ -11909,6 +11910,24 @@
    },
    "id": "1797432061-CAT-59",
    "createdAt": "2026-12-16T09:41:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "SELL",
+   "symbol": "CAT",
+   "type": "stop",
+   "executedAt": "2026-12-16T09:50:00-05:00",
+   "requestedQty": 9,
+   "filledQty": 9,
+   "refPrice": 548.49,
+   "fillPrice": 548.16,
+   "costPerShare": 0.33,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Stop",
+   "id": "1797432661-CAT-60",
+   "createdAt": "2026-12-16T09:51:01-05:00"
   }
  ],
  "review": {
