@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-16T12:36:21-05:00",
+ "updatedAt": "2026-12-16T12:41:21-05:00",
  "status": "Markt offen. In Play heute: CAT, MS, ORCL, ARM, CSCO.",
  "accounts": {
   "day": {
@@ -1200,10 +1200,10 @@
     "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": 0.07,
+  "spyChangePct": 0.17,
   "windowEnd": "2026-12-16T10:35:00-05:00"
  },
- "publishedAt": 1797438984.9135969,
+ "publishedAt": 1797442881.861492,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10628,7 +10628,7 @@
    ],
    [
     1797441600,
-    538.21
+    538.14
    ],
    [
     1797441900,
@@ -10637,6 +10637,10 @@
    [
     1797442200,
     537.08
+   ],
+   [
+    1797442500,
+    537.98
    ]
   ]
  },
@@ -10847,7 +10851,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-16T12:36:21-05:00",
+  "at": "2026-12-16T12:41:21-05:00",
   "source": "Yahoo chart v8",
   "requests": 202,
   "failed": 1,
