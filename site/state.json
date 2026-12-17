@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-17T09:41:02-05:00",
+ "updatedAt": "2026-12-17T09:46:10-05:00",
  "status": "Markt offen. In Play heute: MRK, CVX, ARM, LRCX, CRWD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4857.66,
-   "equity": 9807.8,
+   "equity": 9785.7,
    "realizedPnl": -191.2,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:41:02-05:00",
      "source": "Yahoo 5m",
-     "last": 190.39,
+     "last": 189.54,
      "strategy": "inplay-1"
     }
    ],
@@ -718,10 +718,24 @@
   },
   "swing": {
    "startingCash": 10000,
-   "cash": 9671.38,
-   "equity": 9671.38,
+   "cash": 6856.9,
+   "equity": 9670.38,
    "realizedPnl": -328.62,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "TMO",
+     "side": "Long",
+     "qty": 4,
+     "entry": 703.37,
+     "stop": 651.9,
+     "target": 806.32,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-17T09:46:09-05:00",
+     "source": "Yahoo 5m",
+     "last": 703.37,
+     "strategy": "swing-reclaim-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -797,17 +811,25 @@
      "pnl": -42.5,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-17T09:46:09-05:00",
+     "action": "BUY",
+     "symbol": "TMO",
+     "qty": 4,
+     "price": 703.37,
+     "stop": 651.9,
+     "target": 806.32,
+     "fee": 1.0,
+     "plannedRisk": 205.88,
+     "source": "Yahoo 5m",
+     "reason": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 1 Meldungen, keine schwere.",
+     "strategy": "swing-reclaim-1"
     }
    ]
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-24T09:41:01-05:00",
-   "symbol": "ABBV",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-11-24T10:36:01-05:00",
    "symbol": "CRWD",
@@ -1161,6 +1183,12 @@
    "symbol": "ARM",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 2.63x, Gap 6.6%, Ausbruch ueber 187.7, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.117R, Seed 19. News: 5 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-17T09:46:09-05:00",
+   "symbol": "TMO",
+   "outcome": "gekauft",
+   "detail": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 1 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1175,8 +1203,8 @@
     "atr": 3.2871,
     "high": 139.61000061035156,
     "done": false,
-    "last": 137.26,
-    "distPct": -1.68,
+    "last": 137.23,
+    "distPct": -1.7,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1187,8 +1215,8 @@
     "atr": 4.4143,
     "high": 195.41000366210938,
     "done": false,
-    "last": 195.03,
-    "distPct": -0.19,
+    "last": 195.33,
+    "distPct": -0.04,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1211,8 +1239,8 @@
     "atr": 13.2232,
     "high": 198.75,
     "done": false,
-    "last": 196.29,
-    "distPct": -1.24,
+    "last": 195.0,
+    "distPct": -1.89,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1223,16 +1251,16 @@
     "atr": 17.3478,
     "high": 240.67999267578125,
     "done": false,
-    "last": 236.75,
-    "distPct": -1.63,
+    "last": 239.72,
+    "distPct": -0.4,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.39,
+  "spyChangePct": 0.49,
   "windowEnd": "2026-12-17T10:35:00-05:00"
  },
- "publishedAt": 1797518462.5939345,
+ "publishedAt": 1797518770.1525984,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10836,6 +10864,10 @@
    [
     1797518100,
     190.28
+   ],
+   [
+    1797518400,
+    189.54
    ]
   ]
  },
@@ -10973,7 +11005,7 @@
     "turnover": 1.08,
     "fees": 4.0,
     "feeSharePct": 1.5,
-    "slippageCost": 6.14,
+    "slippageCost": 7.82,
     "days": 2,
     "byMonth": {
      "2026-12": -278.51
@@ -11005,7 +11037,7 @@
      "turnover": 0.95,
      "fees": 2.0,
      "feeSharePct": 0.9,
-     "slippageCost": 5.74,
+     "slippageCost": 7.42,
      "days": 1,
      "byMonth": {
       "2026-12": -236.01
@@ -11046,9 +11078,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-17T09:41:02-05:00",
+  "at": "2026-12-17T09:46:10-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 78,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -12280,6 +12312,29 @@
    },
    "id": "1797518462-ARM-61",
    "createdAt": "2026-12-17T09:41:02-05:00"
+  },
+  {
+   "account": "swing",
+   "strategy": "swing-reclaim-1",
+   "side": "BUY",
+   "symbol": "TMO",
+   "type": "market",
+   "signalAt": "2026-12-17T09:46:09-05:00",
+   "executedAt": "2026-12-17T09:46:09-05:00",
+   "refPrice": 702.95,
+   "requestedQty": 4,
+   "filledQty": 4,
+   "fillPrice": 703.37,
+   "costPerShare": 0.42,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "reclaim_ma20",
+   "risk": {
+    "stop": 651.9,
+    "plannedRisk": 205.88
+   },
+   "id": "1797518769-TMO-62",
+   "createdAt": "2026-12-17T09:46:09-05:00"
   }
  ],
  "review": {
