@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-17T14:21:01-05:00",
+ "updatedAt": "2026-12-17T14:26:01-05:00",
  "status": "Markt offen. In Play heute: MRK, CVX, ARM, LRCX, CRWD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 26.06,
-   "equity": 9750.18,
+   "equity": 9746.56,
    "realizedPnl": -191.2,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:41:02-05:00",
      "source": "Yahoo 5m",
-     "last": 188.62,
+     "last": 188.65,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:51:02-05:00",
      "source": "Yahoo 5m",
-     "last": 241.0,
+     "last": 240.78,
      "strategy": "inplay-1"
     }
    ],
@@ -747,7 +747,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 6856.9,
-   "equity": 9684.82,
+   "equity": 9683.78,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -760,7 +760,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 706.98,
+     "last": 706.72,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -11116,6 +11116,10 @@
    [
     1797534900,
     188.62
+   ],
+   [
+    1797535200,
+    188.65
    ]
   ],
   "2026-12-17:CRWD": [
@@ -11350,6 +11354,10 @@
    [
     1797534900,
     241.0
+   ],
+   [
+    1797535200,
+    240.78
    ]
   ]
  },
@@ -11560,7 +11568,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-17T14:21:01-05:00",
+  "at": "2026-12-17T14:26:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
