@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-17T09:36:40-05:00",
+ "updatedAt": "2026-12-17T09:41:02-05:00",
  "status": "Markt offen. In Play heute: MRK, CVX, ARM, LRCX, CRWD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9808.8,
-   "equity": 9808.8,
+   "cash": 4857.66,
+   "equity": 9807.8,
    "realizedPnl": -191.2,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "ARM",
+     "side": "Long",
+     "qty": 26,
+     "entry": 190.39,
+     "stop": 187.26,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-17T09:41:02-05:00",
+     "source": "Yahoo 5m",
+     "last": 190.39,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -684,6 +698,21 @@
      "pnl": -54.47,
      "source": "Yahoo 5m",
      "reason": "Stop"
+    },
+    {
+     "timestamp": "2026-12-17T09:41:02-05:00",
+     "action": "BUY",
+     "symbol": "ARM",
+     "qty": 26,
+     "price": 190.39,
+     "stop": 187.26,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 81.38,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 2.63x, Gap 6.6%, Ausbruch ueber 187.7, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.117R, Seed 19. News: 5 Meldungen, keine schwere.",
+     "trigger": 187.7,
+     "strategy": "inplay-1"
     }
    ]
   },
@@ -773,12 +802,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-24T09:41:01-05:00",
-   "symbol": "VRTX",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-11-24T09:41:01-05:00",
    "symbol": "ABBV",
@@ -1132,6 +1155,12 @@
    "symbol": "CSCO",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-17T09:41:02-05:00",
+   "symbol": "ARM",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 2.63x, Gap 6.6%, Ausbruch ueber 187.7, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.117R, Seed 19. News: 5 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1146,8 +1175,8 @@
     "atr": 3.2871,
     "high": 139.61000061035156,
     "done": false,
-    "last": 138.51,
-    "distPct": -0.78,
+    "last": 137.26,
+    "distPct": -1.68,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1158,8 +1187,8 @@
     "atr": 4.4143,
     "high": 195.41000366210938,
     "done": false,
-    "last": 195.25,
-    "distPct": -0.08,
+    "last": 195.03,
+    "distPct": -0.19,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1169,11 +1198,11 @@
     "gap": 0.0663,
     "atr": 12.5,
     "high": 187.6999969482422,
-    "done": false,
-    "last": 187.37,
-    "distPct": -0.18,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 190.28,
+    "distPct": 1.37,
+    "status": "gekauft",
+    "why": "Gekauft zu 190.39"
    },
    {
     "symbol": "LRCX",
@@ -1182,8 +1211,8 @@
     "atr": 13.2232,
     "high": 198.75,
     "done": false,
-    "last": 196.8,
-    "distPct": -0.98,
+    "last": 196.29,
+    "distPct": -1.24,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1194,16 +1223,16 @@
     "atr": 17.3478,
     "high": 240.67999267578125,
     "done": false,
-    "last": 240.29,
-    "distPct": -0.16,
+    "last": 236.75,
+    "distPct": -1.63,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.26,
+  "spyChangePct": 0.39,
   "windowEnd": "2026-12-17T10:35:00-05:00"
  },
- "publishedAt": 1797518200.4026165,
+ "publishedAt": 1797518462.5939345,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10798,14 +10827,24 @@
     1797454200,
     544.75
    ]
+  ],
+  "2026-12-17:ARM": [
+   [
+    1797517800,
+    187.37
+   ],
+   [
+    1797518100,
+    190.28
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet MRK, CVX, ARM, LRCX, CRWD. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet MRK, CVX, LRCX, CRWD. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-17T10:35:00-05:00",
   "windowEnd": "2026-12-17T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -11007,13 +11046,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-17T09:36:40-05:00",
+  "at": "2026-12-17T09:41:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 206,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 11,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
@@ -12220,6 +12257,29 @@
    "reason": "Stop",
    "id": "1797432661-CAT-60",
    "createdAt": "2026-12-16T09:51:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "ARM",
+   "type": "market",
+   "signalAt": "2026-12-17T09:40:00-05:00",
+   "refPrice": 190.28,
+   "requestedQty": 26,
+   "executedAt": "2026-12-17T09:41:02-05:00",
+   "filledQty": 26,
+   "fillPrice": 190.39,
+   "costPerShare": 0.11,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 187.26,
+    "plannedRisk": 81.38
+   },
+   "id": "1797518462-ARM-61",
+   "createdAt": "2026-12-17T09:41:02-05:00"
   }
  ],
  "review": {
