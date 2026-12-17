@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-17T10:16:01-05:00",
+ "updatedAt": "2026-12-17T10:21:01-05:00",
  "status": "Markt offen. In Play heute: MRK, CVX, ARM, LRCX, CRWD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 26.06,
-   "equity": 9761.76,
+   "equity": 9778.3,
    "realizedPnl": -191.2,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:41:02-05:00",
      "source": "Yahoo 5m",
-     "last": 188.45,
+     "last": 189.04,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:51:02-05:00",
      "source": "Yahoo 5m",
-     "last": 241.8,
+     "last": 241.86,
      "strategy": "inplay-1"
     }
    ],
@@ -747,7 +747,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 6856.9,
-   "equity": 9700.42,
+   "equity": 9691.98,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -760,7 +760,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 710.88,
+     "last": 708.77,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1231,8 +1231,8 @@
     "atr": 3.2871,
     "high": 139.61000061035156,
     "done": false,
-    "last": 136.82,
-    "distPct": -1.99,
+    "last": 137.5,
+    "distPct": -1.51,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1267,8 +1267,8 @@
     "atr": 13.2232,
     "high": 198.75,
     "done": false,
-    "last": 197.88,
-    "distPct": -0.44,
+    "last": 197.77,
+    "distPct": -0.49,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1285,10 +1285,10 @@
     "why": "Gekauft zu 241.53"
    }
   ],
-  "spyChangePct": 1.09,
+  "spyChangePct": 1.02,
   "windowEnd": "2026-12-17T10:35:00-05:00"
  },
- "publishedAt": 1797520561.7079995,
+ "publishedAt": 1797520861.8121555,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10920,6 +10920,10 @@
    [
     1797520200,
     188.45
+   ],
+   [
+    1797520500,
+    189.04
    ]
   ],
   "2026-12-17:CRWD": [
@@ -10958,6 +10962,10 @@
    [
     1797520200,
     241.8
+   ],
+   [
+    1797520500,
+    241.86
    ]
   ]
  },
@@ -11168,7 +11176,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-17T10:16:01-05:00",
+  "at": "2026-12-17T10:21:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
