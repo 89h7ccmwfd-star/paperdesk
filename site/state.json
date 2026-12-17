@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-17T09:30:15-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-17T09:36:40-05:00",
+ "status": "Markt offen. In Play heute: MRK, CVX, ARM, LRCX, CRWD.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -1135,75 +1135,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "scanned": 98,
-  "matches": 13,
+  "matches": 16,
   "symbols": [
    {
-    "symbol": "CAT",
-    "rv": 3.89,
-    "gap": 0.0329,
-    "atr": 21.98,
-    "high": 551.0,
-    "done": true,
-    "last": 553.65,
-    "distPct": 0.48,
-    "status": "gekauft",
-    "why": "Gekauft zu 553.99"
+    "symbol": "MRK",
+    "rv": 10.87,
+    "gap": 0.0233,
+    "atr": 3.2871,
+    "high": 139.61000061035156,
+    "done": false,
+    "last": 138.51,
+    "distPct": -0.78,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "MS",
-    "rv": 2.67,
-    "gap": 0.0077,
-    "atr": 4.735,
-    "high": 160.55999755859375,
-    "done": true,
-    "last": 159.38,
-    "distPct": -0.73,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
-   },
-   {
-    "symbol": "ORCL",
-    "rv": 2.05,
-    "gap": 0.0346,
-    "atr": 6.5636,
-    "high": 115.5,
-    "done": true,
-    "last": 110.54,
-    "distPct": -4.29,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "CVX",
+    "rv": 2.64,
+    "gap": 0.0133,
+    "atr": 4.4143,
+    "high": 195.41000366210938,
+    "done": false,
+    "last": 195.25,
+    "distPct": -0.08,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
     "symbol": "ARM",
-    "rv": 1.68,
-    "gap": 0.0803,
-    "atr": 12.6782,
-    "high": 170.72999572753906,
-    "done": true,
-    "last": 167.4,
-    "distPct": -1.95,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "rv": 2.63,
+    "gap": 0.0663,
+    "atr": 12.5,
+    "high": 187.6999969482422,
+    "done": false,
+    "last": 187.37,
+    "distPct": -0.18,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "CSCO",
-    "rv": 1.46,
-    "gap": 0.0193,
-    "atr": 5.0803,
-    "high": 121.83000183105469,
-    "done": true,
-    "last": 118.24,
-    "distPct": -2.95,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
+    "symbol": "LRCX",
+    "rv": 2.18,
+    "gap": 0.0544,
+    "atr": 13.2232,
+    "high": 198.75,
+    "done": false,
+    "last": 196.8,
+    "distPct": -0.98,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+   },
+   {
+    "symbol": "CRWD",
+    "rv": 1.43,
+    "gap": 0.0178,
+    "atr": 17.3478,
+    "high": 240.67999267578125,
+    "done": false,
+    "last": 240.29,
+    "distPct": -0.16,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.86,
-  "windowEnd": "2026-12-16T10:35:00-05:00"
+  "spyChangePct": 0.26,
+  "windowEnd": "2026-12-17T10:35:00-05:00"
  },
- "publishedAt": 1797517815.1116905,
+ "publishedAt": 1797518200.4026165,
  "bars": {
   "2026-11-04:V": [
    [
@@ -10801,9 +10801,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-17T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet MRK, CVX, ARM, LRCX, CRWD. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-17T10:35:00-05:00",
   "windowEnd": "2026-12-17T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -11007,11 +11007,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-17T09:30:15-05:00",
+  "at": "2026-12-17T09:36:40-05:00",
   "source": "Yahoo chart v8",
-  "requests": 3,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 206,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
