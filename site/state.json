@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-17T15:36:01-05:00",
+ "updatedAt": "2026-12-17T15:41:02-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 26.06,
-   "equity": 9794.02,
+   "equity": 9792.56,
    "realizedPnl": -191.2,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:41:02-05:00",
      "source": "Yahoo 5m",
-     "last": 189.56,
+     "last": 189.75,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:51:02-05:00",
      "source": "Yahoo 5m",
-     "last": 241.97,
+     "last": 241.65,
      "strategy": "inplay-1"
     }
    ],
@@ -747,7 +747,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 6856.9,
-   "equity": 9709.14,
+   "equity": 9708.46,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -760,7 +760,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 713.06,
+     "last": 712.89,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -11176,6 +11176,10 @@
    [
     1797539400,
     189.56
+   ],
+   [
+    1797539700,
+    189.75
    ]
   ],
   "2026-12-17:CRWD": [
@@ -11470,6 +11474,10 @@
    [
     1797539400,
     241.97
+   ],
+   [
+    1797539700,
+    241.65
    ]
   ]
  },
@@ -11680,7 +11688,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-17T15:36:01-05:00",
+  "at": "2026-12-17T15:41:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
