@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-18T09:41:02-05:00",
+ "updatedAt": "2026-12-18T09:46:13-05:00",
  "status": "Markt offen. In Play heute: WFC, DE, SCHW, CVX, XOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9796.08,
-   "equity": 9796.08,
+   "cash": 4844.92,
+   "equity": 9795.08,
    "realizedPnl": -203.92,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "DE",
+     "side": "Long",
+     "qty": 8,
+     "entry": 618.77,
+     "stop": 614.18,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-18T09:46:12-05:00",
+     "source": "Yahoo 5m",
+     "last": 618.77,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -736,13 +750,28 @@
      "pnl": -2.4,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-18T09:46:12-05:00",
+     "action": "BUY",
+     "symbol": "DE",
+     "qty": 8,
+     "price": 618.77,
+     "stop": 614.18,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 36.72,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 9.06x, Gap 0.3%, Ausbruch ueber 618.12, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.098R, Seed 19. News: 2 Meldungen, keine schwere.",
+     "trigger": 618.12,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
-   "cash": 6856.9,
-   "equity": 9692.26,
+   "cash": 1863.3,
+   "equity": 9683.18,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -755,7 +784,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 708.84,
+     "last": 706.82,
+     "strategy": "swing-reclaim-1"
+    },
+    {
+     "symbol": "GE",
+     "side": "Long",
+     "qty": 15,
+     "entry": 332.84,
+     "stop": 320.07,
+     "target": 358.38,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-18T09:46:11-05:00",
+     "source": "Yahoo 5m",
+     "last": 332.84,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -848,23 +890,25 @@
      "source": "Yahoo 5m",
      "reason": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 1 Meldungen, keine schwere.",
      "strategy": "swing-reclaim-1"
+    },
+    {
+     "timestamp": "2026-12-18T09:46:11-05:00",
+     "action": "BUY",
+     "symbol": "GE",
+     "qty": 15,
+     "price": 332.84,
+     "stop": 320.07,
+     "target": 358.38,
+     "fee": 1.0,
+     "plannedRisk": 191.55,
+     "source": "Yahoo 5m",
+     "reason": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 5 Meldungen, keine schwere.",
+     "strategy": "swing-reclaim-1"
     }
    ]
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-30T09:41:02-05:00",
-   "symbol": "MU",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
-  {
-   "timestamp": "2026-11-30T09:46:02-05:00",
-   "symbol": "PANW",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 1.16x, Gap 6.4%, Ausbruch ueber 390.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 57%, Schnitt 0.189R, Seed 19. News: 1 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-11-30T10:26:01-05:00",
    "symbol": "SNOW",
@@ -1212,6 +1256,18 @@
    "symbol": "XOM",
    "outcome": "aussortiert",
    "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+  },
+  {
+   "timestamp": "2026-12-18T09:46:11-05:00",
+   "symbol": "GE",
+   "outcome": "gekauft",
+   "detail": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 5 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-18T09:46:12-05:00",
+   "symbol": "DE",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 9.06x, Gap 0.3%, Ausbruch ueber 618.12, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.098R, Seed 19. News: 2 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1237,11 +1293,11 @@
     "gap": 0.0033,
     "atr": 18.3431,
     "high": 618.1199951171875,
-    "done": false,
-    "last": 615.66,
-    "distPct": -0.4,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 618.4,
+    "distPct": 0.05,
+    "status": "gekauft",
+    "why": "Gekauft zu 618.77"
    },
    {
     "symbol": "SCHW",
@@ -1250,8 +1306,8 @@
     "atr": 2.3964,
     "high": 92.69999694824219,
     "done": false,
-    "last": 92.46,
-    "distPct": -0.26,
+    "last": 92.58,
+    "distPct": -0.13,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1262,8 +1318,8 @@
     "atr": 4.4186,
     "high": 198.72999572753906,
     "done": false,
-    "last": 198.29,
-    "distPct": -0.22,
+    "last": 198.15,
+    "distPct": -0.29,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1280,10 +1336,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": -0.03,
+  "spyChangePct": 0.16,
   "windowEnd": "2026-12-18T10:35:00-05:00"
  },
- "publishedAt": 1797604862.0914652,
+ "publishedAt": 1797605173.6378286,
  "bars": {
   "2026-11-04:V": [
    [
@@ -11498,14 +11554,538 @@
     1797540600,
     241.65
    ]
+  ],
+  "2026-12-18:DE": [
+   [
+    1797604200,
+    616.49
+   ],
+   [
+    1797604500,
+    615.66
+   ],
+   [
+    1797604800,
+    618.4
+   ]
+  ],
+  "D:GE": [
+   [
+    1781789400,
+    357.64
+   ],
+   [
+    1782135000,
+    355.12
+   ],
+   [
+    1782221400,
+    356.47
+   ],
+   [
+    1782307800,
+    365.88
+   ],
+   [
+    1782394200,
+    371.36
+   ],
+   [
+    1782480600,
+    369.0
+   ],
+   [
+    1782739800,
+    373.71
+   ],
+   [
+    1782826200,
+    373.73
+   ],
+   [
+    1782912600,
+    374.94
+   ],
+   [
+    1782999000,
+    377.52
+   ],
+   [
+    1783344600,
+    378.68
+   ],
+   [
+    1783431000,
+    366.98
+   ],
+   [
+    1783517400,
+    356.03
+   ],
+   [
+    1783603800,
+    359.04
+   ],
+   [
+    1783690200,
+    359.27
+   ],
+   [
+    1783949400,
+    353.42
+   ],
+   [
+    1784035800,
+    353.73
+   ],
+   [
+    1784122200,
+    360.35
+   ],
+   [
+    1784208600,
+    345.73
+   ],
+   [
+    1784295000,
+    348.83
+   ],
+   [
+    1784554200,
+    341.3
+   ],
+   [
+    1784640600,
+    340.7
+   ],
+   [
+    1784727000,
+    341.19
+   ],
+   [
+    1784813400,
+    349.0
+   ],
+   [
+    1784899800,
+    353.73
+   ],
+   [
+    1785159000,
+    361.61
+   ],
+   [
+    1785245400,
+    363.59
+   ],
+   [
+    1785331800,
+    350.63
+   ],
+   [
+    1785418200,
+    355.04
+   ],
+   [
+    1785504600,
+    360.07
+   ],
+   [
+    1785763800,
+    368.93
+   ],
+   [
+    1785850200,
+    377.28
+   ],
+   [
+    1785936600,
+    381.22
+   ],
+   [
+    1786023000,
+    374.55
+   ],
+   [
+    1786109400,
+    370.08
+   ],
+   [
+    1786368600,
+    366.7
+   ],
+   [
+    1786455000,
+    368.06
+   ],
+   [
+    1786541400,
+    365.33
+   ],
+   [
+    1786627800,
+    360.64
+   ],
+   [
+    1786714200,
+    368.38
+   ],
+   [
+    1786973400,
+    369.43
+   ],
+   [
+    1787059800,
+    375.09
+   ],
+   [
+    1787146200,
+    356.23
+   ],
+   [
+    1787232600,
+    344.64
+   ],
+   [
+    1787319000,
+    348.37
+   ],
+   [
+    1787578200,
+    341.84
+   ],
+   [
+    1787664600,
+    349.54
+   ],
+   [
+    1787751000,
+    354.39
+   ],
+   [
+    1787837400,
+    342.73
+   ],
+   [
+    1787923800,
+    342.58
+   ],
+   [
+    1788183000,
+    335.71
+   ],
+   [
+    1788269400,
+    331.09
+   ],
+   [
+    1788355800,
+    329.5
+   ],
+   [
+    1788442200,
+    333.48
+   ],
+   [
+    1788528600,
+    337.12
+   ],
+   [
+    1788874200,
+    334.91
+   ],
+   [
+    1788960600,
+    325.42
+   ],
+   [
+    1789047000,
+    324.15
+   ],
+   [
+    1789133400,
+    323.66
+   ],
+   [
+    1789392600,
+    317.56
+   ],
+   [
+    1789479000,
+    307.05
+   ],
+   [
+    1789565400,
+    312.9
+   ],
+   [
+    1789651800,
+    313.47
+   ],
+   [
+    1789738200,
+    314.27
+   ],
+   [
+    1789997400,
+    319.01
+   ],
+   [
+    1790083800,
+    319.22
+   ],
+   [
+    1790170200,
+    319.8
+   ],
+   [
+    1790256600,
+    319.78
+   ],
+   [
+    1790343000,
+    327.09
+   ],
+   [
+    1790602200,
+    318.24
+   ],
+   [
+    1790688600,
+    317.89
+   ],
+   [
+    1790775000,
+    312.29
+   ],
+   [
+    1790861400,
+    312.39
+   ],
+   [
+    1790947800,
+    309.56
+   ],
+   [
+    1791207000,
+    306.34
+   ],
+   [
+    1791293400,
+    309.39
+   ],
+   [
+    1791379800,
+    303.62
+   ],
+   [
+    1791466200,
+    305.62
+   ],
+   [
+    1791552600,
+    308.2
+   ],
+   [
+    1791811800,
+    308.64
+   ],
+   [
+    1791898200,
+    307.63
+   ],
+   [
+    1791984600,
+    307.02
+   ],
+   [
+    1792071000,
+    312.0
+   ],
+   [
+    1792157400,
+    313.83
+   ],
+   [
+    1792416600,
+    311.28
+   ],
+   [
+    1792503000,
+    299.87
+   ],
+   [
+    1792589400,
+    295.88
+   ],
+   [
+    1792675800,
+    293.54
+   ],
+   [
+    1792762200,
+    285.64
+   ],
+   [
+    1793021400,
+    288.43
+   ],
+   [
+    1793107800,
+    297.66
+   ],
+   [
+    1793194200,
+    301.13
+   ],
+   [
+    1793280600,
+    313.05
+   ],
+   [
+    1793367000,
+    301.8
+   ],
+   [
+    1793629800,
+    315.78
+   ],
+   [
+    1793716200,
+    320.67
+   ],
+   [
+    1793802600,
+    329.45
+   ],
+   [
+    1793889000,
+    314.73
+   ],
+   [
+    1793975400,
+    323.24
+   ],
+   [
+    1794234600,
+    335.54
+   ],
+   [
+    1794321000,
+    337.91
+   ],
+   [
+    1794407400,
+    342.75
+   ],
+   [
+    1794493800,
+    330.86
+   ],
+   [
+    1794580200,
+    331.81
+   ],
+   [
+    1794839400,
+    325.18
+   ],
+   [
+    1794925800,
+    326.4
+   ],
+   [
+    1795012200,
+    328.1
+   ],
+   [
+    1795098600,
+    318.88
+   ],
+   [
+    1795185000,
+    309.62
+   ],
+   [
+    1795444200,
+    321.26
+   ],
+   [
+    1795530600,
+    318.03
+   ],
+   [
+    1795617000,
+    316.98
+   ],
+   [
+    1795789800,
+    323.94
+   ],
+   [
+    1796049000,
+    331.7
+   ],
+   [
+    1796135400,
+    337.01
+   ],
+   [
+    1796221800,
+    338.16
+   ],
+   [
+    1796308200,
+    339.54
+   ],
+   [
+    1796394600,
+    336.82
+   ],
+   [
+    1796653800,
+    332.61
+   ],
+   [
+    1796740200,
+    334.71
+   ],
+   [
+    1796826600,
+    346.12
+   ],
+   [
+    1796913000,
+    335.0
+   ],
+   [
+    1796999400,
+    346.19
+   ],
+   [
+    1797258600,
+    338.4
+   ],
+   [
+    1797345000,
+    329.15
+   ],
+   [
+    1797431400,
+    320.2
+   ],
+   [
+    1797517800,
+    331.85
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet DE, SCHW, CVX. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet SCHW, CVX. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-18T10:35:00-05:00",
   "windowEnd": "2026-12-18T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -11707,9 +12287,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-18T09:41:02-05:00",
+  "at": "2026-12-18T09:46:13-05:00",
   "source": "Yahoo chart v8",
-  "requests": 10,
+  "requests": 98,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -13038,6 +13618,52 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1797540961-CRWD-66",
    "createdAt": "2026-12-17T15:56:01-05:00"
+  },
+  {
+   "account": "swing",
+   "strategy": "swing-reclaim-1",
+   "side": "BUY",
+   "symbol": "GE",
+   "type": "market",
+   "signalAt": "2026-12-18T09:46:11-05:00",
+   "executedAt": "2026-12-18T09:46:11-05:00",
+   "refPrice": 332.64,
+   "requestedQty": 15,
+   "filledQty": 15,
+   "fillPrice": 332.84,
+   "costPerShare": 0.2,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "reclaim_ma20",
+   "risk": {
+    "stop": 320.07,
+    "plannedRisk": 191.55
+   },
+   "id": "1797605171-GE-67",
+   "createdAt": "2026-12-18T09:46:11-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "DE",
+   "type": "market",
+   "signalAt": "2026-12-18T09:45:00-05:00",
+   "refPrice": 618.4,
+   "requestedQty": 8,
+   "executedAt": "2026-12-18T09:46:12-05:00",
+   "filledQty": 8,
+   "fillPrice": 618.77,
+   "costPerShare": 0.37,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 614.18,
+    "plannedRisk": 36.72
+   },
+   "id": "1797605172-DE-68",
+   "createdAt": "2026-12-18T09:46:12-05:00"
   }
  ],
  "review": {
