@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-18T10:16:01-05:00",
+ "updatedAt": "2026-12-18T10:21:01-05:00",
  "status": "Markt offen. In Play heute: WFC, DE, SCHW, CVX, XOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4844.92,
-   "equity": 9831.4,
+   "equity": 9828.36,
    "realizedPnl": -203.92,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 623.31,
+     "last": 622.93,
      "strategy": "inplay-1"
     }
    ],
@@ -771,7 +771,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9704.74,
+   "equity": 9705.88,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -784,7 +784,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 710.86,
+     "last": 710.17,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -797,7 +797,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 333.2,
+     "last": 333.46,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -909,12 +909,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-11-30T10:36:01-05:00",
-   "symbol": "DIS",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-11-30T10:36:01-05:00",
    "symbol": "PLTR",
@@ -1268,6 +1262,12 @@
    "symbol": "SCHW",
    "outcome": "aussortiert",
    "detail": "zu wenig virtuelles Geld"
+  },
+  {
+   "timestamp": "2026-12-18T10:21:01-05:00",
+   "symbol": "CVX",
+   "outcome": "aussortiert",
+   "detail": "zu wenig virtuelles Geld"
   }
  ],
  "inPlay": {
@@ -1317,11 +1317,11 @@
     "gap": 0.0082,
     "atr": 4.4186,
     "high": 198.72999572753906,
-    "done": false,
-    "last": 198.62,
-    "distPct": -0.06,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 198.93,
+    "distPct": 0.1,
+    "status": "aussortiert",
+    "why": "zu wenig virtuelles Geld"
    },
    {
     "symbol": "XOM",
@@ -1336,10 +1336,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.3,
+  "spyChangePct": 0.38,
   "windowEnd": "2026-12-18T10:35:00-05:00"
  },
- "publishedAt": 1797606961.3699384,
+ "publishedAt": 1797607261.6879964,
  "bars": {
   "2026-11-04:V": [
    [
@@ -11591,6 +11591,10 @@
    [
     1797606600,
     623.31
+   ],
+   [
+    1797606900,
+    622.93
    ]
   ],
   "D:GE": [
@@ -12105,9 +12109,9 @@
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet CVX. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-18T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-18T15:55:00-05:00",
   "windowEnd": "2026-12-18T10:35:00-05:00",
   "dayBuys": 1,
   "maxDayTrades": 3
@@ -12311,9 +12315,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-18T10:16:01-05:00",
+  "at": "2026-12-18T10:21:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 10,
+  "requests": 9,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -13703,6 +13707,21 @@
    "reason": "zu wenig virtuelles Geld",
    "id": "1797606960-SCHW-69",
    "createdAt": "2026-12-18T10:16:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "CVX",
+   "type": "market",
+   "signalAt": "2026-12-18T10:20:00-05:00",
+   "refPrice": 198.935,
+   "requestedQty": 25,
+   "filledQty": 0,
+   "status": "rejected",
+   "reason": "zu wenig virtuelles Geld",
+   "id": "1797607261-CVX-70",
+   "createdAt": "2026-12-18T10:21:01-05:00"
   }
  ],
  "review": {
