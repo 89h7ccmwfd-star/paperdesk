@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-18T15:21:01-05:00",
+ "updatedAt": "2026-12-18T15:26:01-05:00",
  "status": "Markt offen. In Play heute: WFC, DE, SCHW, CVX, XOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4844.92,
-   "equity": 9841.88,
+   "equity": 9844.76,
    "realizedPnl": -203.92,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 624.62,
+     "last": 624.98,
      "strategy": "inplay-1"
     }
    ],
@@ -771,7 +771,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9782.44,
+   "equity": 9780.72,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -784,7 +784,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 711.61,
+     "last": 711.48,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -797,7 +797,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 338.18,
+     "last": 338.1,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -11826,7 +11826,7 @@
    ],
    [
     1797624300,
-    625.94
+    625.96
    ],
    [
     1797624600,
@@ -11835,6 +11835,10 @@
    [
     1797624900,
     624.62
+   ],
+   [
+    1797625200,
+    624.98
    ]
   ],
   "D:GE": [
@@ -12555,7 +12559,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-18T15:21:01-05:00",
+  "at": "2026-12-18T15:26:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
