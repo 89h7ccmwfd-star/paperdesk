@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-18T15:46:01-05:00",
+ "updatedAt": "2026-12-18T15:51:01-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4844.92,
-   "equity": 9844.76,
+   "equity": 9839.0,
    "realizedPnl": -203.92,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 624.98,
+     "last": 624.26,
      "strategy": "inplay-1"
     }
    ],
@@ -771,7 +771,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9794.49,
+   "equity": 9787.86,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -784,7 +784,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 712.26,
+     "last": 712.14,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -797,7 +797,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 338.81,
+     "last": 338.4,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -11855,6 +11855,10 @@
    [
     1797626400,
     624.98
+   ],
+   [
+    1797626700,
+    624.26
    ]
   ],
   "D:GE": [
@@ -12575,7 +12579,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-18T15:46:01-05:00",
+  "at": "2026-12-18T15:51:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
