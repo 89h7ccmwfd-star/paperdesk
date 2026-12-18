@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-18T09:46:13-05:00",
+ "updatedAt": "2026-12-18T09:51:02-05:00",
  "status": "Markt offen. In Play heute: WFC, DE, SCHW, CVX, XOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4844.92,
-   "equity": 9795.08,
+   "equity": 9808.84,
    "realizedPnl": -203.92,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 618.77,
+     "last": 620.49,
      "strategy": "inplay-1"
     }
    ],
@@ -771,7 +771,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9683.18,
+   "equity": 9700.03,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -784,7 +784,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 706.82,
+     "last": 704.17,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -797,7 +797,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 332.84,
+     "last": 334.67,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1306,8 +1306,8 @@
     "atr": 2.3964,
     "high": 92.69999694824219,
     "done": false,
-    "last": 92.58,
-    "distPct": -0.13,
+    "last": 92.5,
+    "distPct": -0.22,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1318,8 +1318,8 @@
     "atr": 4.4186,
     "high": 198.72999572753906,
     "done": false,
-    "last": 198.15,
-    "distPct": -0.29,
+    "last": 197.55,
+    "distPct": -0.59,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1336,10 +1336,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 0.16,
+  "spyChangePct": 0.23,
   "windowEnd": "2026-12-18T10:35:00-05:00"
  },
- "publishedAt": 1797605173.6378286,
+ "publishedAt": 1797605462.360498,
  "bars": {
   "2026-11-04:V": [
    [
@@ -11567,6 +11567,10 @@
    [
     1797604800,
     618.4
+   ],
+   [
+    1797605100,
+    620.49
    ]
   ],
   "D:GE": [
@@ -12287,9 +12291,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-18T09:46:13-05:00",
+  "at": "2026-12-18T09:51:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 98,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
