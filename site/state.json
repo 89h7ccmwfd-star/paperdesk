@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-18T11:21:01-05:00",
+ "updatedAt": "2026-12-18T11:26:01-05:00",
  "status": "Markt offen. In Play heute: WFC, DE, SCHW, CVX, XOM.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4844.92,
-   "equity": 9858.12,
+   "equity": 9854.84,
    "realizedPnl": -203.92,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:12-05:00",
      "source": "Yahoo 5m",
-     "last": 626.65,
+     "last": 626.24,
      "strategy": "inplay-1"
     }
    ],
@@ -771,7 +771,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9775.07,
+   "equity": 9783.2,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -784,7 +784,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 717.83,
+     "last": 718.55,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -797,7 +797,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 336.03,
+     "last": 336.38,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1336,10 +1336,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": 1.16,
+  "spyChangePct": 1.23,
   "windowEnd": "2026-12-18T10:35:00-05:00"
  },
- "publishedAt": 1797607261.6879964,
+ "publishedAt": 1797611161.1497433,
  "bars": {
   "2026-11-04:V": [
    [
@@ -11634,7 +11634,7 @@
    ],
    [
     1797609900,
-    626.25
+    626.59
    ],
    [
     1797610200,
@@ -11642,7 +11642,11 @@
    ],
    [
     1797610500,
-    626.65
+    626.03
+   ],
+   [
+    1797610800,
+    626.24
    ]
   ],
   "D:GE": [
@@ -12363,7 +12367,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-18T11:21:01-05:00",
+  "at": "2026-12-18T11:26:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
