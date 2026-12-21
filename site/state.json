@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-21T09:30:35-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-21T09:36:19-05:00",
+ "status": "Markt offen. In Play heute: CRWD, GOOGL, PLTR, GM, MSFT.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9804.59,
+   "equity": 9894.22,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 712.46,
+     "last": 715.03,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 339.43,
+     "last": 344.72,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1268,75 +1268,75 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "scanned": 98,
-  "matches": 15,
+  "matches": 8,
   "symbols": [
    {
-    "symbol": "WFC",
-    "rv": 9.56,
-    "gap": 0.0085,
-    "atr": 2.0835,
-    "high": 78.04000091552734,
-    "done": true,
-    "last": 78.08,
-    "distPct": 0.05,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+    "symbol": "CRWD",
+    "rv": 2.66,
+    "gap": 0.0076,
+    "atr": 16.3024,
+    "high": 259.70001220703125,
+    "done": false,
+    "last": 259.5,
+    "distPct": -0.08,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "DE",
-    "rv": 9.06,
-    "gap": 0.0033,
-    "atr": 18.3431,
-    "high": 618.1199951171875,
-    "done": true,
-    "last": 618.4,
-    "distPct": 0.05,
-    "status": "gekauft",
-    "why": "Gekauft zu 618.77"
+    "symbol": "GOOGL",
+    "rv": 1.7,
+    "gap": 0.042,
+    "atr": 8.5026,
+    "high": 296.69000244140625,
+    "done": false,
+    "last": 295.99,
+    "distPct": -0.24,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "SCHW",
-    "rv": 7.92,
-    "gap": 0.004,
-    "atr": 2.3964,
-    "high": 92.69999694824219,
-    "done": true,
-    "last": 92.73,
-    "distPct": 0.03,
-    "status": "aussortiert",
-    "why": "zu wenig virtuelles Geld"
+    "symbol": "PLTR",
+    "rv": 1.55,
+    "gap": 0.0104,
+    "atr": 8.5249,
+    "high": 208.58999633789062,
+    "done": false,
+    "last": 208.48,
+    "distPct": -0.05,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "CVX",
-    "rv": 7.89,
-    "gap": 0.0082,
-    "atr": 4.4186,
-    "high": 198.72999572753906,
-    "done": true,
-    "last": 198.93,
-    "distPct": 0.1,
-    "status": "aussortiert",
-    "why": "zu wenig virtuelles Geld"
+    "symbol": "GM",
+    "rv": 1.42,
+    "gap": 0.0172,
+    "atr": 2.879,
+    "high": 87.77999877929688,
+    "done": false,
+    "last": 86.98,
+    "distPct": -0.91,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
    {
-    "symbol": "XOM",
-    "rv": 7.69,
-    "gap": 0.0108,
-    "atr": 3.586,
-    "high": 152.07000732421875,
-    "done": true,
-    "last": 152.12,
-    "distPct": 0.03,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+    "symbol": "MSFT",
+    "rv": 1.32,
+    "gap": 0.017,
+    "atr": 15.071,
+    "high": 464.6600036621094,
+    "done": false,
+    "last": 462.37,
+    "distPct": -0.49,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 1.3,
-  "windowEnd": "2026-12-18T10:35:00-05:00"
+  "spyChangePct": 0.18,
+  "windowEnd": "2026-12-21T10:35:00-05:00"
  },
- "publishedAt": 1797863435.6188939,
+ "publishedAt": 1797863779.4642162,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12374,9 +12374,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-21T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet CRWD, GOOGL, PLTR, GM, MSFT. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-21T10:35:00-05:00",
   "windowEnd": "2026-12-21T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -12580,11 +12580,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-21T09:30:35-05:00",
+  "at": "2026-12-21T09:36:19-05:00",
   "source": "Yahoo chart v8",
-  "requests": 5,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 208,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
