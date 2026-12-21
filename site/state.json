@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-21T10:11:02-05:00",
+ "updatedAt": "2026-12-21T10:16:01-05:00",
  "status": "Markt offen. In Play heute: CRWD, GOOGL, PLTR, GM, MSFT.",
  "accounts": {
   "day": {
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9900.54,
+   "equity": 9913.85,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 712.26,
+     "last": 715.4,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 345.88,
+     "last": 345.93,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1279,8 +1279,8 @@
     "atr": 16.3024,
     "high": 259.70001220703125,
     "done": false,
-    "last": 250.99,
-    "distPct": -3.35,
+    "last": 252.43,
+    "distPct": -2.8,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1291,8 +1291,8 @@
     "atr": 8.5026,
     "high": 296.69000244140625,
     "done": false,
-    "last": 293.45,
-    "distPct": -1.09,
+    "last": 294.67,
+    "distPct": -0.68,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1327,16 +1327,16 @@
     "atr": 15.071,
     "high": 464.6600036621094,
     "done": false,
-    "last": 463.55,
-    "distPct": -0.24,
+    "last": 463.89,
+    "distPct": -0.17,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.34,
+  "spyChangePct": -0.1,
   "windowEnd": "2026-12-21T10:35:00-05:00"
  },
- "publishedAt": 1797865862.0327795,
+ "publishedAt": 1797866161.5008705,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12580,7 +12580,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-21T10:11:02-05:00",
+  "at": "2026-12-21T10:16:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
