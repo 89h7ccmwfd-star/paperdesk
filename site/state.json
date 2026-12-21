@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-21T15:16:01-05:00",
+ "updatedAt": "2026-12-21T15:16:21-05:00",
  "status": "Markt offen. In Play heute: CRWD, GOOGL, PLTR, GM, MSFT.",
  "accounts": {
   "day": {
@@ -12580,7 +12580,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-21T15:16:01-05:00",
+  "at": "2026-12-21T15:16:21-05:00",
   "source": "Yahoo chart v8",
   "requests": 6,
   "failed": 0,
