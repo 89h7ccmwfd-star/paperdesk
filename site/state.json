@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-21T10:26:01-05:00",
+ "updatedAt": "2026-12-21T10:31:01-05:00",
  "status": "Markt offen. In Play heute: CRWD, GOOGL, PLTR, GM, MSFT.",
  "accounts": {
   "day": {
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9936.66,
+   "equity": 9947.65,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 717.09,
+     "last": 719.65,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 347.0,
+     "last": 347.05,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1279,8 +1279,8 @@
     "atr": 16.3024,
     "high": 259.70001220703125,
     "done": false,
-    "last": 251.04,
-    "distPct": -3.33,
+    "last": 251.74,
+    "distPct": -3.07,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1291,8 +1291,8 @@
     "atr": 8.5026,
     "high": 296.69000244140625,
     "done": false,
-    "last": 295.02,
-    "distPct": -0.56,
+    "last": 295.5,
+    "distPct": -0.4,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1333,10 +1333,10 @@
     "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    }
   ],
-  "spyChangePct": -0.08,
+  "spyChangePct": -0.1,
   "windowEnd": "2026-12-21T10:35:00-05:00"
  },
- "publishedAt": 1797866761.2255182,
+ "publishedAt": 1797867061.6239872,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12580,7 +12580,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-21T10:26:01-05:00",
+  "at": "2026-12-21T10:31:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
