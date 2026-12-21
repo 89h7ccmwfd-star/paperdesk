@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-21T15:56:01-05:00",
+ "updatedAt": "2026-12-21T16:56:44-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -14008,28 +14008,28 @@
   }
  ],
  "review": {
-  "at": "2026-11-18T23:19:42-05:00",
-  "text": "Nur 4 geschlossene Daytrades (3 Gewinne, 1 Verlust, +282 USD, Schnitt 0,99 R); das ist statistisch noch nichts wert, das Konfidenzintervall reicht klar ins Negative. Heute wurden SCHW und TGT aussortiert, weil SPY unter der Eroeffnung lag; das Marktfilter-Muster wiederholt sich, verpasste Ausbrueche wurden nicht erkannt. Der XOM-Swing-Trade zaehlt nicht. Keinen Parameter geaendert: Zu wenige Daten (unter 40) sind keine Verbesserung.",
+  "at": "2026-12-21T16:56:44-05:00",
+  "text": "Heute kein Daytrade: PLTR, GM und MSFT brachen aus, aber SPY lag unter der Eröffnung; CRWD und GOOGL ohne Ausbruch. Keine Datenfehler, keine Meldung über verspätete Läufe. Live mit In-Play-Regel: 28 Trades, 28,6 % Treffer, Schnitt -0,19 R, -196 USD. Rückblick: 45 Trades, 37,8 %, +0,29 R. Live liegt klar darunter, das Konfidenzintervall schließt null aber ein. Auffällig seit 1.12.: achtmal fehlte virtuelles Geld für ein weiteres Signal. Swing: TMO und GE offen, beide im Plus; die XOM-Fehlbuchung zählt nicht. Kein Parameter geändert: 28 statt nötiger 40 Trades, zu wenige Daten sind keine Verbesserung. Keine Prognose, keine Anlageberatung.",
   "stats": {
    "day": {
-    "closed": 4,
-    "wins": 3,
-    "losses": 1,
-    "winRate": 0.75,
-    "avgWin": 115.01,
-    "avgLoss": -62.97,
-    "pnl": 282.07,
-    "equity": 10282.07
+    "closed": 29,
+    "wins": 9,
+    "losses": 20,
+    "winRate": 0.31,
+    "avgWin": 93.75,
+    "avgLoss": -50.36,
+    "pnl": -163.36,
+    "equity": 9836.64
    },
    "swing": {
-    "closed": 1,
+    "closed": 3,
     "wins": 0,
-    "losses": 1,
+    "losses": 3,
     "winRate": 0.0,
     "avgWin": null,
-    "avgLoss": -50.11,
-    "pnl": -50.11,
-    "equity": 9950.56
+    "avgLoss": -109.54,
+    "pnl": -328.62,
+    "equity": 9986.21
    }
   },
   "config": {
