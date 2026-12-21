@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-21T09:41:01-05:00",
+ "updatedAt": "2026-12-21T09:46:01-05:00",
  "status": "Markt offen. In Play heute: CRWD, GOOGL, PLTR, GM, MSFT.",
  "accounts": {
   "day": {
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9905.58,
+   "equity": 9899.28,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 714.87,
+     "last": 714.72,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 345.52,
+     "last": 345.14,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1279,8 +1279,8 @@
     "atr": 16.3024,
     "high": 259.70001220703125,
     "done": false,
-    "last": 257.02,
-    "distPct": -1.03,
+    "last": 256.6,
+    "distPct": -1.2,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1291,8 +1291,8 @@
     "atr": 8.5026,
     "high": 296.69000244140625,
     "done": false,
-    "last": 294.17,
-    "distPct": -0.85,
+    "last": 294.51,
+    "distPct": -0.73,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1315,8 +1315,8 @@
     "atr": 2.879,
     "high": 87.77999877929688,
     "done": false,
-    "last": 87.54,
-    "distPct": -0.28,
+    "last": 86.96,
+    "distPct": -0.93,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1327,16 +1327,16 @@
     "atr": 15.071,
     "high": 464.6600036621094,
     "done": false,
-    "last": 460.43,
-    "distPct": -0.91,
+    "last": 461.73,
+    "distPct": -0.63,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.12,
+  "spyChangePct": -0.14,
   "windowEnd": "2026-12-21T10:35:00-05:00"
  },
- "publishedAt": 1797864061.9666967,
+ "publishedAt": 1797864361.4354162,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12580,9 +12580,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-21T09:41:01-05:00",
+  "at": "2026-12-21T09:46:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 11,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
