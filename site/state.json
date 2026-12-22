@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-22T10:31:01-05:00",
+ "updatedAt": "2026-12-22T10:36:01-05:00",
  "status": "Markt offen. In Play heute: GILD, NFLX.",
  "accounts": {
   "day": {
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9966.1,
+   "equity": 9951.39,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 718.15,
+     "last": 716.16,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 348.68,
+     "last": 348.23,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -906,18 +906,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-12-01T10:36:01-05:00",
-   "symbol": "COIN",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 1.39x, Gap 6.9%, Ausbruch ueber 112.95, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 53%, Schnitt -0.134R, Seed 19. News: 19 Meldungen, keine schwere."
-  },
-  {
-   "timestamp": "2026-12-02T09:41:00-05:00",
-   "symbol": "AXP",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-12-02T09:46:01-05:00",
    "symbol": "REGN",
@@ -1265,6 +1253,18 @@
    "symbol": "GOOGL",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-22T10:36:00-05:00",
+   "symbol": "GILD",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-22T10:36:00-05:00",
+   "symbol": "NFLX",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -1278,11 +1278,11 @@
     "gap": 0.032,
     "atr": 3.9573,
     "high": 162.9600067138672,
-    "done": false,
-    "last": 160.26,
-    "distPct": -1.66,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 160.62,
+    "distPct": -1.44,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "NFLX",
@@ -1290,17 +1290,17 @@
     "gap": 0.0052,
     "atr": 2.0143,
     "high": 64.23999786376953,
-    "done": false,
-    "last": 63.78,
-    "distPct": -0.72,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 63.71,
+    "distPct": -0.83,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.04,
+  "spyChangePct": -0.13,
   "windowEnd": "2026-12-22T10:35:00-05:00"
  },
- "publishedAt": 1797953461.558448,
+ "publishedAt": 1797953761.22507,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12350,9 +12350,9 @@
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet GILD, NFLX. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-22T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-22T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -12556,7 +12556,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-22T10:31:01-05:00",
+  "at": "2026-12-22T10:36:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
