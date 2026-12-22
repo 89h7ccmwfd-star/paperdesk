@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-22T15:16:02-05:00",
+ "updatedAt": "2026-12-22T15:16:36-05:00",
  "status": "Markt offen. In Play heute: GILD, NFLX.",
  "accounts": {
   "day": {
@@ -12556,7 +12556,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-22T15:16:02-05:00",
+  "at": "2026-12-22T15:16:36-05:00",
   "source": "Yahoo chart v8",
   "requests": 6,
   "failed": 0,
