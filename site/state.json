@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-22T15:26:01-05:00",
- "status": "Markt offen. In Play heute: GILD, NFLX.",
+ "updatedAt": "2026-12-22T15:31:01-05:00",
+ "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9932.67,
+   "equity": 9937.88,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 717.03,
+     "last": 717.02,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 346.75,
+     "last": 347.1,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -12556,9 +12556,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-22T15:26:01-05:00",
+  "at": "2026-12-22T15:31:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 6,
+  "requests": 5,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
