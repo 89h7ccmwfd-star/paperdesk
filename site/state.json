@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-22T09:46:01-05:00",
+ "updatedAt": "2026-12-22T09:51:01-05:00",
  "status": "Markt offen. In Play heute: GILD, NFLX.",
  "accounts": {
   "day": {
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 9969.72,
+   "equity": 9961.02,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 722.73,
+     "last": 720.63,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 347.7,
+     "last": 347.68,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1279,8 +1279,8 @@
     "atr": 3.9573,
     "high": 162.9600067138672,
     "done": false,
-    "last": 162.15,
-    "distPct": -0.5,
+    "last": 161.84,
+    "distPct": -0.69,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1291,16 +1291,16 @@
     "atr": 2.0143,
     "high": 64.23999786376953,
     "done": false,
-    "last": 63.57,
-    "distPct": -1.04,
+    "last": 63.53,
+    "distPct": -1.11,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.13,
+  "spyChangePct": -0.22,
   "windowEnd": "2026-12-22T10:35:00-05:00"
  },
- "publishedAt": 1797950761.8523,
+ "publishedAt": 1797951061.970576,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12556,7 +12556,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-22T09:46:01-05:00",
+  "at": "2026-12-22T09:51:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
