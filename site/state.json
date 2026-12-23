@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T12:51:02-05:00",
+ "updatedAt": "2026-12-23T12:56:01-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 133.73,
-   "equity": 9850.15,
+   "equity": 9844.63,
    "realizedPnl": -163.36,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 673.22,
+     "last": 672.96,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:31:01-05:00",
      "source": "Yahoo 5m",
-     "last": 135.24,
+     "last": 135.14,
      "strategy": "inplay-1"
     }
    ],
@@ -825,7 +825,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10054.68,
+   "equity": 10057.3,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -838,7 +838,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 720.12,
+     "last": 720.25,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -851,7 +851,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 354.06,
+     "last": 354.2,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1354,7 +1354,7 @@
     "why": "Gekauft zu 673.7"
    }
   ],
-  "spyChangePct": 0.45,
+  "spyChangePct": 0.4,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
  "publishedAt": 1798047361.7417684,
@@ -12230,7 +12230,7 @@
    ],
    [
     1798047300,
-    673.33
+    673.35
    ],
    [
     1798047600,
@@ -12239,6 +12239,10 @@
    [
     1798047900,
     673.22
+   ],
+   [
+    1798048200,
+    672.96
    ]
   ],
   "2026-12-23:DIS": [
@@ -12401,6 +12405,10 @@
    [
     1798047900,
     135.24
+   ],
+   [
+    1798048200,
+    135.14
    ]
   ]
  },
@@ -12611,7 +12619,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T12:51:02-05:00",
+  "at": "2026-12-23T12:56:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
