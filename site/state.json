@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T10:26:01-05:00",
+ "updatedAt": "2026-12-23T10:31:02-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 5119.74,
-   "equity": 9829.9,
+   "cash": 133.73,
+   "equity": 9829.11,
    "realizedPnl": -163.36,
    "positions": [
     {
@@ -19,7 +19,20 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 672.88,
+     "last": 672.91,
+     "strategy": "inplay-1"
+    },
+    {
+     "symbol": "DIS",
+     "side": "Long",
+     "qty": 37,
+     "entry": 134.73,
+     "stop": 134.07,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-23T10:31:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 134.73,
      "strategy": "inplay-1"
     }
    ],
@@ -791,13 +804,28 @@
      "reason": "In Play: Volumen 1.04x, Gap 0.3%, Ausbruch ueber 673.17, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 57%, Schnitt 0.042R, Seed 19. News: 14 Meldungen, keine schwere.",
      "trigger": 673.17,
      "strategy": "inplay-1"
+    },
+    {
+     "timestamp": "2026-12-23T10:31:01-05:00",
+     "action": "BUY",
+     "symbol": "DIS",
+     "qty": 37,
+     "price": 134.73,
+     "stop": 134.07,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 24.42,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.05x, Gap 0.9%, Ausbruch ueber 134.6, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 49%, Schnitt 0.277R, Seed 19. News: 9 Meldungen, keine schwere.",
+     "trigger": 134.6,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10001.79,
+   "equity": 10012.5,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -810,7 +838,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 717.66,
+     "last": 719.1,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -823,7 +851,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 351.19,
+     "last": 351.52,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -935,12 +963,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-12-02T09:51:02-05:00",
-   "symbol": "LLY",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 2.25x, Gap 0.9%, Ausbruch ueber 1417.54, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 70%, Schnitt -0.255R, Seed 19. News: 15 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-12-02T09:51:02-05:00",
    "symbol": "AMGN",
@@ -1294,6 +1316,12 @@
    "symbol": "MA",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.04x, Gap 0.3%, Ausbruch ueber 673.17, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 57%, Schnitt 0.042R, Seed 19. News: 14 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-23T10:31:01-05:00",
+   "symbol": "DIS",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.05x, Gap 0.9%, Ausbruch ueber 134.6, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 49%, Schnitt 0.277R, Seed 19. News: 9 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1307,11 +1335,11 @@
     "gap": 0.0092,
     "atr": 2.6167,
     "high": 134.60000610351562,
-    "done": false,
-    "last": 134.42,
-    "distPct": -0.13,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 134.65,
+    "distPct": 0.03,
+    "status": "gekauft",
+    "why": "Gekauft zu 134.73"
    },
    {
     "symbol": "MA",
@@ -1326,325 +1354,11 @@
     "why": "Gekauft zu 673.7"
    }
   ],
-  "spyChangePct": 0.01,
+  "spyChangePct": 0.07,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
- "publishedAt": 1798039561.9472613,
+ "publishedAt": 1798039862.1049085,
  "bars": {
-  "2026-11-04:V": [
-   [
-    1793802600,
-    427.28
-   ],
-   [
-    1793802900,
-    425.78
-   ],
-   [
-    1793803200,
-    426.67
-   ],
-   [
-    1793803500,
-    427.01
-   ],
-   [
-    1793803800,
-    427.17
-   ],
-   [
-    1793804100,
-    426.84
-   ],
-   [
-    1793804400,
-    428.2
-   ],
-   [
-    1793804700,
-    427.25
-   ],
-   [
-    1793805000,
-    427.48
-   ],
-   [
-    1793805300,
-    427.78
-   ],
-   [
-    1793805600,
-    427.69
-   ],
-   [
-    1793805900,
-    428.19
-   ],
-   [
-    1793806200,
-    428.8
-   ],
-   [
-    1793806500,
-    429.29
-   ],
-   [
-    1793806800,
-    431.08
-   ],
-   [
-    1793807100,
-    430.89
-   ],
-   [
-    1793807400,
-    431.1
-   ],
-   [
-    1793807700,
-    431.78
-   ],
-   [
-    1793808000,
-    431.54
-   ],
-   [
-    1793808300,
-    431.8
-   ],
-   [
-    1793808600,
-    432.27
-   ],
-   [
-    1793808900,
-    432.52
-   ],
-   [
-    1793809200,
-    432.51
-   ],
-   [
-    1793809500,
-    432.67
-   ],
-   [
-    1793809800,
-    432.96
-   ],
-   [
-    1793810100,
-    433.89
-   ],
-   [
-    1793810400,
-    434.27
-   ],
-   [
-    1793810700,
-    434.68
-   ],
-   [
-    1793811000,
-    433.85
-   ],
-   [
-    1793811300,
-    433.35
-   ],
-   [
-    1793811600,
-    433.26
-   ],
-   [
-    1793811900,
-    433.25
-   ],
-   [
-    1793812200,
-    432.47
-   ],
-   [
-    1793812500,
-    432.25
-   ],
-   [
-    1793812800,
-    431.93
-   ],
-   [
-    1793813100,
-    431.53
-   ],
-   [
-    1793813400,
-    431.22
-   ],
-   [
-    1793813700,
-    431.41
-   ],
-   [
-    1793814000,
-    431.46
-   ],
-   [
-    1793814300,
-    431.77
-   ],
-   [
-    1793814600,
-    431.67
-   ],
-   [
-    1793814900,
-    431.95
-   ],
-   [
-    1793815200,
-    432.5
-   ],
-   [
-    1793815500,
-    432.54
-   ],
-   [
-    1793815800,
-    432.71
-   ],
-   [
-    1793816100,
-    432.61
-   ],
-   [
-    1793816400,
-    432.34
-   ],
-   [
-    1793816700,
-    432.21
-   ],
-   [
-    1793817000,
-    432.56
-   ],
-   [
-    1793817300,
-    433.05
-   ],
-   [
-    1793817600,
-    433.13
-   ],
-   [
-    1793817900,
-    433.27
-   ],
-   [
-    1793818200,
-    433.38
-   ],
-   [
-    1793818500,
-    433.56
-   ],
-   [
-    1793818800,
-    433.96
-   ],
-   [
-    1793819100,
-    434.28
-   ],
-   [
-    1793819400,
-    434.34
-   ],
-   [
-    1793819700,
-    434.32
-   ],
-   [
-    1793820000,
-    434.44
-   ],
-   [
-    1793820300,
-    434.04
-   ],
-   [
-    1793820600,
-    433.92
-   ],
-   [
-    1793820900,
-    434.12
-   ],
-   [
-    1793821200,
-    434.11
-   ],
-   [
-    1793821500,
-    433.79
-   ],
-   [
-    1793821800,
-    433.52
-   ],
-   [
-    1793822100,
-    433.74
-   ],
-   [
-    1793822400,
-    434.08
-   ],
-   [
-    1793822700,
-    434.42
-   ],
-   [
-    1793823000,
-    434.22
-   ],
-   [
-    1793823300,
-    434.1
-   ],
-   [
-    1793823600,
-    434.08
-   ],
-   [
-    1793823900,
-    434.61
-   ],
-   [
-    1793824200,
-    435.46
-   ],
-   [
-    1793824500,
-    435.86
-   ],
-   [
-    1793824800,
-    435.55
-   ],
-   [
-    1793825100,
-    434.87
-   ],
-   [
-    1793825400,
-    435.19
-   ],
-   [
-    1793825700,
-    436.66
-   ]
-  ],
   "D:XOM": [
    [
     1781789400,
@@ -12409,15 +12123,69 @@
    [
     1798039200,
     672.88
+   ],
+   [
+    1798039500,
+    672.91
+   ]
+  ],
+  "2026-12-23:DIS": [
+   [
+    1798036200,
+    133.86
+   ],
+   [
+    1798036500,
+    133.96
+   ],
+   [
+    1798036800,
+    134.41
+   ],
+   [
+    1798037100,
+    134.19
+   ],
+   [
+    1798037400,
+    134.24
+   ],
+   [
+    1798037700,
+    134.28
+   ],
+   [
+    1798038000,
+    134.32
+   ],
+   [
+    1798038300,
+    134.41
+   ],
+   [
+    1798038600,
+    134.2
+   ],
+   [
+    1798038900,
+    134.46
+   ],
+   [
+    1798039200,
+    134.42
+   ],
+   [
+    1798039500,
+    134.65
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet DIS. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-23T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-23T15:55:00-05:00",
   "windowEnd": "2026-12-23T10:35:00-05:00",
-  "dayBuys": 1,
+  "dayBuys": 2,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -12619,9 +12387,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T10:26:01-05:00",
+  "at": "2026-12-23T10:31:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 9,
+  "requests": 11,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -14067,6 +13835,29 @@
    },
    "id": "1798038061-MA-72",
    "createdAt": "2026-12-23T10:01:01-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "DIS",
+   "type": "market",
+   "signalAt": "2026-12-23T10:30:00-05:00",
+   "refPrice": 134.645,
+   "requestedQty": 37,
+   "executedAt": "2026-12-23T10:31:01-05:00",
+   "filledQty": 37,
+   "fillPrice": 134.73,
+   "costPerShare": 0.085,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 134.07,
+    "plannedRisk": 24.42
+   },
+   "id": "1798039861-DIS-73",
+   "createdAt": "2026-12-23T10:31:01-05:00"
   }
  ],
  "review": {
