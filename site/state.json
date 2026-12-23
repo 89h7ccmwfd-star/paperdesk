@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T12:16:02-05:00",
+ "updatedAt": "2026-12-23T12:21:01-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 133.73,
-   "equity": 9852.36,
+   "equity": 9851.4,
    "realizedPnl": -163.36,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 673.06,
+     "last": 673.24,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:31:01-05:00",
      "source": "Yahoo 5m",
-     "last": 135.33,
+     "last": 135.27,
      "strategy": "inplay-1"
     }
    ],
@@ -825,7 +825,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10027.38,
+   "equity": 10034.1,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -838,7 +838,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 718.62,
+     "last": 718.95,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -851,7 +851,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 352.64,
+     "last": 353.0,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1354,7 +1354,7 @@
     "why": "Gekauft zu 673.7"
    }
   ],
-  "spyChangePct": 0.24,
+  "spyChangePct": 0.22,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
  "publishedAt": 1798043761.2537346,
@@ -12211,6 +12211,10 @@
    [
     1798045800,
     673.06
+   ],
+   [
+    1798046100,
+    673.24
    ]
   ],
   "2026-12-23:DIS": [
@@ -12345,6 +12349,10 @@
    [
     1798045800,
     135.33
+   ],
+   [
+    1798046100,
+    135.27
    ]
   ]
  },
@@ -12555,7 +12563,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T12:16:02-05:00",
+  "at": "2026-12-23T12:21:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
