@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T09:36:25-05:00",
+ "updatedAt": "2026-12-23T09:41:01-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
@@ -768,7 +768,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10007.86,
+   "equity": 9991.38,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +781,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 723.64,
+     "last": 721.32,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +794,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 350.0,
+     "last": 349.52,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1279,8 +1279,8 @@
     "atr": 2.6167,
     "high": 134.60000610351562,
     "done": false,
-    "last": 133.86,
-    "distPct": -0.55,
+    "last": 133.96,
+    "distPct": -0.48,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1291,16 +1291,16 @@
     "atr": 12.1422,
     "high": 673.1699829101562,
     "done": false,
-    "last": 672.49,
-    "distPct": -0.1,
+    "last": 672.45,
+    "distPct": -0.11,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": 0.0,
+  "spyChangePct": 0.05,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
- "publishedAt": 1798036585.8262396,
+ "publishedAt": 1798036861.321574,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12544,13 +12544,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T09:36:25-05:00",
+  "at": "2026-12-23T09:41:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 205,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 8,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
