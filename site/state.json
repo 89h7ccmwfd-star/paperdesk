@@ -1,14 +1,28 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T09:56:01-05:00",
+ "updatedAt": "2026-12-23T10:01:02-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
-   "cash": 9836.64,
-   "equity": 9836.64,
+   "cash": 5119.74,
+   "equity": 9835.64,
    "realizedPnl": -163.36,
-   "positions": [],
+   "positions": [
+    {
+     "symbol": "MA",
+     "side": "Long",
+     "qty": 7,
+     "entry": 673.7,
+     "stop": 670.66,
+     "target": null,
+     "entryFee": 1.0,
+     "openedAt": "2026-12-23T10:01:01-05:00",
+     "source": "Yahoo 5m",
+     "last": 673.7,
+     "strategy": "inplay-1"
+    }
+   ],
    "journal": [
     {
      "timestamp": "2026-11-04T11:40:38-05:00",
@@ -762,13 +776,28 @@
      "pnl": 40.56,
      "source": "Yahoo 5m",
      "reason": "Flat by, Tagesschluss"
+    },
+    {
+     "timestamp": "2026-12-23T10:01:01-05:00",
+     "action": "BUY",
+     "symbol": "MA",
+     "qty": 7,
+     "price": 673.7,
+     "stop": 670.66,
+     "target": null,
+     "fee": 1.0,
+     "plannedRisk": 21.28,
+     "source": "Yahoo 5m",
+     "reason": "In Play: Volumen 1.04x, Gap 0.3%, Ausbruch ueber 673.17, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 57%, Schnitt 0.042R, Seed 19. News: 14 Meldungen, keine schwere.",
+     "trigger": 673.17,
+     "strategy": "inplay-1"
     }
    ]
   },
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10004.48,
+   "equity": 10006.56,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -781,7 +810,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 719.57,
+     "last": 717.84,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -794,7 +823,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 350.86,
+     "last": 351.46,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -906,12 +935,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-12-02T09:46:01-05:00",
-   "symbol": "REGN",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 5.81x, Gap 1.2%, Ausbruch ueber 1007.0, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 67%, Schnitt -0.065R, Seed 19. News: 2 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-12-02T09:51:02-05:00",
    "symbol": "LLY",
@@ -1265,6 +1288,12 @@
    "symbol": "NFLX",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-23T10:01:01-05:00",
+   "symbol": "MA",
+   "outcome": "gekauft",
+   "detail": "In Play: Volumen 1.04x, Gap 0.3%, Ausbruch ueber 673.17, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 57%, Schnitt 0.042R, Seed 19. News: 14 Meldungen, keine schwere."
   }
  ],
  "inPlay": {
@@ -1279,8 +1308,8 @@
     "atr": 2.6167,
     "high": 134.60000610351562,
     "done": false,
-    "last": 134.24,
-    "distPct": -0.27,
+    "last": 134.27,
+    "distPct": -0.24,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1290,17 +1319,17 @@
     "gap": 0.0033,
     "atr": 12.1422,
     "high": 673.1699829101562,
-    "done": false,
-    "last": 672.91,
-    "distPct": -0.04,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 673.3,
+    "distPct": 0.02,
+    "status": "gekauft",
+    "why": "Gekauft zu 673.7"
    }
   ],
-  "spyChangePct": 0.26,
+  "spyChangePct": 0.36,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
- "publishedAt": 1798037761.8139067,
+ "publishedAt": 1798038062.2922423,
  "bars": {
   "2026-11-04:V": [
    [
@@ -12335,14 +12364,40 @@
     1797863400,
     349.22
    ]
+  ],
+  "2026-12-23:MA": [
+   [
+    1798036200,
+    672.49
+   ],
+   [
+    1798036500,
+    672.45
+   ],
+   [
+    1798036800,
+    671.94
+   ],
+   [
+    1798037100,
+    671.98
+   ],
+   [
+    1798037400,
+    672.91
+   ],
+   [
+    1798037700,
+    673.3
+   ]
   ]
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet DIS, MA. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet DIS. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-23T10:35:00-05:00",
   "windowEnd": "2026-12-23T10:35:00-05:00",
-  "dayBuys": 0,
+  "dayBuys": 1,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -12544,9 +12599,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T09:56:01-05:00",
+  "at": "2026-12-23T10:01:02-05:00",
   "source": "Yahoo chart v8",
-  "requests": 8,
+  "requests": 10,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
@@ -13969,6 +14024,29 @@
    "reason": "Flat by, Tagesschluss",
    "id": "1797627360-DE-71",
    "createdAt": "2026-12-18T15:56:00-05:00"
+  },
+  {
+   "account": "day",
+   "strategy": "inplay-1",
+   "side": "BUY",
+   "symbol": "MA",
+   "type": "market",
+   "signalAt": "2026-12-23T10:00:00-05:00",
+   "refPrice": 673.3,
+   "requestedQty": 7,
+   "executedAt": "2026-12-23T10:01:01-05:00",
+   "filledQty": 7,
+   "fillPrice": 673.7,
+   "costPerShare": 0.4,
+   "fee": 1.0,
+   "status": "filled",
+   "reason": "Ausbruch",
+   "risk": {
+    "stop": 670.66,
+    "plannedRisk": 21.28
+   },
+   "id": "1798038061-MA-72",
+   "createdAt": "2026-12-23T10:01:01-05:00"
   }
  ],
  "review": {
