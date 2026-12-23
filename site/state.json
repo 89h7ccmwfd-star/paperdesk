@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T14:21:02-05:00",
+ "updatedAt": "2026-12-23T14:26:01-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 133.73,
-   "equity": 9841.58,
+   "equity": 9837.95,
    "realizedPnl": -163.36,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 673.74,
+     "last": 673.75,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:31:01-05:00",
      "source": "Yahoo 5m",
-     "last": 134.91,
+     "last": 134.81,
      "strategy": "inplay-1"
     }
    ],
@@ -825,7 +825,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10066.82,
+   "equity": 10069.02,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -838,7 +838,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 720.83,
+     "last": 721.08,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -851,7 +851,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 354.68,
+     "last": 354.76,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1354,7 +1354,7 @@
     "why": "Gekauft zu 673.7"
    }
   ],
-  "spyChangePct": 0.55,
+  "spyChangePct": 0.53,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
  "publishedAt": 1798051262.0749862,
@@ -12302,7 +12302,7 @@
    ],
    [
     1798052700,
-    674.02
+    674.05
    ],
    [
     1798053000,
@@ -12311,6 +12311,10 @@
    [
     1798053300,
     673.74
+   ],
+   [
+    1798053600,
+    673.75
    ]
   ],
   "2026-12-23:DIS": [
@@ -12536,7 +12540,7 @@
    ],
    [
     1798052700,
-    135.03
+    135.04
    ],
    [
     1798053000,
@@ -12545,6 +12549,10 @@
    [
     1798053300,
     134.91
+   ],
+   [
+    1798053600,
+    134.81
    ]
   ]
  },
@@ -12755,7 +12763,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T14:21:02-05:00",
+  "at": "2026-12-23T14:26:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
