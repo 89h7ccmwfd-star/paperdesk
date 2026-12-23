@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T15:41:02-05:00",
+ "updatedAt": "2026-12-23T15:46:02-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 133.73,
-   "equity": 9833.54,
+   "equity": 9826.55,
    "realizedPnl": -163.36,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:01:01-05:00",
      "source": "Yahoo 5m",
-     "last": 673.49,
+     "last": 673.39,
      "strategy": "inplay-1"
     },
     {
@@ -32,7 +32,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-23T10:31:01-05:00",
      "source": "Yahoo 5m",
-     "last": 134.74,
+     "last": 134.57,
      "strategy": "inplay-1"
     }
    ],
@@ -825,7 +825,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10071.9,
+   "equity": 10073.73,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -838,7 +838,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 718.05,
+     "last": 718.77,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -851,7 +851,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 355.76,
+     "last": 355.69,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1357,7 +1357,7 @@
   "spyChangePct": 0.65,
   "windowEnd": "2026-12-23T10:35:00-05:00"
  },
- "publishedAt": 1798055161.2617629,
+ "publishedAt": 1798058762.421644,
  "bars": {
   "D:XOM": [
    [
@@ -12366,7 +12366,7 @@
    ],
    [
     1798057500,
-    673.62
+    673.58
    ],
    [
     1798057800,
@@ -12375,6 +12375,10 @@
    [
     1798058100,
     673.49
+   ],
+   [
+    1798058400,
+    673.39
    ]
   ],
   "2026-12-23:DIS": [
@@ -12673,6 +12677,10 @@
    [
     1798058100,
     134.74
+   ],
+   [
+    1798058400,
+    134.57
    ]
   ]
  },
@@ -12883,7 +12891,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T15:41:02-05:00",
+  "at": "2026-12-23T15:46:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 9,
   "failed": 0,
