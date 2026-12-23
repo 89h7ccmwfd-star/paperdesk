@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-23T15:16:02-05:00",
+ "updatedAt": "2026-12-23T15:16:22-05:00",
  "status": "Markt offen. In Play heute: DIS, MA.",
  "accounts": {
   "day": {
@@ -12843,7 +12843,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-23T15:16:02-05:00",
+  "at": "2026-12-23T15:16:22-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
