@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-24T09:36:18-05:00",
+ "updatedAt": "2026-12-24T09:41:01-05:00",
  "status": "Markt offen. In Play heute: keine.",
  "accounts": {
   "day": {
@@ -820,7 +820,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 1863.3,
-   "equity": 10104.5,
+   "equity": 10124.25,
    "realizedPnl": -328.62,
    "positions": [
     {
@@ -833,7 +833,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 722.45,
+     "last": 723.6,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -846,7 +846,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-18T09:46:11-05:00",
      "source": "Yahoo 5m",
-     "last": 356.76,
+     "last": 357.77,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1324,7 +1324,7 @@
   "scanned": 98,
   "matches": 0,
   "symbols": [],
-  "spyChangePct": 0.1,
+  "spyChangePct": 0.21,
   "windowEnd": "2026-12-24T10:35:00-05:00"
  },
  "publishedAt": 1798122620.4077976,
@@ -12889,13 +12889,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-24T09:36:18-05:00",
+  "at": "2026-12-24T09:41:01-05:00",
   "source": "Yahoo chart v8",
-  "requests": 203,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 6,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
