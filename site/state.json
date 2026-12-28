@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-28T09:30:19-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-28T09:36:33-05:00",
+ "status": "Markt offen. In Play heute: keine.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -820,7 +820,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10150.78,
+   "equity": 10154.8,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -833,7 +833,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 728.27,
+     "last": 727.4,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -846,7 +846,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 476.44,
+     "last": 477.19,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1345,12 +1345,12 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "scanned": 98,
   "matches": 0,
   "symbols": [],
-  "spyChangePct": 0.48,
-  "windowEnd": "2026-12-24T10:35:00-05:00"
+  "spyChangePct": 0.02,
+  "windowEnd": "2026-12-28T10:35:00-05:00"
  },
  "publishedAt": 1798468219.4210906,
  "bars": {
@@ -13190,9 +13190,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-28T09:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-28T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -13396,11 +13396,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-28T09:30:19-05:00",
+  "at": "2026-12-28T09:36:33-05:00",
   "source": "Yahoo chart v8",
-  "requests": 6,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 204,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
