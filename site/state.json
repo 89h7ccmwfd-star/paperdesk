@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-29T15:16:01-05:00",
+ "updatedAt": "2026-12-29T15:16:17-05:00",
  "status": "Markt offen. In Play heute: keine.",
  "accounts": {
   "day": {
@@ -13412,7 +13412,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-29T15:16:01-05:00",
+  "at": "2026-12-29T15:16:17-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
