@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-30T10:31:03-05:00",
+ "updatedAt": "2026-12-30T10:36:02-05:00",
  "status": "Markt offen. In Play heute: ABT, PANW, CRWD, NET, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4843.98,
-   "equity": 9770.12,
+   "equity": 9783.69,
    "realizedPnl": -236.93,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-30T09:46:03-05:00",
      "source": "Yahoo 5m",
-     "last": 214.18,
+     "last": 214.77,
      "strategy": "inplay-1"
     }
    ],
@@ -875,7 +875,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10135.76,
+   "equity": 10142.86,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -901,7 +901,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 475.01,
+     "last": 475.72,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1038,12 +1038,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-12-03T10:36:02-05:00",
-   "symbol": "NET",
-   "outcome": "aussortiert",
-   "detail": "Kein Ausbruch in der ersten Stunde"
-  },
   {
    "timestamp": "2026-12-04T09:41:01-05:00",
    "symbol": "PFE",
@@ -1397,6 +1391,12 @@
    "symbol": "PLTR",
    "outcome": "gekauft",
    "detail": "In Play: Volumen 1.07x, Gap 0.8%, Ausbruch ueber 211.83, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 71%, Schnitt -0.033R, Seed 19. News: 16 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-30T10:36:01-05:00",
+   "symbol": "ABT",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -1410,11 +1410,11 @@
     "gap": 0.0319,
     "atr": 2.2131,
     "high": 113.16000366210938,
-    "done": false,
-    "last": 111.74,
-    "distPct": -1.25,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 111.82,
+    "distPct": -1.18,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    },
    {
     "symbol": "PANW",
@@ -1465,10 +1465,10 @@
     "why": "Gekauft zu 213.83"
    }
   ],
-  "spyChangePct": -0.16,
+  "spyChangePct": -0.27,
   "windowEnd": "2026-12-30T10:35:00-05:00"
  },
- "publishedAt": 1798644663.2153242,
+ "publishedAt": 1798644962.9189885,
  "bars": {
   "D:XOM": [
    [
@@ -12739,7 +12739,7 @@
    ],
    [
     1798643700,
-    423.6
+    423.51
    ],
    [
     1798644000,
@@ -12748,6 +12748,10 @@
    [
     1798644300,
     425.17
+   ],
+   [
+    1798644600,
+    425.42
    ]
   ],
   "2026-12-30:PLTR": [
@@ -12798,13 +12802,17 @@
    [
     1798644300,
     214.18
+   ],
+   [
+    1798644600,
+    214.77
    ]
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet ABT. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-30T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Offene Daytrades werden am Stop oder spätestens 15:55 Uhr New York verkauft.",
+  "next": "2026-12-30T15:55:00-05:00",
   "windowEnd": "2026-12-30T10:35:00-05:00",
   "dayBuys": 2,
   "maxDayTrades": 3
@@ -13008,7 +13016,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-30T10:31:03-05:00",
+  "at": "2026-12-30T10:36:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
