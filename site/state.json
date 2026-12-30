@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-30T10:56:02-05:00",
+ "updatedAt": "2026-12-30T11:01:03-05:00",
  "status": "Markt offen. In Play heute: ABT, PANW, CRWD, NET, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4843.98,
-   "equity": 9778.4,
+   "equity": 9761.38,
    "realizedPnl": -236.93,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-30T09:46:03-05:00",
      "source": "Yahoo 5m",
-     "last": 214.54,
+     "last": 213.8,
      "strategy": "inplay-1"
     }
    ],
@@ -875,7 +875,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10141.74,
+   "equity": 10141.18,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -888,7 +888,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 728.46,
+     "last": 728.52,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -901,7 +901,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 475.46,
+     "last": 475.38,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1465,7 +1465,7 @@
     "why": "Gekauft zu 213.83"
    }
   ],
-  "spyChangePct": -0.37,
+  "spyChangePct": -0.43,
   "windowEnd": "2026-12-30T10:35:00-05:00"
  },
  "publishedAt": 1798644962.9189885,
@@ -12759,7 +12759,7 @@
    ],
    [
     1798645200,
-    425.58
+    425.44
    ],
    [
     1798645500,
@@ -12768,6 +12768,10 @@
    [
     1798645800,
     426.07
+   ],
+   [
+    1798646100,
+    424.3
    ]
   ],
   "2026-12-30:PLTR": [
@@ -12838,6 +12842,10 @@
    [
     1798645800,
     214.54
+   ],
+   [
+    1798646100,
+    213.8
    ]
   ]
  },
@@ -13048,7 +13056,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-30T10:56:02-05:00",
+  "at": "2026-12-30T11:01:03-05:00",
   "source": "Yahoo chart v8",
   "requests": 10,
   "failed": 0,
