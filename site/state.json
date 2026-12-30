@@ -1,12 +1,12 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-30T10:21:03-05:00",
+ "updatedAt": "2026-12-30T10:26:02-05:00",
  "status": "Markt offen. In Play heute: ABT, PANW, CRWD, NET, PLTR.",
  "accounts": {
   "day": {
    "startingCash": 10000,
    "cash": 4843.98,
-   "equity": 9769.43,
+   "equity": 9786.91,
    "realizedPnl": -236.93,
    "positions": [
     {
@@ -19,7 +19,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-30T09:46:03-05:00",
      "source": "Yahoo 5m",
-     "last": 214.15,
+     "last": 214.91,
      "strategy": "inplay-1"
     }
    ],
@@ -875,7 +875,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10152.66,
+   "equity": 10149.4,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -888,7 +888,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 729.34,
+     "last": 729.45,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -901,7 +901,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 476.2,
+     "last": 475.83,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1411,8 +1411,8 @@
     "atr": 2.2131,
     "high": 113.16000366210938,
     "done": false,
-    "last": 111.65,
-    "distPct": -1.33,
+    "last": 111.74,
+    "distPct": -1.26,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1465,10 +1465,10 @@
     "why": "Gekauft zu 213.83"
    }
   ],
-  "spyChangePct": -0.02,
+  "spyChangePct": -0.01,
   "windowEnd": "2026-12-30T10:35:00-05:00"
  },
- "publishedAt": 1798644063.2985299,
+ "publishedAt": 1798644362.4939146,
  "bars": {
   "D:XOM": [
    [
@@ -12740,6 +12740,10 @@
    [
     1798643700,
     423.6
+   ],
+   [
+    1798644000,
+    424.49
    ]
   ],
   "2026-12-30:PLTR": [
@@ -12782,6 +12786,10 @@
    [
     1798643700,
     214.15
+   ],
+   [
+    1798644000,
+    214.91
    ]
   ]
  },
@@ -12992,7 +13000,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-30T10:21:03-05:00",
+  "at": "2026-12-30T10:26:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 11,
   "failed": 0,
