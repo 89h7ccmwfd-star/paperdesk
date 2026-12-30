@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-29T15:56:00-05:00",
+ "updatedAt": "2026-12-30T09:30:21-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -820,7 +820,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10152.64,
+   "equity": 10159.08,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -833,7 +833,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 728.31,
+     "last": 729.82,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -846,7 +846,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 476.61,
+     "last": 476.65,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1352,7 +1352,7 @@
   "spyChangePct": -0.2,
   "windowEnd": "2026-12-29T10:35:00-05:00"
  },
- "publishedAt": 1798577461.4143696,
+ "publishedAt": 1798641021.8936684,
  "bars": {
   "D:XOM": [
    [
@@ -1866,10 +1866,6 @@
   ],
   "D:AAPL": [
    [
-    1782739800,
-    281.74
-   ],
-   [
     1782826200,
     289.36
    ],
@@ -2372,6 +2368,10 @@
    [
     1798468200,
     343.76
+   ],
+   [
+    1798554600,
+    343.4
    ]
   ],
   "2026-11-09:AMAT": [
@@ -2996,10 +2996,6 @@
   ],
   "D:TMO": [
    [
-    1782739800,
-    506.42
-   ],
-   [
     1782826200,
     501.36
    ],
@@ -3502,6 +3498,10 @@
    [
     1798468200,
     727.25
+   ],
+   [
+    1798554600,
+    729.65
    ]
   ],
   "2026-11-12:AVGO": [
@@ -11566,10 +11566,6 @@
   ],
   "D:GE": [
    [
-    1782739800,
-    373.71
-   ],
-   [
     1782826200,
     373.73
    ],
@@ -12072,6 +12068,10 @@
    [
     1798468200,
     359.23
+   ],
+   [
+    1798554600,
+    354.47
    ]
   ],
   "2026-12-23:MA": [
@@ -12696,10 +12696,6 @@
   ],
   "D:AMGN": [
    [
-    1782739800,
-    360.55
-   ],
-   [
     1782826200,
     362.12
    ],
@@ -13202,14 +13198,18 @@
    [
     1798468200,
     474.83
+   ],
+   [
+    1798554600,
+    476.59
    ]
   ]
  },
  "plan": {
-  "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
-  "next": null,
-  "windowEnd": "2026-12-29T10:35:00-05:00",
+  "phase": "start",
+  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
+  "next": "2026-12-30T09:35:00-05:00",
+  "windowEnd": "2026-12-30T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
  },
@@ -13412,7 +13412,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-29T15:56:00-05:00",
+  "at": "2026-12-30T09:30:21-05:00",
   "source": "Yahoo chart v8",
   "requests": 6,
   "failed": 0,
