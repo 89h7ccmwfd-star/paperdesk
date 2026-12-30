@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-30T09:36:41-05:00",
+ "updatedAt": "2026-12-30T09:41:03-05:00",
  "status": "Markt offen. In Play heute: ABT, PANW, CRWD, NET, PLTR.",
  "accounts": {
   "day": {
@@ -820,7 +820,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10191.54,
+   "equity": 10197.42,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -833,7 +833,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 730.61,
+     "last": 731.33,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -846,7 +846,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 479.58,
+     "last": 479.88,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -983,18 +983,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-12-02T10:01:01-05:00",
-   "symbol": "PFE",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 1.37x, Gap 0.6%, Ausbruch ueber 28.82, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 64%, Schnitt -0.142R, Seed 19. News: 12 Meldungen, keine schwere."
-  },
-  {
-   "timestamp": "2026-12-03T09:41:01-05:00",
-   "symbol": "PANW",
-   "outcome": "gekauft",
-   "detail": "In Play: Volumen 4.17x, Gap 10.3%, Ausbruch ueber 461.8, SPY im Plus. Stop 0.25 ATR, kein festes Ziel. Time Machine: Stop zuerst 58%, Schnitt 0.28R, Seed 19. News: 17 Meldungen, keine schwere."
-  },
   {
    "timestamp": "2026-12-03T09:41:02-05:00",
    "symbol": "CRWD",
@@ -1342,6 +1330,18 @@
    "symbol": "AMGN",
    "outcome": "gekauft",
    "detail": "Tages-Setup reclaim_ma20, Stop am 10-Tage-Tief, Ziel 2R. News: 4 Meldungen, keine schwere."
+  },
+  {
+   "timestamp": "2026-12-30T09:41:02-05:00",
+   "symbol": "PANW",
+   "outcome": "aussortiert",
+   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
+  },
+  {
+   "timestamp": "2026-12-30T09:41:02-05:00",
+   "symbol": "CRWD",
+   "outcome": "aussortiert",
+   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
   }
  ],
  "inPlay": {
@@ -1356,8 +1356,8 @@
     "atr": 2.2131,
     "high": 113.16000366210938,
     "done": false,
-    "last": 113.07,
-    "distPct": -0.08,
+    "last": 113.05,
+    "distPct": -0.1,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1367,11 +1367,11 @@
     "gap": 0.0179,
     "atr": 21.0042,
     "high": 527.260009765625,
-    "done": false,
-    "last": 526.53,
-    "distPct": -0.14,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 529.86,
+    "distPct": 0.49,
+    "status": "aussortiert",
+    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    },
    {
     "symbol": "CRWD",
@@ -1379,11 +1379,11 @@
     "gap": 0.0337,
     "atr": 11.8877,
     "high": 275.5899963378906,
-    "done": false,
-    "last": 275.25,
-    "distPct": -0.12,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 275.74,
+    "distPct": 0.05,
+    "status": "aussortiert",
+    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
    },
    {
     "symbol": "NET",
@@ -1392,8 +1392,8 @@
     "atr": 22.837,
     "high": 416.5,
     "done": false,
-    "last": 414.65,
-    "distPct": -0.44,
+    "last": 415.4,
+    "distPct": -0.26,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    },
@@ -1404,16 +1404,16 @@
     "atr": 7.676,
     "high": 211.82989501953125,
     "done": false,
-    "last": 211.25,
-    "distPct": -0.27,
+    "last": 211.53,
+    "distPct": -0.14,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.08,
+  "spyChangePct": -0.0,
   "windowEnd": "2026-12-30T10:35:00-05:00"
  },
- "publishedAt": 1798641401.1070106,
+ "publishedAt": 1798641663.0381923,
  "bars": {
   "D:XOM": [
    [
@@ -13268,7 +13268,7 @@
  },
  "plan": {
   "phase": "fenster",
-  "text": "Beobachtet ABT, PANW, CRWD, NET, PLTR. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "text": "Beobachtet ABT, NET, PLTR. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
   "next": "2026-12-30T10:35:00-05:00",
   "windowEnd": "2026-12-30T10:35:00-05:00",
   "dayBuys": 0,
@@ -13473,13 +13473,11 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-30T09:36:41-05:00",
+  "at": "2026-12-30T09:41:03-05:00",
   "source": "Yahoo chart v8",
-  "requests": 209,
-  "failed": 1,
-  "failedSymbols": [
-   "SQ"
-  ],
+  "requests": 12,
+  "failed": 0,
+  "failedSymbols": [],
   "issues": []
  },
  "orders": [
