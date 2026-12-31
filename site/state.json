@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-30T15:56:01-05:00",
+ "updatedAt": "2026-12-31T09:30:18-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -872,7 +872,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10102.0,
+   "equity": 10100.88,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -885,7 +885,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 724.3,
+     "last": 724.67,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -898,7 +898,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 473.15,
+     "last": 472.89,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1465,7 +1465,7 @@
   "spyChangePct": -1.0,
   "windowEnd": "2026-12-30T10:35:00-05:00"
  },
- "publishedAt": 1798660862.7545161,
+ "publishedAt": 1798727418.131947,
  "bars": {
   "D:XOM": [
    [
@@ -2485,6 +2485,10 @@
    [
     1798554600,
     343.4
+   ],
+   [
+    1798641000,
+    339.98
    ]
   ],
   "D:TMO": [
@@ -2995,6 +2999,10 @@
    [
     1798554600,
     729.65
+   ],
+   [
+    1798641000,
+    724.79
    ]
   ],
   "2026-11-12:AVGO": [
@@ -11565,6 +11573,10 @@
    [
     1798554600,
     354.47
+   ],
+   [
+    1798641000,
+    351.43
    ]
   ],
   "2026-12-23:MA": [
@@ -12695,6 +12707,10 @@
    [
     1798554600,
     476.59
+   ],
+   [
+    1798641000,
+    472.89
    ]
   ],
   "2026-12-30:NET": [
@@ -13319,11 +13335,11 @@
   ]
  },
  "plan": {
-  "phase": "verwalten",
-  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
-  "next": null,
-  "windowEnd": "2026-12-30T10:35:00-05:00",
-  "dayBuys": 2,
+  "phase": "start",
+  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
+  "next": "2026-12-31T09:35:00-05:00",
+  "windowEnd": "2026-12-31T10:35:00-05:00",
+  "dayBuys": 0,
   "maxDayTrades": 3
  },
  "metrics": {
@@ -13525,9 +13541,9 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-30T15:56:01-05:00",
+  "at": "2026-12-31T09:30:18-05:00",
   "source": "Yahoo chart v8",
-  "requests": 8,
+  "requests": 6,
   "failed": 0,
   "failedSymbols": [],
   "issues": []
