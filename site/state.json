@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-31T10:31:01-05:00",
+ "updatedAt": "2026-12-31T10:36:01-05:00",
  "status": "Markt offen. In Play heute: COIN.",
  "accounts": {
   "day": {
@@ -872,7 +872,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10071.4,
+   "equity": 10068.72,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -885,7 +885,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 720.05,
+     "last": 720.03,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -898,7 +898,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 471.79,
+     "last": 471.53,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1035,12 +1035,6 @@
   }
  },
  "decisions": [
-  {
-   "timestamp": "2026-12-04T09:41:01-05:00",
-   "symbol": "PFE",
-   "outcome": "aussortiert",
-   "detail": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-  },
   {
    "timestamp": "2026-12-04T10:21:01-05:00",
    "symbol": "F",
@@ -1394,6 +1388,12 @@
    "symbol": "ABT",
    "outcome": "aussortiert",
    "detail": "Kein Ausbruch in der ersten Stunde"
+  },
+  {
+   "timestamp": "2026-12-31T10:36:00-05:00",
+   "symbol": "COIN",
+   "outcome": "aussortiert",
+   "detail": "Kein Ausbruch in der ersten Stunde"
   }
  ],
  "inPlay": {
@@ -1407,17 +1407,17 @@
     "gap": 0.0343,
     "atr": 5.5886,
     "high": 98.71299743652344,
-    "done": false,
-    "last": 96.43,
-    "distPct": -2.31,
-    "status": "wartet",
-    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
+    "done": true,
+    "last": 96.22,
+    "distPct": -2.52,
+    "status": "aussortiert",
+    "why": "Kein Ausbruch in der ersten Stunde"
    }
   ],
-  "spyChangePct": -0.43,
+  "spyChangePct": -0.57,
   "windowEnd": "2026-12-31T10:35:00-05:00"
  },
- "publishedAt": 1798731061.9040663,
+ "publishedAt": 1798731361.4216437,
  "bars": {
   "D:XOM": [
    [
@@ -13287,9 +13287,9 @@
   ]
  },
  "plan": {
-  "phase": "fenster",
-  "text": "Beobachtet COIN. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
-  "next": "2026-12-31T10:35:00-05:00",
+  "phase": "verwalten",
+  "text": "Keine neuen Daytrades mehr heute. Der Bot wartet auf den nächsten Handelstag.",
+  "next": null,
   "windowEnd": "2026-12-31T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -13493,7 +13493,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-31T10:31:01-05:00",
+  "at": "2026-12-31T10:36:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
