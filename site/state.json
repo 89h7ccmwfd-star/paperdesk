@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-31T14:26:01-05:00",
+ "updatedAt": "2026-12-31T14:31:01-05:00",
  "status": "Markt offen. In Play heute: COIN.",
  "accounts": {
   "day": {
@@ -872,7 +872,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10039.9,
+   "equity": 10039.6,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -885,7 +885,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 717.6,
+     "last": 717.35,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -898,7 +898,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 469.62,
+     "last": 469.69,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -13493,7 +13493,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-31T14:26:01-05:00",
+  "at": "2026-12-31T14:31:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 7,
   "failed": 0,
