@@ -1,7 +1,7 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-31T09:30:18-05:00",
- "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
+ "updatedAt": "2026-12-31T09:36:43-05:00",
+ "status": "Markt offen. In Play heute: COIN.",
  "accounts": {
   "day": {
    "startingCash": 10000,
@@ -872,7 +872,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10100.88,
+   "equity": 10090.6,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -885,7 +885,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 724.67,
+     "last": 722.95,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -898,7 +898,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 472.89,
+     "last": 472.55,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1397,75 +1397,27 @@
   }
  ],
  "inPlay": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "scanned": 98,
-  "matches": 5,
+  "matches": 1,
   "symbols": [
    {
-    "symbol": "ABT",
-    "rv": 2.96,
-    "gap": 0.0319,
-    "atr": 2.2131,
-    "high": 113.16000366210938,
-    "done": true,
-    "last": 111.82,
-    "distPct": -1.18,
-    "status": "aussortiert",
-    "why": "Kein Ausbruch in der ersten Stunde"
-   },
-   {
-    "symbol": "PANW",
-    "rv": 1.22,
-    "gap": 0.0179,
-    "atr": 21.0042,
-    "high": 527.260009765625,
-    "done": true,
-    "last": 529.86,
-    "distPct": 0.49,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-   },
-   {
-    "symbol": "CRWD",
-    "rv": 1.21,
-    "gap": 0.0337,
-    "atr": 11.8877,
-    "high": 275.5899963378906,
-    "done": true,
-    "last": 275.74,
-    "distPct": 0.05,
-    "status": "aussortiert",
-    "why": "Ausbruch, aber Gesamtmarkt (SPY) unter Eroeffnung"
-   },
-   {
-    "symbol": "NET",
-    "rv": 1.09,
-    "gap": 0.0259,
-    "atr": 22.837,
-    "high": 416.5,
-    "done": true,
-    "last": 419.39,
-    "distPct": 0.69,
-    "status": "gekauft",
-    "why": "Gekauft zu 419.64"
-   },
-   {
-    "symbol": "PLTR",
-    "rv": 1.07,
-    "gap": 0.0084,
-    "atr": 7.676,
-    "high": 211.82989501953125,
-    "done": true,
-    "last": 213.7,
-    "distPct": 0.88,
-    "status": "gekauft",
-    "why": "Gekauft zu 213.83"
+    "symbol": "COIN",
+    "rv": 1.24,
+    "gap": 0.0343,
+    "atr": 5.5886,
+    "high": 98.71299743652344,
+    "done": false,
+    "last": 97.92,
+    "distPct": -0.8,
+    "status": "wartet",
+    "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -1.0,
-  "windowEnd": "2026-12-30T10:35:00-05:00"
+  "spyChangePct": -0.21,
+  "windowEnd": "2026-12-31T10:35:00-05:00"
  },
- "publishedAt": 1798727418.131947,
+ "publishedAt": 1798727803.6350133,
  "bars": {
   "D:XOM": [
    [
@@ -13335,9 +13287,9 @@
   ]
  },
  "plan": {
-  "phase": "start",
-  "text": "Der erste 5-Minuten-Balken läuft. Danach steht die Tagesliste fest.",
-  "next": "2026-12-31T09:35:00-05:00",
+  "phase": "fenster",
+  "text": "Beobachtet COIN. Gekauft wird beim ersten 5-Minuten-Schluss über dem Auslöser, wenn der Gesamtmarkt (SPY) im Plus ist.",
+  "next": "2026-12-31T10:35:00-05:00",
   "windowEnd": "2026-12-31T10:35:00-05:00",
   "dayBuys": 0,
   "maxDayTrades": 3
@@ -13541,11 +13493,13 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-31T09:30:18-05:00",
+  "at": "2026-12-31T09:36:43-05:00",
   "source": "Yahoo chart v8",
-  "requests": 6,
-  "failed": 0,
-  "failedSymbols": [],
+  "requests": 205,
+  "failed": 1,
+  "failedSymbols": [
+   "SQ"
+  ],
   "issues": []
  },
  "orders": [
