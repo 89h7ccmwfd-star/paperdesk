@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-31T09:46:01-05:00",
+ "updatedAt": "2026-12-31T09:51:02-05:00",
  "status": "Markt offen. In Play heute: COIN.",
  "accounts": {
   "day": {
@@ -872,7 +872,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10086.46,
+   "equity": 10085.1,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -885,7 +885,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 720.89,
+     "last": 721.1,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -898,7 +898,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 472.96,
+     "last": 472.74,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -1408,16 +1408,16 @@
     "atr": 5.5886,
     "high": 98.71299743652344,
     "done": false,
-    "last": 96.77,
-    "distPct": -1.96,
+    "last": 96.94,
+    "distPct": -1.8,
     "status": "wartet",
     "why": "Noch kein 5-Minuten-Schluss über dem Auslöser"
    }
   ],
-  "spyChangePct": -0.41,
+  "spyChangePct": -0.36,
   "windowEnd": "2026-12-31T10:35:00-05:00"
  },
- "publishedAt": 1798728361.6077769,
+ "publishedAt": 1798728662.0040977,
  "bars": {
   "D:XOM": [
    [
@@ -13493,7 +13493,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-31T09:46:01-05:00",
+  "at": "2026-12-31T09:51:02-05:00",
   "source": "Yahoo chart v8",
   "requests": 8,
   "failed": 0,
