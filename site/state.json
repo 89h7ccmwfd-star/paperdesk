@@ -1,6 +1,6 @@
 {
  "currency": "USD",
- "updatedAt": "2026-12-31T15:51:01-05:00",
+ "updatedAt": "2026-12-31T15:56:01-05:00",
  "status": "Markt offen, gerade keine neuen Einstiege erlaubt.",
  "accounts": {
   "day": {
@@ -872,7 +872,7 @@
   "swing": {
    "startingCash": 10000,
    "cash": 2473.3,
-   "equity": 10043.92,
+   "equity": 10053.54,
    "realizedPnl": 49.18,
    "positions": [
     {
@@ -885,7 +885,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-17T09:46:09-05:00",
      "source": "Yahoo 5m",
-     "last": 717.93,
+     "last": 718.36,
      "strategy": "swing-reclaim-1"
     },
     {
@@ -898,7 +898,7 @@
      "entryFee": 1.0,
      "openedAt": "2026-12-24T09:46:08-05:00",
      "source": "Yahoo 5m",
-     "last": 469.89,
+     "last": 470.68,
      "strategy": "swing-reclaim-1"
     }
    ],
@@ -13493,7 +13493,7 @@
   }
  },
  "dataQuality": {
-  "at": "2026-12-31T15:51:01-05:00",
+  "at": "2026-12-31T15:56:01-05:00",
   "source": "Yahoo chart v8",
   "requests": 6,
   "failed": 0,
